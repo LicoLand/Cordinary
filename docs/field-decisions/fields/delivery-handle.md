@@ -9,12 +9,12 @@
 | Decision status | `DECIDED` |
 | Definition status | `SPECIFIED` |
 | Candidate spellings | `mailboxId`, `deliveryHandle`, push resource, request target |
-| Candidate layer | Transport Profile request target |
+| Candidate layer | Mailbox Transport SEND/DELIVER label-2 field and protected Route |
 | Observer set | Sender Endpoint, Station, receiving Endpoint's transport client |
 | Existing authority | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md); this record explains the decision and is not a second field specification. |
-| Authority targets | The HTTPS Transport schema, registry, corpus, and complete Protocol Line manifest |
+| Authority targets | The Mailbox Transport registry, frame schemas, corpus, and complete Protocol Line manifest |
 | Predecessor or successor | None |
-| Current conclusion | Asynchronous and first-contact Station routing use one short-lived opaque Delivery Handle in the Transport Profile request target; when projected into a current Route, the exact handle is covered by the Station's bounded service signature and never becomes a structured-body `mailboxId`, independent invitation token, or Endpoint identity. |
+| Current conclusion | Asynchronous and first-contact Station routing use one opaque 32-byte Delivery Handle, `mailboxId(16) ‖ endpointTag(16)`, carried as the label-2 `bstr` field of SEND and DELIVER; the Endpoint mints it locally from the mailbox id learned in READY, the Station routes by the mailbox-id half only, and a Route projection covers the exact handle under the Station's bounded service signature. It never becomes a request-body `mailboxId`, an independent invitation token, or Endpoint identity. |
 
 ## Question
 
@@ -23,11 +23,12 @@ asserting Endpoint identity?
 
 ## Role in communication
 
-The sender presents a routing capability or lookup handle. The Station uses it
-only to choose a delivery queue or active receiver path. The receiving
-Endpoint must not treat successful routing as proof of peer identity.
+The sender presents a routing capability whose mailbox-id half selects the
+destination mailbox. The Station routes only on that half and returns the
+endpoint-tag half verbatim in DELIVER. The receiving Endpoint must not treat
+successful routing as proof of peer identity.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Provides a short-lived opaque routing capability that keeps Endpoint identity
 and message meaning separate from Station addressing.
@@ -48,40 +49,44 @@ and message meaning separate from Station addressing.
 | Test | Finding |
 | --- | --- |
 | Required action | Select the Station-local destination for asynchronous or multiplexed delivery. |
-| Removal consequence | Delivery is impossible unless the connection, request target, or another carrier context already selects the destination. |
+| Removal consequence | Delivery is impossible unless the connection or another carrier context already selects the destination. |
 | Derivation | It cannot be derived from protected content without giving the Station decryption authority. |
-| Lower-layer carrier | A capability URI, request path, connection binding, or authenticated transport context can carry it. |
+| Lower-layer carrier | A connection binding, credential context, or framed carrier field can carry it. |
 | Protected placement | Endpoint identity and recipient binding must remain inside endpoint-authenticated protection. |
 | Duplicate-authority risk | A body field plus request-target value can disagree and create route confusion. |
 
 ## Value model
 
-The semantic value is a 32-octet opaque, non-enumerable capability in the
-Transport Profile request target. One Protocol-Line-pinned URI-safe text
-encoding is used only when a Transport Profile embeds it in a URI
-representation. A first-contact specialization is
+The semantic value is one 32-octet `bstr` composed of
+`mailboxId(16) ‖ endpointTag(16)`, carried as label `2` of the SEND and
+DELIVER deterministic-CBOR frame maps. The Endpoint mints handles locally
+from the mailbox id learned in READY; no reservation operation exists. The
+Station routes only by the mailbox-id half and returns the endpoint-tag half
+verbatim in DELIVER. A first-contact specialization is
 purpose-scoped, short-lived, single-use, and authorizes only one bounded
 routing attempt; it does not authenticate either Endpoint or the invitation.
-An accepted asynchronous reservation returns a Station-signed commitment to
-the exact affiliation commitment, handle, Transport Profile, descriptor, and
+A Station-issued route service statement, signed offline alongside the
+admission credential, commits the exact affiliation commitment, handle,
+Transport Profile, descriptor, and
 `serviceUntil` value. The Endpoint-wide Affiliation Update selects the
 Station; the Route Update only supplies private paths under that exact state.
-The Station never signs `endpointIdentityRef` for this purpose. HTTPS
+The Station never signs `endpointIdentityRef` for this purpose. Mailbox
 Transport v1 makes the handle Station-scoped, bounds the asynchronous route by
-signed `serviceUntil`, consumes a first-contact handle on its one accepted
-submission, preserves fixed idempotency state across retry and restart, and
-rejects unknown, malformed, expired, conflicting, or already consumed use.
+signed `serviceUntil`, stores each packet permanently until ACK or
+revocation, replays unacknowledged deliveries on reconnect, and
+rejects unknown, malformed, superseded, or revoked-mailbox use.
 Human-readable names, domains, user IDs, device IDs, and implementation
 database keys are not acceptable substitutes.
 
 ## Alternatives
 
-- Capability URI or request target supplied by the Transport Profile.
+- Capability URI or framed carrier field supplied by the Transport Profile.
 - Connection-bound destination with no per-packet field.
-- Short-lived opaque body/header value when the carrier cannot route
-  otherwise.
-- Stable mailbox/account identifier, rejected as the privacy baseline because
-  it increases linkability and can be mistaken for Endpoint identity.
+- Short-lived opaque value when the carrier cannot route otherwise.
+- A naked stable mailbox/account identifier, rejected as the privacy baseline
+  because it increases linkability and can be mistaken for Endpoint identity;
+  the admitted handle instead pairs a random opaque mailbox id with an
+  endpoint-chosen tag.
 
 ## Comparative evidence, never authority
 
@@ -102,19 +107,20 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
 
 ## Decision history
 
-After its admission evidence closed and the record reached `READY`, repository
-review approved the bounded placement decision on 2026-08-01: the
-Delivery Handle is necessary for asynchronous Station routing, is carried by
-the Transport Profile request target, and is not duplicated as `mailboxId` in
-a structured body. The selected placement minimizes duplicate authority and keeps
+After its admission evidence closed and the record reached `READY`, the bounded placement decision was approved: the
+Delivery Handle is necessary for asynchronous Station routing, is carried as a
+framed Transport Profile field, and is not duplicated as `mailboxId` in
+a structured request body. The selected placement minimizes duplicate authority and keeps
 route selection separate from Endpoint identity. The later portable
-Station-affiliation review added a Station signature and service expiry around
+Station-affiliation decision added a Station signature and service expiry around
 the Route projection without changing the Delivery Handle into an identity or
 availability guarantee.
 
-HTTPS Transport v1 closes the 32-octet token, unpadded base64url target
-encoding, Station scope, signed asynchronous service bound, first-contact
-single-use behavior, atomic idempotency, restart, and invalid-input rules. The
+Mailbox Transport v1 closes the 32-octet `mailboxId ‖ endpointTag`
+composition, endpoint-local minting from the READY-learned mailbox id, Station
+routing by the mailbox-id half, verbatim tag return in DELIVER, first-contact
+single-use redemption, permanent storage until ACK or revocation, reconnect
+redelivery, and invalid-input rules. The
 rejected independent first-contact token alternative is recorded in
 [`FLD-first-contact-token`](first-contact-token.md).
 

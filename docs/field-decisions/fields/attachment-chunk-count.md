@@ -25,7 +25,7 @@ total byte length and fixed chunk grid?
 The derived count bounds valid `chunkIndex` and recovery ranges. It is a
 deterministic observation, not sender-authored metadata.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Deriving total chunk count from `byteLength` and the Protocol-Line chunk
 constant removes duplicate geometry and mismatch cases.
@@ -71,8 +71,7 @@ duplicate-authority question is self-contained.
 ## Decision history
 
 Omission and transmitted-count alternatives were closed during `OPEN`.
-Exact derivation made the field unnecessary and a mismatch source, so LicoArc
-review on 2026-08-03 moved it directly to `REJECTED` and recorded the derived
+Exact derivation made the field unnecessary and a mismatch source, so the decision moved it directly to `REJECTED` and recorded the derived
 owner in the Field Registry.
 
 ## Definition evidence

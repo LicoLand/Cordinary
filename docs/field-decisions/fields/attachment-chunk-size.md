@@ -26,7 +26,7 @@ Chunk size fixes byte boundaries, count, offsets, final length, resource
 bounds, and recovery indexes. It is therefore protocol geometry, not sender
 preference, transport metadata, or implementation tuning.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Keeping chunk size as one Protocol-Line constant makes attachment geometry
 invariant across peers, retries, sessions, Routes, and implementations.
@@ -77,8 +77,7 @@ resource-bound question is self-contained.
 
 Protocol-line constant, sender-selected, and transport-derived alternatives
 were closed during `OPEN`. Derivation, migration, amplification, and downgrade
-evidence created an objective field-admission failure, so LicoArc review on
-2026-08-03 moved the field directly to `REJECTED` and recorded its owner in the
+evidence created an objective field-admission failure, so the decision moved the field directly to `REJECTED` and recorded its owner in the
 Field Registry.
 
 ## Definition evidence

@@ -31,14 +31,6 @@
       "complete": true
     },
     {
-      "capabilityId": "licoarc.https-transport.v1",
-      "definitionStatus": "COMPLETE",
-      "manifestPath": "conformance/v1/transport/manifest.json",
-      "sourceDigest": "418c4da90461d7c985af8e3c5a66314e19c9c3f178271e2a70118e314c156924",
-      "protectionProfileIds": [],
-      "complete": true
-    },
-    {
       "capabilityId": "licoarc.identity.v1",
       "definitionStatus": "COMPLETE",
       "manifestPath": "conformance/v1/identity/manifest.json",
@@ -47,10 +39,18 @@
       "complete": true
     },
     {
+      "capabilityId": "licoarc.mailbox-transport.v1",
+      "definitionStatus": "COMPLETE",
+      "manifestPath": "conformance/v1/transport/manifest.json",
+      "sourceDigest": "b2c3b28f4bee46962666a80e54ac14000ca53041df9369de12e8083abda14d13",
+      "protectionProfileIds": [],
+      "complete": true
+    },
+    {
       "capabilityId": "licoarc.pairwise-protection.v1",
       "definitionStatus": "COMPLETE",
       "manifestPath": "conformance/v1/protection/manifest.json",
-      "sourceDigest": "cd07cdc2b5e7c99f2fbe8fe87ef202f6c87389f0e379957913f4e38ca1590f97",
+      "sourceDigest": "c13b6e80dc63d7c2844dabf003856a8b91ebd1ce341ddd0343bba989b775a936",
       "protectionProfileIds": [
         "4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17"
       ],
@@ -78,11 +78,11 @@
       "definitionId": "security-accounting",
       "definitionStatus": "COMPLETE",
       "manifestPath": "conformance/v1/security/manifest.json",
-      "sourceDigest": "6c72a9363186649e8a1b67febaf2275f0116c13e3ae36f04aecfdf23092d440f",
+      "sourceDigest": "804600a139a18c34e3d4e9f4b61eead383ccb97fd582b86c34d43dc9ba23d4fe",
       "complete": true
     }
   ],
   "absentCorpora": [],
   "sourceClosure": "declared-component-source-closures",
-  "protocolLineId": "c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08"
+  "protocolLineId": "e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18"
 }

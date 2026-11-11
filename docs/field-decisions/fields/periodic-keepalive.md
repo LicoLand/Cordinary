@@ -25,7 +25,7 @@ Session validity comes from authenticated state and lifecycle, not recent
 traffic. A Transport Profile or implementation may manage a live connection
 locally, but that liveness hint is not an Endpoint receipt or a common record.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Keeping idle relationships silent avoids mandatory background traffic, radio wakeups, and a stable cadence that Stations could correlate.
 
@@ -61,7 +61,7 @@ traffic question is self-contained.
 
 ## Decision history
 
-LicoArc review on 2026-08-03 rejected periodic common traffic after idle,
+The decision rejected periodic common traffic after idle,
 reconnect, liveness, metadata, and mobile-resource cases closed objectively.
 
 ## Definition evidence

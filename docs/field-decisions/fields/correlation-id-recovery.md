@@ -27,7 +27,7 @@ The producing Endpoint places the declaring Message's `messageId` in
 descriptor before accepting chunks, requested ranges, or completion. The
 field never refers to a Station operation, connection, Route, or local file.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Binds responses, failures, cancellation, streams, and attachment receive state
 to exact protected Messages so recovery survives asynchronous delivery without
@@ -83,7 +83,7 @@ asynchronous-correlation question is self-contained.
 
 The question advanced from `OPEN` to `READY` after omission, duplicate
 identity, protected placement, replay, resource, and migration cases were
-closed. LicoArc review on 2026-08-03 selected direct reuse of `relatesTo`,
+closed. The decision selected direct reuse of `relatesTo`,
 updated the Field Registry in the same bounded change, and moved this successor
 to `DECIDED`. `FLD-correlation-id` is retained as retired history.
 

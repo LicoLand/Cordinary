@@ -18,13 +18,13 @@ descriptor?
 
 ## Role in communication
 
-The Endpoint supplies the exact descriptor digest in AFFILIATE and protected
-state. The descriptor's `stationId` supplies Station identity, while its key
+The Endpoint supplies the exact descriptor digest at statement issuance and
+in protected state. The descriptor's `stationId` supplies Station identity, while its key
 verifies `stationAffiliationSignature` or `stationServiceSignature`.
 The digest is content identity, not Endpoint identity, certification, or proof
 that the Station behaves honestly.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Binds affiliation and Route state to one exact authenticated Station
 descriptor so identity, keys, listeners, and validity cannot drift
@@ -33,10 +33,10 @@ independently.
 ## Field model and trade-offs
 
 The value is mandatory `DIGEST256` field `stationDescriptorDigest`, binding an
-AFFILIATE request/result, asynchronous RESERVE request, `StationAffiliation`,
+issued affiliation or route service statement, `StationAffiliation`,
 or `Route` to one authenticated descriptor. Digest profile, canonical input,
-domain separation, canonical input, mismatch handling, and replacement rules
-are fixed by the Identity descriptor contract and HTTPS Transport v1.
+domain separation, mismatch handling, and replacement rules
+are fixed by the Identity descriptor contract and Mailbox Transport v1.
 
 ## Visibility and trust
 
@@ -47,9 +47,9 @@ the expected authenticated digest before use.
 
 ## Decision history
 
-Repository review decided that authenticated Station state must bind the exact
+The decision is that authenticated Station state must bind the exact
 descriptor rather than inherit mutable lookup results. The portable
-Station-affiliation review confirmed that resolving `stationId` through this
+Station-affiliation decision confirmed that resolving `stationId` through this
 descriptor is the single Station-identity path; duplicate Affiliation- or
 Route-level `stationId` fields would create conflicting authority. This detail page is not a
 second protocol specification and does not select an algorithm.

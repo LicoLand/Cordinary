@@ -7,7 +7,7 @@ functions:
   ideal_hybrid/5,
   ratchet_step/2
 
-/* generated semantic-source binding: de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc */
+/* generated semantic-source binding: 4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5 */
 
 /*
 This source-bound model verifies the protocol state/event invariants named by
@@ -47,7 +47,7 @@ rule ProvisionPair:
     !PrekeyMaterial($R, ~pair, ~prekey) ]
 
 rule InitiatorFirstPacket:
-  let transcript = h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', 'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+  let transcript = h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', 'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                       '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I, R, pair, prekey_pub,
                       h(~classical_component), h(~pq_component)>)
       root = ideal_hybrid(~classical_component, ~pq_component, $I, R, transcript)
@@ -66,7 +66,7 @@ rule ResponderAccept:
   [ ResponderReady($R, I, pair, prekey_pub),
     HandshakeOffer(I, $R, pair, transcript, root, coordinate) ]
   --[ ResponderAccepted($R, I, pair, transcript, root),
-      LineAuthenticated('c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08'), ProfileAuthenticated('4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17'),
+      LineAuthenticated('e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18'), ProfileAuthenticated('4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17'),
       AtomicHandshakeCommit($R, pair, transcript) ]->
   [ !Established($R, I, transcript, root),
     !ReplayBinding($R, pair, transcript),
@@ -171,20 +171,20 @@ rule RatchetCompromiseAdvanced:
   [ Out(next) ]
 
 rule ProvisionUserAuthority:
-  let user_ref = h(<'user-authority-genesis', 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+  let user_ref = h(<'user-authority-genesis', '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                      pk(~management_secret), pk(~recovery_secret)>)
-      endpoint_state = h(<'endpoint-state', 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+      endpoint_state = h(<'endpoint-state', '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                            $E, pk(~endpoint_secret)>)
-      authority_state = h(<'user-authority-state', 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+      authority_state = h(<'user-authority-state', '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                             user_ref, '0', pk(~management_secret),
                             pk(~recovery_secret), $E, endpoint_state>)
-      possession = sign(<'endpoint-possession', 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+      possession = sign(<'endpoint-possession', '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                           user_ref, '0', $E, endpoint_state>, ~endpoint_secret)
       management_signature = sign(<'user-authority-genesis-management',
-                                    'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', user_ref,
+                                    '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', user_ref,
                                     authority_state>, ~management_secret)
       recovery_signature = sign(<'user-authority-genesis-recovery',
-                                  'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', user_ref,
+                                  '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', user_ref,
                                   authority_state>, ~recovery_secret)
   in
   [ Fr(~management_secret), Fr(~recovery_secret), Fr(~endpoint_secret) ]
@@ -210,11 +210,11 @@ rule AcceptUserAuthorityGenesis:
     AuthorityGenesisEnvelope(
         user_ref, authority_state, pk(management_secret), pk(recovery_secret),
         $E, endpoint_state, pk(endpoint_secret),
-        sign(<'endpoint-possession', 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+        sign(<'endpoint-possession', '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
               user_ref, '0', $E, endpoint_state>, endpoint_secret),
-        sign(<'user-authority-genesis-management', 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+        sign(<'user-authority-genesis-management', '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
               user_ref, authority_state>, management_secret),
-        sign(<'user-authority-genesis-recovery', 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+        sign(<'user-authority-genesis-recovery', '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
               user_ref, authority_state>, recovery_secret)) ]
   --[ UserAuthorityGenesisAccepted(user_ref, authority_state,
                                    pk(management_secret), pk(recovery_secret)),
@@ -224,7 +224,7 @@ rule AcceptUserAuthorityGenesis:
 
 rule AuthorizeManagementTransition:
   let signed = sign(<'user-authority-management-transition',
-                     'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', user_ref, predecessor,
+                     '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', user_ref, predecessor,
                      ~successor>, management_secret)
   in
   [ !ManagementAuthority(user_ref, predecessor, management_secret),
@@ -239,7 +239,7 @@ rule AcceptManagementTransition:
     ManagementTransitionEnvelope(
         user_ref, predecessor, successor, pk(management_secret),
         sign(<'user-authority-management-transition',
-              'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', user_ref, predecessor,
+              '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', user_ref, predecessor,
               successor>, management_secret)) ]
   --[ AuthorityTransitionAccepted(user_ref, predecessor, successor,
                                   'management', pk(management_secret)) ]->
@@ -247,7 +247,7 @@ rule AcceptManagementTransition:
 
 rule AuthorizeRecoveryTransition:
   let signed = sign(<'user-authority-recovery-transition',
-                     'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', user_ref, predecessor,
+                     '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', user_ref, predecessor,
                      ~successor>, recovery_secret)
   in
   [ !RecoveryAuthority(user_ref, predecessor, recovery_secret),
@@ -262,7 +262,7 @@ rule AcceptRecoveryTransition:
     RecoveryTransitionEnvelope(
         user_ref, predecessor, successor, pk(recovery_secret),
         sign(<'user-authority-recovery-transition',
-              'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', user_ref, predecessor,
+              '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', user_ref, predecessor,
               successor>, recovery_secret)) ]
   --[ AuthorityTransitionAccepted(user_ref, predecessor, successor,
                                   'recovery', pk(recovery_secret)) ]->
@@ -284,8 +284,8 @@ rule CompromiseEndpointAuthority:
   [ Out(endpoint_secret) ]
 
 rule AuthorizeRouteMigration:
-  let route_digest = h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', $E, $P, ~old_route, ~new_route>)
-      signed = sign(<'route-migration', 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', $E, $P,
+  let route_digest = h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', $E, $P, ~old_route, ~new_route>)
+      signed = sign(<'route-migration', '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', $E, $P,
                      ~old_route, ~new_route, route_digest>, secret)
   in
   [ !IdentityMaterial($E, secret), Fr(~old_route), Fr(~new_route) ]
@@ -296,7 +296,7 @@ rule AuthorizeRouteMigration:
 rule AcceptRouteMigration:
   [ !IdentityVerification($E, secret),
     In(<$E, P, pk(secret), old_route, new_route, route_digest,
-        sign(<'route-migration', 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', $E, P,
+        sign(<'route-migration', '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', $E, P,
               old_route, new_route, route_digest>, secret)>) ]
   --[ RouteMigrationAccepted($E, P, pk(secret), old_route, new_route,
                              route_digest) ]->
@@ -304,7 +304,7 @@ rule AcceptRouteMigration:
 
 rule IssueAuthenticatedConfirmation:
   let confirmation = sign(<'authenticated-confirmation',
-                            'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', $E, S, transcript,
+                            '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', $E, S, transcript,
                             ~confirmation_id, ~logical_message_ids,
                             ~stage, message_digest, ~result_digest>, secret)
   in
@@ -325,14 +325,14 @@ rule AcceptAuthenticatedConfirmation:
     ConfirmationEnvelope(
         E, $S, transcript, confirmation_id, logical_message_ids,
         stage, message_digest, result_digest,
-        sign(<'authenticated-confirmation', 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+        sign(<'authenticated-confirmation', '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
               E, $S, transcript, confirmation_id, logical_message_ids,
               stage, message_digest, result_digest>, secret)) ]
   --[ AuthenticatedConfirmationFinalized($S, E, transcript,
                                          confirmation_id, logical_message_ids,
                                          stage, message_digest, result_digest,
                                          sign(<'authenticated-confirmation',
-                                               'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                               '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                E, $S, transcript,
                                                confirmation_id,
                                                logical_message_ids, stage,
@@ -342,23 +342,23 @@ rule AcceptAuthenticatedConfirmation:
 
 rule ClassifyWithinResourceBounds:
   [ Fr(~input) ]
-  --[ InputClassifiedWithinBounds(~input, 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc') ]->
+  --[ InputClassifiedWithinBounds(~input, '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5') ]->
   [ WithinResourceBounds(~input), Out(~input) ]
 
 rule AcceptWithinResourceBounds:
   [ WithinResourceBounds(input), In(input) ]
-  --[ ResourceBoundsValidated(input, 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc'),
+  --[ ResourceBoundsValidated(input, '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5'),
       ParserAccepted(input), ParserStateCommitted(input) ]->
   [ ]
 
 rule ClassifyOverResourceBounds:
   [ Fr(~input) ]
-  --[ InputClassifiedOverBounds(~input, 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc') ]->
+  --[ InputClassifiedOverBounds(~input, '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5') ]->
   [ OverResourceBounds(~input), Out(~input) ]
 
 rule RejectOverResourceBounds:
   [ OverResourceBounds(input), In(input) ]
-  --[ ResourceLimitRejected(input, 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc') ]->
+  --[ ResourceLimitRejected(input, '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5') ]->
   [ ]
 
 lemma executable_honest_handshake:
@@ -416,7 +416,7 @@ lemma executable_resource_bounds:
   exists-trace
   "Ex accepted rejected #accept #reject.
    ParserAccepted(accepted) @ accept
-   & ResourceLimitRejected(rejected, 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc') @ reject"
+   & ResourceLimitRejected(rejected, '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5') @ reject"
 
 lemma SEC_001_hybrid_ake_key_secrecy:
   "All I R td root #established #know.
@@ -451,7 +451,7 @@ lemma SEC_003_classical_pq_hybrid_robustness:
       & (Ex #q. PostQuantumComponentCompromise(I, R, td, root) @ q & q < know))"
 
 lemma SEC_006_protocol_line_content_binding:
-  "All line #i. LineAuthenticated(line) @ i ==> line = 'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08'"
+  "All line #i. LineAuthenticated(line) @ i ==> line = 'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18'"
 
 lemma SEC_007_protection_profile_content_binding:
   "All profile #i. ProfileAuthenticated(profile) @ i ==> profile = '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17'"
@@ -569,8 +569,8 @@ lemma SEC_019_authenticated_confirmation_finality:
 
 lemma SEC_020_fail_closed_resource_bounds:
   "(All input #accept. ParserAccepted(input) @ accept
-    ==> ResourceBoundsValidated(input, 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc') @ accept)
-   & (All input #reject. ResourceLimitRejected(input, 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc') @ reject
+    ==> ResourceBoundsValidated(input, '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5') @ accept)
+   & (All input #reject. ResourceLimitRejected(input, '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5') @ reject
       ==> not (Ex #commit. ParserStateCommitted(input) @ commit))"
 
 lemma SEC_022_pairwise_record_authentication_and_integrity:

@@ -25,7 +25,7 @@ Conformance tooling computes the value from canonical records, intrinsic
 protection frames, Transport Profile requirements, control traffic, and
 retransmitted Payload. A peer does not need the claim to process a Message.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Deriving LicoArc overhead from canonical bytes lets conformance enforce compactness without spending wire bytes on a self-reported measurement.
 
@@ -59,7 +59,7 @@ self-contained.
 
 ## Decision history
 
-LicoArc review on 2026-08-03 found no field-level action and rejected every
+The decision found no field-level action and rejected every
 self-reported overhead variant while adding derived Protocol Line budgets to
 the Field Registry.
 

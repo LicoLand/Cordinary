@@ -22,7 +22,7 @@ No protocol role is admitted. Implementations may keep bounded local
 operational telemetry under their own privacy policy, but it is not forwarded
 as LicoArc message state and cannot establish authenticity, delivery, or trust.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Rejecting a hop trace prevents a globally correlatable forwarding history and keeps
 transport observations outside Endpoint security authority.
@@ -42,7 +42,7 @@ not make the accumulated assertions authoritative.
 
 ## Decision history
 
-Repository review rejected the field because routing and delivery do not
+The decision rejected the field because routing and delivery do not
 require a forwarded hop list, while the metadata, amplification, and false
 authority costs are material. This detail page is rejection evidence, not a
 second protocol specification.

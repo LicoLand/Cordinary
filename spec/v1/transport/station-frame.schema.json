@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://licoarc.com/spec/v1/transport/station-frame.schema.json",
+  "title": "Mailbox Transport Station Frame",
+  "description": "Deterministic-CBOR closed maps sent Station-to-client. Label 0 is the frame type. Unknown, duplicate, or unordered labels, wrong sizes, and trailing bytes reject the frame.",
+  "oneOf": [
+    { "$ref": "#/$defs/challenge" },
+    { "$ref": "#/$defs/ready" },
+    { "$ref": "#/$defs/result" },
+    { "$ref": "#/$defs/deliver" },
+    { "$ref": "#/$defs/drained" }
+  ],
+  "$defs": {
+    "challenge": {
+      "type": "object",
+      "required": ["0", "1"],
+      "properties": {
+        "0": { "const": 16 },
+        "1": { "type": "string", "contentEncoding": "base64url", "description": "nonce, exactly 32 bytes" }
+      },
+      "additionalProperties": false
+    },
+    "ready": {
+      "type": "object",
+      "required": ["0", "1"],
+      "properties": {
+        "0": { "const": 17 },
+        "1": { "type": "string", "contentEncoding": "base64url", "description": "mailbox id, exactly 16 bytes" }
+      },
+      "additionalProperties": false
+    },
+    "result": {
+      "type": "object",
+      "required": ["0", "1", "2"],
+      "properties": {
+        "0": { "const": 18 },
+        "1": { "type": "integer", "minimum": 0, "maximum": 4294967295 },
+        "2": { "type": "integer", "minimum": 0, "maximum": 2, "description": "0 accepted / 1 rejected / 2 transient" },
+        "3": { "type": "integer", "minimum": 0, "maximum": 4, "description": "failure class" },
+        "4": { "type": "integer", "minimum": 0, "maximum": 60000, "description": "retryAfterMs" }
+      },
+      "additionalProperties": false
+    },
+    "deliver": {
+      "type": "object",
+      "required": ["0", "1", "2", "3"],
+      "properties": {
+        "0": { "const": 19 },
+        "1": { "type": "integer", "minimum": 0 },
+        "2": { "type": "string", "contentEncoding": "base64url", "description": "delivery handle, exactly 32 bytes" },
+        "3": { "type": "string", "contentEncoding": "base64url", "description": "protected packet, 1..524288 bytes" }
+      },
+      "additionalProperties": false
+    },
+    "drained": {
+      "type": "object",
+      "required": ["0"],
+      "properties": {
+        "0": { "const": 20 }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -8,8 +8,8 @@
 | Decision ID | `ALG-protected-size-bucket-schedule` |
 | Decision status | `REJECTED` |
 | Definition status | `NOT-SPECIFIED` |
-| Existing authority | [Performance-first privacy boundary](../../PRODUCT.md#transport-visible-metadata-and-endpoint-state) |
-| Authority targets | `PRODUCT.md`, `ARCHITECTURE.md`, and future Protection Profiles |
+| Existing authority | [Protocol overhead invariants](../../spec/FIELD-REGISTRY.md#protocol-overhead-and-mobile-execution-invariants) |
+| Authority targets | `ARCHITECTURE.md` and future Protection Profiles |
 | Predecessor or successor | None |
 
 ## Question and scope
@@ -51,9 +51,9 @@ is intrinsic to the selected primitives and deterministic framing.
 
 ## Decision outcome
 
-The proposal is `REJECTED`. The approved product invariant favors minimal
-latency, bandwidth, allocation, and mobile cost and explicitly accepts outer
-length and timing leakage. Further research cannot make a mandatory
+The proposal is `REJECTED`. The line's protocol-overhead invariants favor
+minimal latency, bandwidth, allocation, and mobile cost and explicitly accept
+outer length and timing leakage. Further research cannot make a mandatory
 size-bucket schedule eligible under this decision ID.
 
 ## Definition evidence

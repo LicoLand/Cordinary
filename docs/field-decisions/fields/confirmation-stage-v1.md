@@ -25,7 +25,7 @@ Which Endpoint-owned stage advances without confusing transport success or requi
 The receiving Endpoint declares its own stage; the sender advances only on the
 exact valid protected confirmation. Station Received stays transport-only.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Separates Endpoint finality from malicious Station signals.
 
@@ -60,8 +60,7 @@ Constant-size field and deterministic monotonic reducer semantics.
 
 ## Decision history
 
-The implementation selected this field on 2026-09-08 to realize the
-authorized Endpoint confirmation outcome.
+The decision admitted this field into the initial V1 definition.
 
 ## Definition evidence
 

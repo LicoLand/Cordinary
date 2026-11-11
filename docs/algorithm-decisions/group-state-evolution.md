@@ -8,8 +8,8 @@
 | Decision ID | `ALG-group-state-evolution` |
 | Decision status | `DECIDED` |
 | Definition status | `SPECIFIED` |
-| Existing authority | [Group collaboration](../../PRODUCT.md#group-collaboration) and [Group Collaboration architecture](../../ARCHITECTURE.md#5-group-collaboration) |
-| Authority targets | `PRODUCT.md`, `ARCHITECTURE.md`, `spec/v1/group/`, `conformance/v1/group/`, Group field decisions, and the Protocol Line manifest |
+| Existing authority | [Group Collaboration sources](../../spec/v1/group/) and [Group architecture](../../ARCHITECTURE.md#messaging-reliability-and-groups) |
+| Authority targets | `ARCHITECTURE.md`, `spec/v1/group/`, `conformance/v1/group/`, Group field decisions, and the Protocol Line manifest |
 | Predecessor or successor | None |
 
 ## Question and scope
@@ -87,8 +87,9 @@ The closed LicoArc Algorithm Prototype is:
 
 ## Necessity and alternatives
 
-Bounded Group collaboration is part of the approved final vision while Group
-remains a protected protocol object and every key holder remains an Endpoint.
+Bounded Group collaboration is part of the line's mandatory capability set
+while Group remains a protected protocol object and every key holder remains
+an Endpoint.
 Omission leaves no deterministic membership or recipient convergence rule.
 Pairwise-only messaging, unbounded broadcast, Station-authoritative
 membership, arrival-order conflict resolution, a fourth Group entity, and a
@@ -130,9 +131,8 @@ Provider output.
 
 ## Decision outcome
 
-`OPEN → READY → DECIDED` was closed independently in this bounded change.  The
-explicit decision adopts the canonical Group state procedure, fork/duplicate
-rules, recipient projection, and resource contract as durable LicoArc intent.
+`DECIDED`: the outcome adopts the canonical Group state procedure,
+fork/duplicate rules, recipient projection, and resource contract.
 The seven Group Message Field Decisions remain independent and are linked from
 the machine field registry. The complete Candidate Group Profile, deterministic
 CBOR grammar, JSON schemas, bounds, labels, source manifest, and positive and

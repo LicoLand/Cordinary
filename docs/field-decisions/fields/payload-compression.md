@@ -25,7 +25,7 @@ Applications may produce any opaque bytes, including content they chose to
 compress. LicoArc protects and transports those exact bytes and does not
 negotiate, apply, or reverse an application codec.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Keeping compression outside LicoArc preserves application payload as user intent and prevents protocol-controlled transforms, compression oracles, and repeated codec negotiation.
 
@@ -61,7 +61,7 @@ question is self-contained.
 
 ## Decision history
 
-LicoArc review on 2026-08-03 rejected protocol compression after omission,
+The decision rejected protocol compression after omission,
 expansion, oracle, negotiation, and identity cases closed objectively.
 
 ## Definition evidence

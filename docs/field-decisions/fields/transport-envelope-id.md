@@ -28,7 +28,7 @@ Possible uses include Station deduplication, retry correlation, retrieval,
 acknowledgement, cancellation, and diagnostics. Each use has different scope
 and authority; one opaque field should not silently combine them.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Rejecting a redundant transport Envelope identifier keeps logical identity,
 idempotency, and Station resource handles in separate bounded scopes.
@@ -88,9 +88,7 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
 
 ## Decision history
 
-The objective admission failure permitted rejection from `OPEN`; repository
-review rejected the sender-supplied transport Envelope identifier on
-2026-08-01. No interoperable request action requires it: a Station can
+The objective admission failure permitted rejection from `OPEN`; the decision rejected the sender-supplied transport Envelope identifier. No interoperable request action requires it: a Station can
 allocate a scoped local response resource, connection-local correlation can
 remain in the Transport Profile, and Reliable Exchange owns protected logical
 Message identity. Keeping `envelopeId` would add stable correlation and

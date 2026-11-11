@@ -17,7 +17,7 @@ canonical manifest reports:
 | Missing definitions or blockers | none |
 
 The eight capabilities are Protocol Foundation, Identity, Pairwise Protection,
-Generic Messaging, Reliable Exchange, HTTPS Transport, Group Collaboration,
+Generic Messaging, Reliable Exchange, Mailbox Transport, Group Collaboration,
 and Federation Governance.
 
 V1 / Generation 1 defines user-authorized multi-device identity and recovery. Each
@@ -54,11 +54,10 @@ publishing repository source, license, or documentation as repository material
 under Apache-2.0, and it does not authorize certification, stability,
 deployment, or runtime claims.
 
-The TypeScript, Rust, and Go repositories independently admit and execute the
-initial V1 bundle through local decoders, authority validators, session
-gates, confirmation reducers, and corpus executors. Those focused SDK paths do
-not establish complete product integration, Provider correctness, device
-custody, cross-language interoperability, external audit, package release,
-publication, deployment, support, or operation. Each claim closes separately
-in its owner and cannot advance or block a LicoArc definition or alter its
-bytes.
+Downstream implementations independently admit and execute the initial V1
+bundle through their own decoders, authority validators, session gates,
+confirmation reducers, and corpus executors. Those focused paths do not
+establish complete product integration, Provider correctness, device custody,
+cross-language interoperability, external audit, package release, publication,
+deployment, support, or operation. Each claim closes separately in its owner
+and cannot advance or block a LicoArc definition or alter its bytes.

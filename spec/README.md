@@ -8,16 +8,16 @@ versioned contracts, and deterministic governance rules.
 The [Canonical Field Registry](FIELD-REGISTRY.md) is the sole normative
 authority for the active logical field inventory. It owns every active field's
 name, object or operation, semantic type, presence, visibility, normative
-rule, direct contribution to the LicoArc final vision, and excluded or
+rule, direct contribution to the Protocol Line goal, and excluded or
 profile-owned disposition. Its `Detailed
 description（详细说明）` links lead to non-normative field-specific records that
-explain role, vision contribution, field model, alternatives, comparative
+explain role, goal contribution, field model, alternatives, comparative
 evidence, and decision history.
 
 Versioned schemas and registries under `vN/` define or project a Protocol
 Line. They cannot add, remove, rename, relocate, or reinterpret an active field
-unless the Canonical Field Registry is changed through the Decision Lifecycle
-in the same complete migration. Any definition mismatch is reported by
+unless the Canonical Field Registry is changed in the same complete
+migration. Any definition mismatch is reported by
 `docs/STATUS.md`; no projection becomes a second field authority.
 
 ## Lifecycle

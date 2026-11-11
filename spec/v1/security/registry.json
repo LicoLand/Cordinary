@@ -8,7 +8,7 @@
   "adversaryModelPath": "spec/v1/security/adversary-model.json",
   "formalBindingsPath": "spec/v1/security/formal-bindings.json",
   "proofEvidencePath": "formal/evidence.json",
-  "proofEvidenceDigest": "74cf8df346a261164a097732b8fa6e03471d63104ae5001e5ccb6273b34f38e5",
+  "proofEvidenceDigest": "64589a9ed234d1327f5d019cf042a3c947497cfc1bd54e51fe5a15ebf383aa41",
   "proofDoesNotDefineProtocol": true,
   "downstreamEvidenceDoesNotAdvanceDefinition": true,
   "missingMandatoryBindingPolicy": "line-ineligible"

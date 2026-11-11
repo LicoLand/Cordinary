@@ -12,10 +12,10 @@ This record is explanatory. The
 | Decision status | `DECIDED` |
 | Definition status | `SPECIFIED` |
 | Candidate spellings | affiliation expiry, guarantor expiry, binding lifetime |
-| Candidate layer | AFFILIATE result and protected StationAffiliation |
+| Candidate layer | Offline-issued affiliation statement and protected StationAffiliation |
 | Observer set | Affiliating Endpoint and Station; peer Endpoints under protection |
 | Existing authority | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md) |
-| Authority targets | The HTTPS Transport AFFILIATE and Identity affiliation schemas, grammar, policy, and corpora |
+| Authority targets | The offline-issued affiliation statement and Identity affiliation schemas, grammar, policy, and corpora |
 | Predecessor or successor | None |
 | Current conclusion | Every Station-accepted affiliation commitment has one finite Station-selected upper bound no later than the signing descriptor's expiry. |
 
@@ -26,11 +26,11 @@ service commitment?
 
 ## Role in communication
 
-B selects and signs the value in an accepted AFFILIATE result. The Endpoint
-projects it unchanged into `StationAffiliation`; peers stop accepting the entry
-after the bound.
+B selects and signs the value when it issues the affiliation statement
+offline at admission-credential minting. The Endpoint projects it unchanged
+into `StationAffiliation`; peers stop accepting the entry after the bound.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Bounds how long Station acceptance can support a current affiliation so stale
 service relationships cannot remain authoritative indefinitely.
@@ -45,7 +45,7 @@ identity or turning affiliation into a promise of service availability.
 | Property | Finding |
 | --- | --- |
 | Semantic type | Unsigned Unix seconds |
-| Presence | Mandatory in accepted AFFILIATE result and StationAffiliation |
+| Presence | Mandatory in the issued affiliation statement and StationAffiliation |
 | Values or range | Within fixed profile maximum and no later than descriptor `notAfter` |
 | Canonical representation | Deterministic unsigned integer |
 | Invalid input | Missing, expired, beyond profile maximum, or later than descriptor expiry fails closed; never silently truncated |
@@ -54,7 +54,7 @@ identity or turning affiliation into a promise of service availability.
 
 | Test | Finding |
 | --- | --- |
-| Required action | Bound replay and force periodic Station re-acknowledgement of affiliation. |
+| Required action | Bound replay and force periodic Station re-issuance of the affiliation statement. |
 | Field-level necessity | Descriptor expiry bounds a key/descriptor, not one Endpoint-specific commitment. |
 | Removal consequence | A signed affiliation can be presented indefinitely. |
 | Derivation | A peer cannot derive Station-local commitment lifetime. |
@@ -97,7 +97,7 @@ evidence.
 
 ## Decision history
 
-The global-affiliation review admitted a separate Station-selected expiry and
+The global-affiliation the decision admitted a separate Station-selected expiry and
 explicitly selected reject, not accept-and-cap, when it exceeds descriptor
 validity.
 

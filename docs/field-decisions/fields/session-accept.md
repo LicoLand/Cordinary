@@ -27,7 +27,7 @@ from FIRST-PACKET-COMMITTED/AWAITING-ACCEPT to ESTABLISHED. An exact committed
 replay returns identical bytes; a conflicting redemption returns typed
 consumed, and neither path permits fallback.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Provides explicit mutual key-possession confirmation for asynchronous
 establishment while retaining Endpoint authority and separating session
@@ -68,7 +68,7 @@ cross-session replay.
 
 ## Decision history
 
-Repository review on 2026-08-31 adopted the full HMAC-SHA-256 confirmation,
+The decision adopted the full HMAC-SHA-256 confirmation,
 transcript/context binding, exact replay idempotency, atomic commit, and
 no-Station-authority rule. The exact labels, byte projection, schema, and
 vectors are closed by the linked machine authority.

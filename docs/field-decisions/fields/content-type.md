@@ -28,7 +28,7 @@ Protection and Generic Message validation. The successor leaves ordinary
 application decoding entirely at the application boundary; LicoArc validates
 only the discriminator itself and reserved Control Payload grammars.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Retiring LicoArc interpretation of ordinary application `contentType` preserves compact dispatch while returning Payload schema authority to the application boundary.
 
@@ -96,10 +96,9 @@ representation open. The Canonical Field Registry selected a mandatory
 registered `uint32`; the future governed registry must bind each value to one
 exact schema and lifecycle without importing product commands into the core.
 
-LicoArc review on 2026-08-03 closed the need for two LicoArc-owned content
+The decision closed the need for two LicoArc-owned content
 semantics for resumable attachments without adding a Message kind or allowing
-an application-defined chunk grammar. A later overhead and Payload-authority
-review on the same date retired the broader application-schema scope in favor
+an application-defined chunk grammar. A later overhead and Payload-authority decision retired the broader application-schema scope in favor
 of `FLD-content-type-user-intent`.
 
 ## Definition evidence

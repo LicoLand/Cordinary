@@ -26,7 +26,7 @@ Both Endpoints resolve chunks and receive state under the exact declaring
 Message and attachment descriptor. No Station, Route, connection, storage
 object, or token issuer participates in attachment identity.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Reusing the declaring `messageId` and `attachmentId` keeps recovery identity
 stable without adding a bearer token or globally linkable transfer namespace.
@@ -75,7 +75,7 @@ duplicate-authority question is self-contained.
 
 Existing-identity, random-identifier, bearer-token, and carrier-handle
 alternatives were closed during `OPEN`. The existing tuple already supports
-the required action, so LicoArc review on 2026-08-03 moved the duplicate field
+the required action, so the decision moved the duplicate field
 directly to `REJECTED` and recorded the active identity owner in the Field
 Registry.
 

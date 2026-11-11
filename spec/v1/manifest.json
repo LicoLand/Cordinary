@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "manifestVersion": "licoarc.protocol-line-manifest.v1",
   "wireId": "licoarc.protocol-line.v1",
-  "protocolLineId": "c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08",
+  "protocolLineId": "e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18",
   "generation": 1,
   "lifecycle": "Candidate",
   "definitionStatus": "COMPLETE",
@@ -12,7 +12,7 @@
   "protectionProfileCatalog": "spec/protection-profiles.json",
   "fieldRegistry": {
     "path": "spec/FIELD-REGISTRY.md",
-    "sourceDigest": "b12222aa376c1d83d885b2d9c29063c7f5a11d14b719b76b9afa3704fddd131d",
+    "sourceDigest": "a9b9e1535c5f5f639c96bda1d14a8d3039aeb87e41eed0ea8c1edaf5b61c8812",
     "authority": "canonical-field-registry"
   },
   "capabilities": [
@@ -47,16 +47,6 @@
       "sourceDigest": "1b65d55ecb15d67ff8a06bf6542fc33a92ef6ecb7ab25dea997c3313b79a346b"
     },
     {
-      "capabilityId": "licoarc.https-transport.v1",
-      "version": 1,
-      "definitionStatus": "COMPLETE",
-      "semanticIdentity": "9acd5f74119612b3479d908a1c72a8a86d47a35d001cad8049e00e7341e449c5",
-      "sourceManifestPath": "spec/v1/transport/source-manifest.json",
-      "sourceRoots": [],
-      "sourcePaths": [],
-      "sourceDigest": "418c4da90461d7c985af8e3c5a66314e19c9c3f178271e2a70118e314c156924"
-    },
-    {
       "capabilityId": "licoarc.identity.v1",
       "version": 1,
       "definitionStatus": "COMPLETE",
@@ -64,7 +54,17 @@
       "sourceManifestPath": "spec/v1/identity/source-manifest.json",
       "sourceRoots": [],
       "sourcePaths": [],
-      "sourceDigest": "808409a4f3ddcbe7796b19ca3d2128faa33a3f6c5d1973067ea45f3725435bf8"
+      "sourceDigest": "299d6746a50d7e8f2bf81cb7a5ab183e90ec38d53c2df3f67c8ccd882778240d"
+    },
+    {
+      "capabilityId": "licoarc.mailbox-transport.v1",
+      "version": 1,
+      "definitionStatus": "COMPLETE",
+      "semanticIdentity": "9dd855336c8ee3044511f32c61d30f09ea13601638e59114b11058a7f1f09133",
+      "sourceManifestPath": "spec/v1/transport/source-manifest.json",
+      "sourceRoots": [],
+      "sourcePaths": [],
+      "sourceDigest": "b6f61ab6fdeade404580b4bc0f263d52838b090c8050cd45c2de63d36973f87a"
     },
     {
       "capabilityId": "licoarc.pairwise-protection.v1",
@@ -74,7 +74,7 @@
       "sourceManifestPath": "spec/v1/protection/source-manifest.json",
       "sourceRoots": [],
       "sourcePaths": [],
-      "sourceDigest": "cd07cdc2b5e7c99f2fbe8fe87ef202f6c87389f0e379957913f4e38ca1590f97"
+      "sourceDigest": "c13b6e80dc63d7c2844dabf003856a8b91ebd1ce341ddd0343bba989b775a936"
     },
     {
       "capabilityId": "licoarc.protocol-foundation.v1",

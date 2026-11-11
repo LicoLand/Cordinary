@@ -10,13 +10,12 @@ Lico Arc Protocol authority and the rules each location follows.
 | `spec/README.md` | Specification lifecycle and layout | [../spec/README.md](../spec/README.md) |
 | `spec/v1/manifest.json` | Explicit source and output manifest for the v1 bundle | [../spec/v1/manifest.json](../spec/v1/manifest.json) |
 | `spec/v1/requirement-registry.schema.json` | Shared closed schema for v1 normative requirement registries | [../spec/README.md](../spec/README.md) |
-| `spec/v1/` | Current Protocol Line capability schemas, registries, policies, and runtime sources | [protocols/foundation-v1.md](protocols/foundation-v1.md) |
+| `spec/v1/` | Current Protocol Line capability schemas, registries, policies, and runtime sources: `foundation/`, `identity/`, `protection/`, `messaging/`, `reliable/`, `transport/`, `group/`, `governance/`, `security/`, plus the shared `schemas/` directory | [protocols/foundation-v1.md](protocols/foundation-v1.md) |
 | `conformance/v1/` | Synthetic initial V1 capability corpora and requirement-to-case mapping | [conformance/verification.md](conformance/verification.md) |
 | `artifacts/v1/` | Generated content-addressed Candidate bundles | [../ARCHITECTURE.md](../ARCHITECTURE.md) |
 | `tools/` | Maintainer tooling (artifact generator) | [RUNBOOK.md](RUNBOOK.md) |
 | `tests/` | Conformance and integrity tests | [RUNBOOK.md](RUNBOOK.md) |
 | `docs/` | Formal documentation | [README.md](README.md) |
-| `docs/DECISION-LIFECYCLE.md` | Canonical decision process and independent decision-track boundary | [DECISION-LIFECYCLE.md](DECISION-LIFECYCLE.md) |
 | `docs/algorithm-decisions/` | Non-normative public algorithm-decision records and closed inventory | [algorithm-decisions/README.md](algorithm-decisions/README.md) |
 | `docs/field-decisions/` | Non-normative public field-admission records, per-field reviews, and complete candidate index | [field-decisions/README.md](field-decisions/README.md) |
 
@@ -34,8 +33,7 @@ Lico Arc Protocol authority and the rules each location follows.
 - Examples and fixtures contain only synthetic values.
 - Algorithm and Message Field Decision Workspaces do not enter a Protocol Line
   source closure. Their `OPEN` and `READY` rows are questions, while `DECIDED`
-  rows must reference an existing product, architecture, or machine authority.
-  Their tracks and statuses remain independent under
-  [the canonical lifecycle](DECISION-LIFECYCLE.md).
+  rows must reference an existing architecture, registry, or machine authority.
+  Their tracks and statuses remain independent.
 - `docs/plans/`, `docs/reports/`, `cache/`, and `build/` are local-only and
   ignored; they must never contain tracked material.

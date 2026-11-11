@@ -26,7 +26,7 @@ The sender assigns the identifier and the receiver uses it only within the
 Generic Message's attachment scope. It is not a Station resource locator,
 retrieval authority, or global content identity.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Retiring the descriptor-and-chunk-only scope lets protected receive-state
 reports reuse the same attachment identity without minting a recovery
@@ -50,7 +50,7 @@ resources and is not authorized by this record.
 The field was admitted for unambiguous message-local correlation without
 overloading a digest or transport retrieval reference.
 
-LicoArc review on 2026-08-03 retired this bounded placement scope after
+The decision retired this bounded placement scope after
 `FLD-attachment-id-recovery` admitted the same Message-scoped identity in
 Attachment Receive State. The successor creates no transfer identifier,
 locator, or compatibility alias.

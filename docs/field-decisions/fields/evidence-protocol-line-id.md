@@ -26,7 +26,7 @@ The signing Endpoint places the selected line identity in each checkpoint. The
 peer verifies equality with the established session; a disclosed verifier uses
 the same value to resolve the complete evidence contract offline.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Makes each disclosed checkpoint independently interpretable under one immutable Protocol Line without relying on a live session, Station, or implementation.
 
@@ -60,7 +60,7 @@ evidence closure are wholly LicoArc-owned.
 ## Decision history
 
 Ordinary established records previously removed repeated line identity to save
-traffic. LicoArc review on 2026-08-03 admitted this evidence-only repetition
+traffic. The decision admitted this evidence-only repetition
 because transferability changes the observer from a live peer to an independent
 verifier and therefore changes the derivability test.
 

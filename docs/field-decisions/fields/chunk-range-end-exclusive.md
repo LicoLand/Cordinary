@@ -27,7 +27,7 @@ The sender subtracts start from end with checked arithmetic, validates the
 derived count and global request bound, and never interprets the value as a
 byte length or unbounded suffix.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Closes each half-open recovery interval unambiguously so independent Endpoints
 compute the same bounded retransmission set.
@@ -77,8 +77,7 @@ amplification question is self-contained.
 ## Decision history
 
 The question advanced from `OPEN` to `READY` after inclusive, exclusive,
-open-ended, overflow, adjacency, and amplification cases were closed. LicoArc
-review on 2026-08-03 selected the explicit exclusive chunk index, updated the
+open-ended, overflow, adjacency, and amplification cases were closed. The decision selected the explicit exclusive chunk index, updated the
 Field Registry, and moved the record to `DECIDED`.
 
 ## Definition evidence

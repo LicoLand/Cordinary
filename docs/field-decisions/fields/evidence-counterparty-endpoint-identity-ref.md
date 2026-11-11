@@ -26,7 +26,7 @@ The signer identifies the other Endpoint in the pairwise context. The peer and
 later verifier require that identity to match every covered statement. This is
 context binding, not a restriction on who may verify evidence after disclosure.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Binds transferable evidence to the exact peer relationship so a valid statement cannot be repurposed as an assertion about another Endpoint.
 
@@ -60,7 +60,7 @@ transferability are wholly LicoArc-owned.
 
 ## Decision history
 
-LicoArc review on 2026-08-03 admitted this field together with the signer
+The decision admitted this field together with the signer
 identity. The two roles remain distinct so evidence never infers a recipient,
 acceptor, or effect producer from one signature alone.
 

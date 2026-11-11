@@ -35,7 +35,7 @@ regular participant; `state-authority` is the only role eligible for the
 Protocol-Line state-transition operations. Neither role grants a product,
 account, human, Station, or Network permission.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Makes protected Group state-transition authorization deterministic while
 keeping product permissions and human or device identity outside the three
@@ -115,7 +115,7 @@ lifecycle; the LicoArc-owned protocol-role question is self-contained.
 
 ## Decision history
 
-LicoArc review admitted the minimal `member | state-authority` enum because the
+The decision admitted the minimal `member | state-authority` enum because the
 Group state algorithm requires an interoperable authorization distinction, but
 rejected product permission sets and identity claims. This Message Field Decision does
 not select the Group algorithm; `ALG-group-state-evolution` remains an

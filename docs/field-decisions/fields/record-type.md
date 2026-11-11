@@ -26,7 +26,7 @@ The sending Endpoint produced the discriminator and the receiving Endpoint
 dispatched the authenticated record. The retired value set identified protocol
 form but had no distinct record for mandatory transferable evidence.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Retiring a protected-record union without `evidenceCheckpoint` prevents Endpoint statements from remaining session-authenticated but non-transferable.
 
@@ -61,7 +61,7 @@ state-transition distinction is self-contained.
 
 The field was admitted to prevent ambiguous parsing and cross-type confusion.
 The Endpoint-wide affiliation redesign added `affiliationUpdate` as a separate
-state machine. LicoArc review on 2026-08-03 retired this exact value set after
+state machine. The decision retired this exact value set after
 mandatory transferable Endpoint attribution required a dedicated
 self-authenticating state machine. `FLD-record-type-evidence-checkpoint`
 preserves every prior value and adds the only successor value.

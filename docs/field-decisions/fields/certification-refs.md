@@ -25,7 +25,7 @@ Discovery participants may resolve exact immutable certification statements
 for local policy evaluation without embedding those statements in the
 descriptor.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Allows bounded, independently verifiable governance evidence without making
 one registry, operator, or Station a mandatory federation trust root.
@@ -43,8 +43,7 @@ federation roots or Endpoint admission decisions.
 
 ## Decision history
 
-Repository review admitted optional content-addressed references on
-2026-08-02 while preserving final endpoint policy. This detail page is
+The decision admitted optional content-addressed references while preserving final endpoint policy. This detail page is
 explanation and history, not a second specification; only
 `FIELD-REGISTRY.md` is normative.
 

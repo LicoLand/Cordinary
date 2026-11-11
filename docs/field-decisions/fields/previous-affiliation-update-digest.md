@@ -30,7 +30,7 @@ The Endpoint produces a digest of the prior canonical logical Affiliation
 Update. Every peer compares it with retained state before accepting the
 successor. Neither old nor new Station participates in state ordering.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Proves exact succession of global Station affiliation so migration is
 rollback-resistant, fork-detectable, and independent of the old Station's
@@ -100,7 +100,7 @@ above.
 
 ## Decision history
 
-The Endpoint-wide affiliation review selected an immediate-parent digest over
+The Endpoint-wide affiliation decision selected an immediate-parent digest over
 old-Station identifiers, patches, and old-Station approval. It is a new global
 state chain and does not reuse the relationship Route predecessor.
 

@@ -26,7 +26,7 @@ The exact profile parses and authenticates its own frame, derives the inner
 record boundary, and rejects invalid trailing bytes. Common Generic Messaging
 does not select or measure padding.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Keeping padding length derivable inside one Protection Profile avoids duplicate size authority and spends no common wire bytes on traffic-shaping metadata.
 
@@ -61,7 +61,7 @@ self-contained.
 
 ## Decision history
 
-LicoArc review on 2026-08-03 rejected the common field and assigned the closed
+The decision rejected the common field and assigned the closed
 padding grammar and traffic caps to each exact Protection Profile. The later
 performance first decision rejected that remaining profile-owned grammar;
 `FLD-protected-padding-absence` is the successor and does not rewrite this

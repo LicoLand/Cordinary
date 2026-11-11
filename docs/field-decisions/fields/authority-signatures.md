@@ -25,7 +25,7 @@ Which bytes authorize one complete authority successor?
 The applicable predecessor keys sign the canonical state hash projection;
 validators exclude this collection from that hash and require the exact profile set.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Authenticates user-controlled authority transitions without infrastructure signatures.
 
@@ -60,8 +60,7 @@ Bounded public-key work per state; deterministic exclusion avoids recursive hash
 
 ## Decision history
 
-The implementation selected this field on 2026-09-08 to realize the
-authorized Endpoint confirmation outcome.
+The decision admitted this field into the initial V1 definition.
 
 ## Definition evidence
 

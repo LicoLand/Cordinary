@@ -25,7 +25,7 @@ Which value makes exact confirmation retry idempotent and changed-content reuse 
 The confirming Endpoint generates it; the sender stores its exact authenticated
 content binding. Exact replay is idempotent and unequal reuse rejects.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Provides bounded replay-safe Endpoint finality without carrier authority.
 
@@ -61,8 +61,7 @@ content comparison prevents substitution.
 
 ## Decision history
 
-The implementation selected this field on 2026-09-08 to realize the
-authorized Endpoint confirmation outcome.
+The decision admitted this field into the initial V1 definition.
 
 ## Definition evidence
 

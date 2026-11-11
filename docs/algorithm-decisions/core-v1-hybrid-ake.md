@@ -8,7 +8,7 @@
 | Decision ID | `ALG-core-v1-hybrid-ake` |
 | Decision status | `DECIDED` |
 | Definition status | `SPECIFIED` |
-| Existing authority | [Final Protocol Vision](../../PRODUCT.md#final-protocol-vision) and [Pairwise Protection architecture](../../ARCHITECTURE.md#3-pairwise-protection) |
+| Existing authority | [stable-core Profile sources](../../spec/v1/protection/) and [pairwise state architecture](../../ARCHITECTURE.md#user-authority-and-pairwise-state-architecture) |
 | Authority targets | `spec/v1/protection/`, `spec/v1/protection/registry.json`, `spec/FIELD-REGISTRY.md`, `formal/`, `conformance/v1/protection/`, `spec/v1/manifest.json`, and `spec/protocol-lines.json` |
 | Predecessor or successor | Supersedes the ratchet-establishment scope of `ALG-baseline-pairwise-protection-suite`; the retired high-assurance construction has no active successor. |
 
@@ -132,8 +132,7 @@ Expected bytes and outcomes must be derived from this Prototype in
 
 ## Decision outcome
 
-`OPEN → READY → DECIDED` is closed in this bounded authority change. The
-explicit outcome adopts the `stable-core` Hybrid AKE, final-standard
+`DECIDED`: the outcome adopts the `stable-core` Hybrid AKE, final-standard
 primitive set, `paired-one-time` redemption, full SessionAccept HMAC,
 canonical transcript binding, no-fallback rule, and atomic failure boundary.
 The joined `spec/v1/protection/` authority, formal bindings, conformance

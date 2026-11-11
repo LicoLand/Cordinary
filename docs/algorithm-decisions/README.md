@@ -1,15 +1,17 @@
 # Algorithm Decision Workspace
 
 This directory is the public, non-normative decision workspace for
-implementation-neutral algorithms. It is governed by the
-[LicoArc Decision Lifecycle](../DECISION-LIFECYCLE.md) and is independent from
-the [Message Field Decision Workspace](../field-decisions/README.md).
+implementation-neutral algorithms. It is the Algorithm Decision track and is
+independent from the
+[Message Field Decision Workspace](../field-decisions/README.md).
 
 An Algorithm Decision selects or rejects one algorithm, composition, or
 bounded procedure and records its exact LicoArc Algorithm Prototype. It cannot
-add, remove, place, or encode a wire field. A `DECIDED` record links durable
-intent; `SPECIFIED` means its exact normative definition is closed in tracked
-LicoArc sources.
+add, remove, place, or encode a wire field. Decision status is one of `OPEN`,
+`READY`, `DECIDED`, `REJECTED`, or `RETIRED`; the independent definition
+status is `NOT-SPECIFIED`, `PARTIAL`, or `SPECIFIED`. A `DECIDED` record links
+durable intent; `SPECIFIED` means its exact normative definition is closed in
+tracked LicoArc sources.
 
 Dependencies, language providers, implementation work, executable
 interoperability, device results, audits, packages, releases, deployment, and

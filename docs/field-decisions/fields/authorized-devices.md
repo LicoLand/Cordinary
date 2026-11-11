@@ -26,7 +26,7 @@ which named authorizations were revoked?
 The authority-state signer publishes complete entries; validators compare the
 whole successor roster and reject silent additions, removals, or rewrites.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Authorizes multiple distinct Endpoints without merging them or trusting an
 infrastructure device list.
@@ -65,8 +65,7 @@ prevents silent roster changes and duplicate entries.
 
 ## Decision history
 
-The implementation selected this field on 2026-09-08 to realize the
-authorized Endpoint confirmation outcome.
+The decision admitted this field into the initial V1 definition.
 
 ## Definition evidence
 

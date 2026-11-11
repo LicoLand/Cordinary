@@ -25,7 +25,7 @@ Counters may select a ratchet key, support skipped-message recovery, identify
 epochs, reject replay, or order stream chunks. These are distinct roles and
 must not be collapsed into one field without proof.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Keeping counters inside each Protection Profile binds ordering, replay,
 overflow, and skipped-state rules to the exact ratchet that gives them
@@ -91,7 +91,7 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
 
 ## Decision history
 
-The review first left the representation open because replay and skipped-key
+The original decision first left the representation open because replay and skipped-key
 handling clearly need ordered state while different constructions encode it
 differently. The canonical registry resolved the common-layer question, and
 the stable-core Profile now closes the exact `PN` and `N` representation,

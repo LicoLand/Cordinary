@@ -12,7 +12,7 @@ specification; normative field semantics come only from the Field Registry.
 | Decision status | `DECIDED` |
 | Definition status | `SPECIFIED` |
 | Existing authority | [`FIELD-REGISTRY.md`](../../../spec/FIELD-REGISTRY.md) |
-| Current conclusion | A non-accepted Station result conditionally requires `failureClass`, a closed enum of `invalidRequest`, `unsupportedProfile`, `targetUnavailable`, `packetTooLarge`, `capacityUnavailable`, `rateLimited`, `conflict`, or `internalUnavailable`. |
+| Current conclusion | A non-accepted Station result conditionally requires `failureClass`, a closed enum of `invalidRequest`, `targetUnavailable`, `packetTooLarge`, `mailboxFull`, or `internalUnavailable`. |
 
 ## Question
 
@@ -24,14 +24,14 @@ placement, visibility, and trust boundary apply?
 Calling Endpoints classify a non-accepted Station operation result without
 depending on free-form, implementation-specific error text.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Classifies one Station operation failure deterministically while keeping
 transport outcomes separate from Endpoint acceptance and effect.
 
 ## Field model and trade-offs
 
-The value is exactly one of the eight registry-listed classes. It is absent
+The value is exactly one of the five registry-listed classes. It is absent
 for accepted results and cannot be extended through an unknown core value.
 
 ## Visibility and trust
@@ -42,8 +42,7 @@ delivery, or application effect.
 
 ## Decision history
 
-Repository review admitted a closed privacy-minimal failure vocabulary on
-2026-08-02. This record is explanation and history, not a second
+The decision admitted a closed privacy-minimal failure vocabulary. This record is explanation and history, not a second
 specification; normative semantics come only from `FIELD-REGISTRY.md`.
 
 ## Definition evidence

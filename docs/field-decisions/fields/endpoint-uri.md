@@ -24,7 +24,7 @@ placement, visibility, and trust boundary apply?
 Discovery consumers use the URI with its paired Transport Profile to locate a
 Station listener and attempt a connection.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Locates a Station listener without allowing hosting or address changes to
 redefine Station or Endpoint identity.
@@ -44,7 +44,7 @@ proof that the listener is honest or available.
 
 ## Decision history
 
-Repository review admitted a location-only absolute URI on 2026-08-02 and
+The decision admitted a location-only absolute URI and
 kept Station identity independent of it. This record is explanatory history,
 not a second specification; only `FIELD-REGISTRY.md` defines normative
 semantics.

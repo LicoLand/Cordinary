@@ -27,7 +27,7 @@ The receiver associates a protected record with an earlier request or stream.
 The value does not establish transport delivery, global conversation identity,
 or application authorization.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Retiring the narrow relation scope lets attachment recovery bind to the exact
 declaring Message without inventing a parallel correlation namespace.
@@ -95,7 +95,7 @@ open relation graph while still supporting asynchronous, out-of-order
 exchange. The canonical registry therefore admitted `relatesTo` and rejected
 a separate correlation identifier namespace.
 
-LicoArc review on 2026-08-03 retired this bounded placement scope after
+The decision retired this bounded placement scope after
 `FLD-correlation-id-recovery` reused the same field for protected Attachment
 Receive State. The successor preserves direct Message identity and adds no
 correlation namespace.

@@ -28,7 +28,7 @@ not routine successful chunk confirmation, reports attachment progress. The
 confirmation's canonical statement must join a valid checkpoint before the
 stage becomes durable peer-visible evidence.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Shares one authority-separated confirmation stage across a bounded Message set while keeping attachment progress on compact recovery state.
 
@@ -68,9 +68,9 @@ control-traffic question is self-contained.
 ## Decision history
 
 The predecessor separated Endpoint stages but later acquired a routine
-per-chunk checkpoint scope. LicoArc review on 2026-08-03 preserved the two
+per-chunk checkpoint scope. The decision preserved the two
 stages, added bounded grouping, moved normal attachment progress to receive
-state, and retired the broader predecessor. The transferable-evidence review
+state, and retired the broader predecessor. The transferable-evidence decision
 kept the enum unchanged and added a cross-record checkpoint before finality
 obligation rather than repeating signatures in this field.
 

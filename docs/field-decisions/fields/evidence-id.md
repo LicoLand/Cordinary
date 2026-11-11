@@ -25,7 +25,7 @@ necessary for retry or evidence disclosure?
 A derived digest lets peers deduplicate exact checkpoint retransmission and lets
 verification packages name the same immutable object without another authority.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Deriving checkpoint identity from its complete canonical signed bytes preserves idempotency without another transmitted identifier or conflict surface.
 
@@ -55,7 +55,7 @@ canonical signed bytes.
 
 ## Decision history
 
-LicoArc review on 2026-08-03 rejected the explicit field after determining that
+The decision rejected the explicit field after determining that
 all required equality and retry behavior is deterministic from the signed
 object itself.
 

@@ -27,7 +27,7 @@ relation, attachment identity, index, content type, and bytes. After all
 chunks exist, `contentDigest` verifies the exact raw-byte sequence committed
 by the descriptor.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Using Endpoint protection for each chunk and `contentDigest` for the complete
 attachment avoids redundant digest metadata without weakening integrity.
@@ -75,7 +75,7 @@ question is self-contained.
 
 Omission, common digest, and protection-owned alternatives were closed during
 `OPEN`. Existing integrity authorities made the field redundant and
-potentially conflicting, so LicoArc review on 2026-08-03 moved it directly to
+potentially conflicting, so the decision moved it directly to
 `REJECTED` and recorded the active owners in the Field Registry.
 
 ## Definition evidence

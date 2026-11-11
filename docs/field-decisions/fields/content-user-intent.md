@@ -26,7 +26,7 @@ application consumes it. LicoArc protects, frames, bounds, and transports
 those bytes without semantic interpretation or transformation. Reserved
 attachment control Payloads remain protocol-owned and strictly parsed.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Carries user-intent bytes unchanged and opaque to LicoArc while allowing only LicoArc-owned control payloads to receive protocol grammar validation.
 
@@ -68,7 +68,7 @@ boundary is self-contained.
 ## Decision history
 
 The predecessor admitted generic content bytes and also assigned LicoArc an
-exact-schema interpretation. LicoArc review on 2026-08-03 renamed the field to
+exact-schema interpretation. The decision renamed the field to
 `payload`, made ordinary bytes explicitly user-owned, retained strict control
 grammars only for LicoArc content, and retired the broader predecessor.
 

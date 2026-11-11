@@ -28,7 +28,7 @@ creating a second logical Message. Each attachment chunk preserves its own
 Message identity; a changed Attachment Receive State snapshot receives a new
 identity while retry of the same snapshot preserves it.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Keeps one protected intent stable across retry, restart, re-protection, and
 route migration so deduplication does not duplicate effects.
@@ -101,7 +101,7 @@ unpredictable `ID128`, stable across retry, re-protection, and Route change,
 with closed generation, state bounds, conflict handling, and conformance
 vectors.
 
-LicoArc review on 2026-08-03 closed the persistence role for attachment
+The decision closed the persistence role for attachment
 recovery: chunk Message identity survives retry and migration, and a repeated
 receive-state `messageId` is processed idempotently without extending any
 `ATTACHMENT_RECOVERY_WINDOW` boundary. An older non-empty request cannot reopen

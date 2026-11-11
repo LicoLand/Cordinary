@@ -30,7 +30,7 @@ The Endpoint copies the digest of the exact logical Affiliation Update into a
 Route Update. The peer resolves it to its last accepted global state and
 validates every Route's `stationId` and `affiliationCommitment` membership.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Makes every private Route depend on one exact global affiliation state so
 routing cannot outlive or bypass a completed Station migration.
@@ -101,7 +101,7 @@ server-owned identity/state coupling.
 
 ## Decision history
 
-Threat review required separation of Endpoint-wide affiliation from
+Threat analysis required separation of Endpoint-wide affiliation from
 relationship-scoped Routes. This digest was admitted as the minimum explicit
 dependency edge between those authorities.
 

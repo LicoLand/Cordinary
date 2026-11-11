@@ -33,7 +33,7 @@ replacing private transport candidates, and separately validates
 `affiliationStateDigest`. The value is Endpoint-authenticated, not supplied or
 ordered by a Station.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Proves exact succession of relationship-specific Routes so private Handle
 replacement remains ordered across migration, retry, and reconnect.
@@ -124,9 +124,9 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
 ## Decision history
 
 The omission option, epoch-only ordering, explicit old-Station identifiers,
-old-Station approval, and predecessor digest were reviewed. LicoArc review
+old-Station approval, and predecessor digest were reviewed. The decision
 selected the digest because it is the least exposed value that proves exact
-succession for a private Route snapshot. Later threat review moved the global
+succession for a private Route snapshot. The later threat decision moved the global
 primary Station fact into `stationAffiliations`; this field now owns only the
 relationship Route chain. The Canonical Field Registry, Identity policy and
 schema now close safe-integer bounds, SHA-256 logical digests, bounded retained

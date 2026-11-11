@@ -28,7 +28,7 @@ signature key has evidence-signing purpose. The peer or later verifier obtains
 that state and its bounded continuity proof independently and rejects any
 unresolved or unacceptable history.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Pins the exact identity-key authorization state needed to verify evidence across key rotation without repeating public keys in every checkpoint.
 
@@ -65,8 +65,8 @@ device, and key-list state is rejected as LicoArc authority.
 
 ## Decision history
 
-LicoArc review on 2026-08-03 rejected verification by bare `keyId` because that
-identifier is scoped to an authenticated identity context. The review admitted
+The decision rejected verification by bare `keyId` because that
+identifier is scoped to an authenticated identity context. The the decision admitted
 one exact state digest so transferable evidence remains resolvable through
 Endpoint-controlled continuity after migration and key rotation.
 

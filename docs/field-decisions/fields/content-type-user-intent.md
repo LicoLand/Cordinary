@@ -27,7 +27,7 @@ Payload to its application context. Reserved Protocol Line values select
 LicoArc-owned attachment control grammars; other values remain opaque to the
 Protocol Layer.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Uses one compact dispatch token while leaving ordinary application Payload semantics outside LicoArc and reserving protocol validation for LicoArc-owned control payloads.
 
@@ -67,8 +67,7 @@ Payload-authority question is self-contained.
 
 ## Decision history
 
-The predecessor selected a compact exact-schema discriminator. LicoArc review
-on 2026-08-03 narrowed protocol interpretation to LicoArc-owned control
+The predecessor selected a compact exact-schema discriminator. The decision narrowed protocol interpretation to LicoArc-owned control
 Payloads and retired the application-schema authority implicit in the broader
 record.
 

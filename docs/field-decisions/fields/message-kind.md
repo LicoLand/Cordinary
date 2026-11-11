@@ -28,7 +28,7 @@ content or namespaced extensions. Attachment chunks remain `streamChunk`;
 Attachment Receive State reuses `event` with one Protocol-Line-owned
 `contentType`, so recovery does not add a product or transport kind.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Defines a small application-neutral protected record core so independent
 Endpoints share deterministic state transitions without importing product
@@ -100,7 +100,7 @@ encoding open. The Canonical Field Registry and complete Messaging schema now
 select the protected semantic field `kind`, exact compact values including
 `streamChunk`, every valid variant, and fail-closed invalid unions.
 
-LicoArc review on 2026-08-03 confirmed that selective attachment recovery
+The decision confirmed that selective attachment recovery
 requires no seventh kind: a protected `event` reports receive state and
 existing `streamChunk` carries immutable raw-byte slices.
 

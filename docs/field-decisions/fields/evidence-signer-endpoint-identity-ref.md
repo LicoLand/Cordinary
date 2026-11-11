@@ -26,7 +26,7 @@ The signing Endpoint supplies its stable identity reference. The peer checks it
 against the authenticated relationship, and a disclosed verifier resolves it
 together with the exact signing identity state and signature key.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Attributes one bounded statement set to a portable Endpoint identity so verification survives session, Route, and Station migration.
 
@@ -64,7 +64,7 @@ rules used here.
 ## Decision history
 
 Portable Endpoint identity already survived Station migration in relationship
-state. LicoArc review on 2026-08-03 required the same stable identity to be
+state. The decision required the same stable identity to be
 explicit in each transferable checkpoint so proof verification never falls
 back to a session, Route, or Station directory.
 

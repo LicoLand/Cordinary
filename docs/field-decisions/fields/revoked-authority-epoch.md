@@ -11,7 +11,7 @@
 | Candidate spellings | `revokedAuthorityEpoch`, deletion time, or omission |
 | Candidate layer | Authorized Device entry |
 | Observer set | Endpoints validating user authority |
-| Existing authority | Explicit initial V1 user direction |
+| Existing authority | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md) |
 | Authority targets | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md), [identity schema](../../../spec/v1/identity/identity.schema.json), [labels](../../../spec/v1/identity/labels.json), [runtime grammar](../../../spec/v1/identity/runtime.cddl), [identity policy](../../../spec/v1/identity/identity.policy.json), and [identity corpus](../../../conformance/v1/identity/cases.json) |
 | Predecessor or successor | No predecessor. |
 | Current conclusion | A revoked device entry conditionally names the exact authority epoch that revoked it. |
@@ -25,7 +25,7 @@ How is revocation bound to one authorized transition without a wall clock?
 The revoking successor writes the epoch; validators require presence exactly
 for `revoked`, absence for `active`, and immutable preservation thereafter.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Keeps revocation ordered and rollback-detectable across Stations.
 
@@ -58,8 +58,7 @@ Constant-size comparison and no time-based expiry.
 
 ## Decision history
 
-The implementation selected this field on 2026-09-08 to realize the
-authorized Endpoint confirmation outcome.
+The decision admitted this field into the initial V1 definition.
 
 ## Definition evidence
 

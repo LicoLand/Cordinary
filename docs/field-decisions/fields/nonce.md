@@ -27,7 +27,7 @@ to its profile. The
 receiver must reproduce the exact nonce before authentication. A Station may
 carry visible nonce material but cannot choose accepted cryptographic state.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Keeping cryptographic nonce semantics inside the selected Protection Profile
 prevents a common field from being detached from its exact key and state
@@ -93,7 +93,7 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
 
 ## Decision history
 
-The original review remained open because nonce uniqueness is mandatory but
+The original decision remained open because nonce uniqueness is mandatory but
 transmission is construction-specific. The canonical registry resolved the
 common-layer question, and the stable-core Profile now closes its derived
 nonce construction, domain separation, counter bound, retry, rollback,

@@ -24,9 +24,7 @@ test("public projections mirror current manifest state and keep the definition-o
   const manifest = readJson("spec/v1/manifest.json");
   const english = read("README.md");
   const chinese = read("README.zh-CN.md");
-  const product = read("PRODUCT.md");
-  const lifecycle = read("docs/DECISION-LIFECYCLE.md");
-  for (const text of [english, product, lifecycle]) assert.match(text, /definition|protocol meaning/i);
+  assert.match(english, /definition|protocol meaning/i);
   for (const projection of [english, chinese]) {
     assert.match(projection, new RegExp(escapeRegExp(manifest.wireId), "u"));
     assert.match(projection, new RegExp(escapeRegExp(manifest.lifecycle), "u"));

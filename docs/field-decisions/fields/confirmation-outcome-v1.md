@@ -25,7 +25,7 @@ Which exact Endpoint result drives the stage transition independently of Station
 The receiving Endpoint reports the outcome; the sender requires exact
 authentication and applies its stage-specific result rules.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Lets peer Endpoints converge on a bounded result without carrier authority.
 
@@ -59,8 +59,7 @@ Constant-size field with deterministic conditional checks.
 
 ## Decision history
 
-The implementation selected this field on 2026-09-08 to realize the
-authorized Endpoint confirmation outcome.
+The decision admitted this field into the initial V1 definition.
 
 ## Definition evidence
 

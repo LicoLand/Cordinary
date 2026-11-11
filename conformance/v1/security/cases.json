@@ -38,11 +38,11 @@
           },
           {
             "sourcePath": "spec/v1/security/formal-bindings.json",
-            "sha256": "490d3dca1f4200589018966beae81ff6a75705f00135a13970cc549e708089a3"
+            "sha256": "f2b9b9598ee886f5a585e1406ab70f2275a4e4d21f29167fa3d9ed74894d4ad2"
           },
           {
             "sourcePath": "spec/v1/security/registry.json",
-            "sha256": "3e834aa185a98e86f0b53248f27f741ca372bb1b535e92665fbb8c46616aa1f1"
+            "sha256": "63fa89d92d51df2de4a931228a490e27390ed6e9f6d608aa46f39e5b60d3347e"
           }
         ],
         "catalogs": [
@@ -59,7 +59,7 @@
               "adversaryModelPath": "spec/v1/security/adversary-model.json",
               "formalBindingsPath": "spec/v1/security/formal-bindings.json",
               "proofEvidencePath": "formal/evidence.json",
-              "proofEvidenceDigest": "74cf8df346a261164a097732b8fa6e03471d63104ae5001e5ccb6273b34f38e5",
+              "proofEvidenceDigest": "64589a9ed234d1327f5d019cf042a3c947497cfc1bd54e51fe5a15ebf383aa41",
               "proofDoesNotDefineProtocol": true,
               "downstreamEvidenceDoesNotAdvanceDefinition": true,
               "missingMandatoryBindingPolicy": "line-ineligible"
@@ -635,7 +635,7 @@
               "adversaryModelPath": "spec/v1/security/adversary-model.json",
               "formalBindingsPath": "spec/v1/security/formal-bindings.json",
               "proofEvidencePath": "formal/evidence.json",
-              "proofEvidenceDigest": "74cf8df346a261164a097732b8fa6e03471d63104ae5001e5ccb6273b34f38e5",
+              "proofEvidenceDigest": "64589a9ed234d1327f5d019cf042a3c947497cfc1bd54e51fe5a15ebf383aa41",
               "proofDoesNotDefineProtocol": true,
               "downstreamEvidenceDoesNotAdvanceDefinition": true,
               "missingMandatoryBindingPolicy": "line-ineligible"
@@ -3559,11 +3559,11 @@
           },
           {
             "sourcePath": "spec/v1/security/formal-bindings.json",
-            "sha256": "490d3dca1f4200589018966beae81ff6a75705f00135a13970cc549e708089a3"
+            "sha256": "f2b9b9598ee886f5a585e1406ab70f2275a4e4d21f29167fa3d9ed74894d4ad2"
           },
           {
             "sourcePath": "spec/v1/security/registry.json",
-            "sha256": "3e834aa185a98e86f0b53248f27f741ca372bb1b535e92665fbb8c46616aa1f1"
+            "sha256": "63fa89d92d51df2de4a931228a490e27390ed6e9f6d608aa46f39e5b60d3347e"
           }
         ],
         "catalogs": [
@@ -3580,7 +3580,7 @@
               "adversaryModelPath": "spec/v1/security/adversary-model.json",
               "formalBindingsPath": "spec/v1/security/formal-bindings.json",
               "proofEvidencePath": "formal/evidence.json",
-              "proofEvidenceDigest": "74cf8df346a261164a097732b8fa6e03471d63104ae5001e5ccb6273b34f38e5",
+              "proofEvidenceDigest": "64589a9ed234d1327f5d019cf042a3c947497cfc1bd54e51fe5a15ebf383aa41",
               "proofDoesNotDefineProtocol": true,
               "downstreamEvidenceDoesNotAdvanceDefinition": true,
               "missingMandatoryBindingPolicy": "line-ineligible"
@@ -4156,7 +4156,7 @@
               "adversaryModelPath": "spec/v1/security/adversary-model.json",
               "formalBindingsPath": "spec/v1/security/formal-bindings.json",
               "proofEvidencePath": "formal/evidence.json",
-              "proofEvidenceDigest": "74cf8df346a261164a097732b8fa6e03471d63104ae5001e5ccb6273b34f38e5",
+              "proofEvidenceDigest": "64589a9ed234d1327f5d019cf042a3c947497cfc1bd54e51fe5a15ebf383aa41",
               "proofDoesNotDefineProtocol": true,
               "downstreamEvidenceDoesNotAdvanceDefinition": true,
               "missingMandatoryBindingPolicy": "line-ineligible"
@@ -7054,11 +7054,11 @@
           },
           {
             "sourcePath": "spec/v1/security/formal-bindings.json",
-            "sha256": "490d3dca1f4200589018966beae81ff6a75705f00135a13970cc549e708089a3"
+            "sha256": "f2b9b9598ee886f5a585e1406ab70f2275a4e4d21f29167fa3d9ed74894d4ad2"
           },
           {
             "sourcePath": "spec/v1/security/registry.json",
-            "sha256": "3e834aa185a98e86f0b53248f27f741ca372bb1b535e92665fbb8c46616aa1f1"
+            "sha256": "63fa89d92d51df2de4a931228a490e27390ed6e9f6d608aa46f39e5b60d3347e"
           }
         ],
         "catalogs": [
@@ -7075,7 +7075,7 @@
               "adversaryModelPath": "spec/v1/security/adversary-model.json",
               "formalBindingsPath": "spec/v1/security/formal-bindings.json",
               "proofEvidencePath": "formal/evidence.json",
-              "proofEvidenceDigest": "74cf8df346a261164a097732b8fa6e03471d63104ae5001e5ccb6273b34f38e5",
+              "proofEvidenceDigest": "64589a9ed234d1327f5d019cf042a3c947497cfc1bd54e51fe5a15ebf383aa41",
               "proofDoesNotDefineProtocol": true,
               "downstreamEvidenceDoesNotAdvanceDefinition": true,
               "missingMandatoryBindingPolicy": "line-ineligible"
@@ -7651,7 +7651,7 @@
               "adversaryModelPath": "spec/v1/security/adversary-model.json",
               "formalBindingsPath": "spec/v1/security/formal-bindings.json",
               "proofEvidencePath": "formal/evidence.json",
-              "proofEvidenceDigest": "74cf8df346a261164a097732b8fa6e03471d63104ae5001e5ccb6273b34f38e5",
+              "proofEvidenceDigest": "64589a9ed234d1327f5d019cf042a3c947497cfc1bd54e51fe5a15ebf383aa41",
               "proofDoesNotDefineProtocol": true,
               "downstreamEvidenceDoesNotAdvanceDefinition": true,
               "missingMandatoryBindingPolicy": "line-ineligible"
@@ -10549,11 +10549,11 @@
           },
           {
             "sourcePath": "spec/v1/security/formal-bindings.json",
-            "sha256": "490d3dca1f4200589018966beae81ff6a75705f00135a13970cc549e708089a3"
+            "sha256": "f2b9b9598ee886f5a585e1406ab70f2275a4e4d21f29167fa3d9ed74894d4ad2"
           },
           {
             "sourcePath": "spec/v1/security/registry.json",
-            "sha256": "3e834aa185a98e86f0b53248f27f741ca372bb1b535e92665fbb8c46616aa1f1"
+            "sha256": "63fa89d92d51df2de4a931228a490e27390ed6e9f6d608aa46f39e5b60d3347e"
           }
         ],
         "catalogs": [
@@ -10570,7 +10570,7 @@
               "adversaryModelPath": "spec/v1/security/adversary-model.json",
               "formalBindingsPath": "spec/v1/security/formal-bindings.json",
               "proofEvidencePath": "formal/evidence.json",
-              "proofEvidenceDigest": "74cf8df346a261164a097732b8fa6e03471d63104ae5001e5ccb6273b34f38e5",
+              "proofEvidenceDigest": "64589a9ed234d1327f5d019cf042a3c947497cfc1bd54e51fe5a15ebf383aa41",
               "proofDoesNotDefineProtocol": true,
               "downstreamEvidenceDoesNotAdvanceDefinition": true,
               "missingMandatoryBindingPolicy": "line-ineligible"
@@ -11146,7 +11146,7 @@
               "adversaryModelPath": "spec/v1/security/adversary-model.json",
               "formalBindingsPath": "spec/v1/security/formal-bindings.json",
               "proofEvidencePath": "formal/evidence.json",
-              "proofEvidenceDigest": "74cf8df346a261164a097732b8fa6e03471d63104ae5001e5ccb6273b34f38e5",
+              "proofEvidenceDigest": "64589a9ed234d1327f5d019cf042a3c947497cfc1bd54e51fe5a15ebf383aa41",
               "proofDoesNotDefineProtocol": true,
               "downstreamEvidenceDoesNotAdvanceDefinition": true,
               "missingMandatoryBindingPolicy": "line-ineligible"
@@ -13947,11 +13947,11 @@
           },
           {
             "sourcePath": "spec/v1/security/formal-bindings.json",
-            "sha256": "490d3dca1f4200589018966beae81ff6a75705f00135a13970cc549e708089a3"
+            "sha256": "f2b9b9598ee886f5a585e1406ab70f2275a4e4d21f29167fa3d9ed74894d4ad2"
           },
           {
             "sourcePath": "spec/v1/security/registry.json",
-            "sha256": "3e834aa185a98e86f0b53248f27f741ca372bb1b535e92665fbb8c46616aa1f1"
+            "sha256": "63fa89d92d51df2de4a931228a490e27390ed6e9f6d608aa46f39e5b60d3347e"
           }
         ],
         "catalogs": [
@@ -13968,7 +13968,7 @@
               "adversaryModelPath": "spec/v1/security/adversary-model.json",
               "formalBindingsPath": "spec/v1/security/formal-bindings.json",
               "proofEvidencePath": "formal/evidence.json",
-              "proofEvidenceDigest": "74cf8df346a261164a097732b8fa6e03471d63104ae5001e5ccb6273b34f38e5",
+              "proofEvidenceDigest": "64589a9ed234d1327f5d019cf042a3c947497cfc1bd54e51fe5a15ebf383aa41",
               "proofDoesNotDefineProtocol": true,
               "downstreamEvidenceDoesNotAdvanceDefinition": true,
               "missingMandatoryBindingPolicy": "line-ineligible"
@@ -14544,7 +14544,7 @@
               "adversaryModelPath": "spec/v1/security/adversary-model.json",
               "formalBindingsPath": "spec/v1/security/formal-bindings.json",
               "proofEvidencePath": "formal/evidence.json",
-              "proofEvidenceDigest": "74cf8df346a261164a097732b8fa6e03471d63104ae5001e5ccb6273b34f38e5",
+              "proofEvidenceDigest": "64589a9ed234d1327f5d019cf042a3c947497cfc1bd54e51fe5a15ebf383aa41",
               "proofDoesNotDefineProtocol": true,
               "downstreamEvidenceDoesNotAdvanceDefinition": true,
               "missingMandatoryBindingPolicy": "line-ineligible"
@@ -17365,11 +17365,11 @@
           },
           {
             "sourcePath": "spec/v1/security/formal-bindings.json",
-            "sha256": "490d3dca1f4200589018966beae81ff6a75705f00135a13970cc549e708089a3"
+            "sha256": "f2b9b9598ee886f5a585e1406ab70f2275a4e4d21f29167fa3d9ed74894d4ad2"
           },
           {
             "sourcePath": "spec/v1/security/registry.json",
-            "sha256": "3e834aa185a98e86f0b53248f27f741ca372bb1b535e92665fbb8c46616aa1f1"
+            "sha256": "63fa89d92d51df2de4a931228a490e27390ed6e9f6d608aa46f39e5b60d3347e"
           }
         ],
         "catalogs": [
@@ -17386,7 +17386,7 @@
               "adversaryModelPath": "spec/v1/security/adversary-model.json",
               "formalBindingsPath": "spec/v1/security/formal-bindings.json",
               "proofEvidencePath": "formal/evidence.json",
-              "proofEvidenceDigest": "74cf8df346a261164a097732b8fa6e03471d63104ae5001e5ccb6273b34f38e5",
+              "proofEvidenceDigest": "64589a9ed234d1327f5d019cf042a3c947497cfc1bd54e51fe5a15ebf383aa41",
               "proofDoesNotDefineProtocol": true,
               "downstreamEvidenceDoesNotAdvanceDefinition": true,
               "missingMandatoryBindingPolicy": "line-ineligible"
@@ -17962,7 +17962,7 @@
               "adversaryModelPath": "spec/v1/security/adversary-model.json",
               "formalBindingsPath": "spec/v1/security/formal-bindings.json",
               "proofEvidencePath": "formal/evidence.json",
-              "proofEvidenceDigest": "74cf8df346a261164a097732b8fa6e03471d63104ae5001e5ccb6273b34f38e5",
+              "proofEvidenceDigest": "64589a9ed234d1327f5d019cf042a3c947497cfc1bd54e51fe5a15ebf383aa41",
               "proofDoesNotDefineProtocol": true,
               "downstreamEvidenceDoesNotAdvanceDefinition": true,
               "missingMandatoryBindingPolicy": "line-ineligible"
@@ -20859,11 +20859,11 @@
           },
           {
             "sourcePath": "spec/v1/security/formal-bindings.json",
-            "sha256": "490d3dca1f4200589018966beae81ff6a75705f00135a13970cc549e708089a3"
+            "sha256": "f2b9b9598ee886f5a585e1406ab70f2275a4e4d21f29167fa3d9ed74894d4ad2"
           },
           {
             "sourcePath": "spec/v1/security/registry.json",
-            "sha256": "3e834aa185a98e86f0b53248f27f741ca372bb1b535e92665fbb8c46616aa1f1"
+            "sha256": "63fa89d92d51df2de4a931228a490e27390ed6e9f6d608aa46f39e5b60d3347e"
           }
         ],
         "catalogs": [
@@ -20880,7 +20880,7 @@
               "adversaryModelPath": "spec/v1/security/adversary-model.json",
               "formalBindingsPath": "spec/v1/security/formal-bindings.json",
               "proofEvidencePath": "formal/evidence.json",
-              "proofEvidenceDigest": "74cf8df346a261164a097732b8fa6e03471d63104ae5001e5ccb6273b34f38e5",
+              "proofEvidenceDigest": "64589a9ed234d1327f5d019cf042a3c947497cfc1bd54e51fe5a15ebf383aa41",
               "proofDoesNotDefineProtocol": true,
               "downstreamEvidenceDoesNotAdvanceDefinition": true,
               "missingMandatoryBindingPolicy": "line-ineligible"
@@ -21456,7 +21456,7 @@
               "adversaryModelPath": "spec/v1/security/adversary-model.json",
               "formalBindingsPath": "spec/v1/security/formal-bindings.json",
               "proofEvidencePath": "formal/evidence.json",
-              "proofEvidenceDigest": "74cf8df346a261164a097732b8fa6e03471d63104ae5001e5ccb6273b34f38e5",
+              "proofEvidenceDigest": "64589a9ed234d1327f5d019cf042a3c947497cfc1bd54e51fe5a15ebf383aa41",
               "proofDoesNotDefineProtocol": true,
               "downstreamEvidenceDoesNotAdvanceDefinition": true,
               "missingMandatoryBindingPolicy": "line-ineligible"

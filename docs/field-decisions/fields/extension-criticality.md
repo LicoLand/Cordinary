@@ -26,7 +26,7 @@ either processes all declared critical semantics or rejects the record. The
 field does not make an extension trustworthy; endpoint authentication still
 does that.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Makes unsupported security-relevant extensions fail closed instead of being
 silently ignored or stripped during protocol evolution.

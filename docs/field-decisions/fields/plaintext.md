@@ -25,7 +25,7 @@ It has no conformant role. Endpoint implementations own plaintext before
 protection and after successful protected processing. A Station transports
 opaque data only.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Rejects outer plaintext to preserve the central LicoArc promise that Stations
 carry only Endpoint-protected content.

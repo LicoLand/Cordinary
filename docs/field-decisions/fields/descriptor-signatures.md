@@ -24,7 +24,7 @@ placement, visibility, and trust boundary apply?
 Discovery consumers verify that the complete descriptor content was
 authorized by the applicable Station signing material.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Authenticates the complete Station descriptor so listeners, keys, validity,
 and certification references cannot be altered independently.
@@ -45,7 +45,7 @@ Endpoint identity, Station honesty, certification, or federation membership.
 
 ## Decision history
 
-Repository review admitted whole-descriptor authentication on 2026-08-02 to
+The decision admitted whole-descriptor authentication to
 prevent selective-field substitution. This page is explanatory history, not
 a second specification; normative semantics are solely in
 `FIELD-REGISTRY.md`.

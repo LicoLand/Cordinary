@@ -12,15 +12,21 @@ async function markdownFiles(path) {
     .sort();
 }
 
-test("decision lifecycle has exactly two definition tracks", async () => {
-  const lifecycle = await read("docs/DECISION-LIFECYCLE.md");
+test("decision workspaces define exactly two independent tracks", async () => {
+  const [fieldIndex, algorithmIndex] = await Promise.all([
+    read("docs/field-decisions/README.md"),
+    read("docs/algorithm-decisions/README.md"),
+  ]);
 
-  assert.match(lifecycle, /^## Two independent decision tracks$/m);
-  assert.match(lifecycle, /Algorithm Decision/);
-  assert.match(lifecycle, /Message Field Decision/);
-  assert.match(lifecycle, /Decision status reports approval only/);
-  assert.match(lifecycle, /Definition status is independent of approval/);
-  assert.match(lifecycle, /never become LicoArc completion evidence/);
+  assert.match(fieldIndex, /Message Field Decision/);
+  assert.match(algorithmIndex, /Algorithm Decision/);
+  assert.match(fieldIndex,
+    /A\s+Message Field Decision\s+cannot authorize an\s+algorithm/);
+  assert.match(algorithmIndex,
+    /Decision status is one of `OPEN`,\s+`READY`, `DECIDED`, `REJECTED`, or `RETIRED`/);
+  assert.match(fieldIndex, /evidence and questions, not approved\s+definition intent/);
+  assert.match(fieldIndex, /definition state remains\s+independent/);
+  assert.match(algorithmIndex, /not recorded as LicoArc decision\s+evidence/);
 });
 
 test("field decisions expose approval and definition state only", async () => {
@@ -71,15 +77,14 @@ test("algorithm decisions expose implementation-neutral definition state", async
 });
 
 test("canonical field registry remains the sole field authority", async () => {
-  const [registry, index, lifecycle] = await Promise.all([
+  const [registry, index] = await Promise.all([
     read("spec/FIELD-REGISTRY.md"),
     read("docs/field-decisions/README.md"),
-    read("docs/DECISION-LIFECYCLE.md"),
   ]);
 
   assert.match(registry, /^# LicoArc Canonical Field Registry/m);
   assert.match(index, /Canonical Field Registry/);
-  assert.match(lifecycle, /A Message Field Decision\s+cannot authorize an\s+algorithm/);
+  assert.match(index, /A\s+Message Field Decision\s+cannot authorize an\s+algorithm/);
 });
 
 test("repository status is definition-only", async () => {

@@ -45,8 +45,8 @@ const semanticPaths = [
   'spec/v1/transport/bounds.json',
   'spec/v1/transport/labels.json',
   'spec/v1/transport/registry.json',
-  'spec/v1/transport/request.schema.json',
-  'spec/v1/transport/response.schema.json',
+  'spec/v1/transport/client-frame.schema.json',
+  'spec/v1/transport/station-frame.schema.json',
   'spec/v1/transport/runtime.cddl',
   'spec/v1/transport/source-manifest.json',
 ];

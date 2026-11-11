@@ -30,7 +30,7 @@ The Endpoint generates the nonce, computes `affiliationCommitment`, sends only
 the commitment to the Station, and later reveals the nonce to peer Endpoints
 inside protection. Peers recompute it; the Station never uses the nonce.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Prevents affiliation commitments from becoming predictable cross-Station
 correlation identifiers while allowing peers to verify their identity binding.

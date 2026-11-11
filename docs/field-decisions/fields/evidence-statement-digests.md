@@ -27,7 +27,7 @@ transferable statement projection. The peer joins statements and checkpoints in
 bounded pending state before delivery or state transition. A disclosed verifier
 recomputes the same digests from the revealed statements.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Amortizes independently verifiable Endpoint attribution across a bounded canonical statement set while preserving exact User Payload and state-transition meaning.
 
@@ -79,7 +79,7 @@ algorithm registry and defines its own statement projection.
 
 ## Decision history
 
-LicoArc review on 2026-08-03 selected a bounded digest list over per-record
+The decision selected a bounded digest list over per-record
 signatures and an unspecified tree commitment. It also closed the tail gap:
 covered statements have no application or peer-state effect until both the
 statement and valid checkpoint are present, while loss permits idempotent

@@ -37,7 +37,7 @@ fixed content identity and contains exactly eight mandatory capabilities:
 | Pairwise Protection | Authenticated establishment, sibling authority-digest binding, paired prekeys, transcript binding, confirmation, ratchet, replay, persistence, and deletion |
 | Generic Messaging | Six message classes, opaque payload dispatch, attachments, and control budgets |
 | Reliable Exchange | Protected intent, stable identities, authenticated Endpoint confirmations, recovery, terminal state, and restart convergence |
-| HTTPS Transport | Bounded Station operations and opaque protected-packet transport |
+| Mailbox Transport | Bounded Station operations and opaque protected-packet transport |
 | Group Collaboration | Bounded membership, authorized state transitions, per-member projections, and aggregate outcomes |
 | Federation Governance | Membership, compatibility certification, revocation, advisories, threshold authority, and recovery |
 

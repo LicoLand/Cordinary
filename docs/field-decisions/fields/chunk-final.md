@@ -26,7 +26,7 @@ The sender marks the terminal chunk and the receiver uses the authenticated
 marker with chunk ordering to close the correlated stream. It does not prove
 application-effect completion.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Rejecting `chunkFinal` on attachment chunks prevents a second completion
 authority from conflicting with descriptor-derived length and integrity.
@@ -47,7 +47,7 @@ completion; message timing and size remain observable.
 The field was admitted because absence of a later chunk cannot unambiguously
 signal completion across an unreliable or malicious transport.
 
-LicoArc review on 2026-08-03 retired the all-stream placement. Successor
+The decision retired the all-stream placement. Successor
 `FLD-chunk-final-attachment` keeps the marker only for the non-attachment
 stream whose length is otherwise unknown and forbids it on attachment chunks.
 

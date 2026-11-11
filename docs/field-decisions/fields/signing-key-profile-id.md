@@ -25,7 +25,7 @@ The signer publishes the identifier with its verification key. The verifier
 uses it to select one complete, registered parsing and verification contract
 before consuming `publicKey` or `signatureValue`.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Selects one exact signing and verification construction so aliases, loose
 algorithm lists, and Provider-specific names cannot alter validation.
@@ -45,8 +45,7 @@ an accepted profile.
 
 ## Decision history
 
-The registry initially referenced `SigningKey` as an opaque structure. Closure
-review exposed the profile selector as an implicit field, so it was made
+The registry initially referenced `SigningKey` as an opaque structure. The closure decision exposed the profile selector as an implicit field, so it was made
 explicit rather than letting key length, a Provider, or trial parsing choose
 cryptographic meaning.
 

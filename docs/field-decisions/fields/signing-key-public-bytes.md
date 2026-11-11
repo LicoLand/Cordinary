@@ -24,7 +24,7 @@ discovery participant without exposing any secret key material?
 The signer publishes the public bytes and a verifier parses them under the
 selected key profile before validating signatures over the containing object.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Makes authenticated objects independently verifiable from bounded canonical
 public material without a mandatory online key service.
@@ -45,7 +45,7 @@ forbidden.
 ## Decision history
 
 The original `signingKeys` aggregate described public verification bytes but
-did not list their member. Closure review promoted the member into the field
+did not list their member. The closure decision promoted the member into the field
 registry so no schema could silently choose a text encoding, key service, or
 implementation-native structure.
 

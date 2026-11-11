@@ -25,7 +25,7 @@ The invitation-accepting Endpoint supplies or validates the binding and both
 Endpoints include it in authenticated handshake processing. It is not a
 second Delivery Handle and does not itself establish verified peer identity.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Binds a protected first-contact handshake to its exact invitation context
 without creating another reusable routing credential.

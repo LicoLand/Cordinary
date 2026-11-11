@@ -12,7 +12,7 @@
 | Candidate layer | Transport Profile framing |
 | Observer set | Endpoint, Station, carrier |
 | Existing authority | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md); this record explains the rejection decision and is not a second field specification. |
-| Authority targets | HTTPS Transport v1 specifies native framing and bounded packet processing without redefining Generic Messaging attachment chunks. |
+| Authority targets | Mailbox Transport v1 specifies native binary framing and bounded packet processing without redefining Generic Messaging attachment chunks. |
 | Current conclusion | Reject a generic or duplicate LicoArc `packetLength` field. The selected Transport Profile supplies the actual encoded-body boundary; this decision does not fix one universal packet maximum or alter Protocol-Line-owned attachment chunking. |
 
 ## Question
@@ -27,7 +27,7 @@ A receiver uses length for allocation bounds, incremental reads, frame
 delimitation, and early rejection. It must never treat length as protected
 content semantics.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Rejecting a duplicate packet-length field avoids framing disagreement and
 unnecessary metadata while preserving bounded parsing in the Transport
@@ -51,15 +51,18 @@ Profile.
 | Required action | Bound allocation and locate the end of a packet on a byte stream. |
 | Removal consequence | Depends entirely on carrier framing; message-framed carriers lose nothing. |
 | Derivation | Always possible once a complete message body or byte string is available. |
-| Lower-layer carrier | Transport body framing, deterministic binary byte-string length, another message-framed carrier, or a binary frame prefix can provide it. |
+| Lower-layer carrier | Transport frame boundaries, deterministic binary byte-string length, another message-framed carrier, or a binary frame prefix can provide it. |
 | Protected placement | Intrinsic frame boundaries belong inside endpoint protection if they affect interpretation. |
 | Duplicate-authority risk | High when declared length differs from actual carrier/body length. |
 
 ## Value model
 
-There is no independent field value model. HTTPS Transport v1 uses canonical
-`Content-Length` equal to the exact body octets and rejects transfer encoding,
-streaming, mismatch, empty packets, and bodies over `MAX_PACKET_BYTES`. Any
+There is no independent field value model. Mailbox Transport v1 carries one
+deterministic-CBOR map per RFC 6455 binary frame: the carrier frame header
+supplies the exact boundary, the `packet` member is a definite-length `bstr`
+of `1..MAX_PACKET_BYTES`, `MAX_FRAME_BYTES = MAX_PACKET_BYTES + 128` bounds
+allocation, and text frames, fragmentation beyond platform reassembly, and
+compression extensions are forbidden. Any
 successor byte-stream profile that needs a bounded length prefix must make it
 part of that Profile's framing grammar, not a generic LicoArc message field.
 
@@ -70,7 +73,7 @@ bound their opaque packets but cannot regrid or reinterpret them.
 ## Alternatives
 
 - Derive from a message-framed carrier.
-- Use the carrier's standard body length.
+- Use the carrier's standard frame boundary.
 - Use a profile-specific binary length prefix.
 - Use profile-specific native framing.
 - Duplicate length in an outer object, rejected by default because mismatch
@@ -91,7 +94,7 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
 
 ## Decision history
 
-Repository review rejected an independent `packetLength` field on 2026-08-02.
+The decision rejected an independent `packetLength` field.
 The required delimitation and allocation inputs already belong to carrier or
 profile framing, while a duplicate value creates mismatch, parser ambiguity,
 and request-smuggling-like failure modes without enabling additional protocol
@@ -99,7 +102,7 @@ behavior. This objective admission failure permits direct transition from
 `OPEN` to `REJECTED`.
 
 The rejection does not make one maximum universal across successor Profiles.
-HTTPS Transport v1 fixes its own exact body and allocation bounds; any
+Mailbox Transport v1 fixes its own exact frame and allocation bounds; any
 successor capacity or byte-stream framing decision cannot change the
 attachment chunk grid owned by the exact Protocol Line.
 

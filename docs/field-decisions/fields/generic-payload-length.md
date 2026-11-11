@@ -25,7 +25,7 @@ Endpoints obtain ordinary Payload length from the canonical byte string,
 attachment total length from its descriptor, and packet length from carrier
 framing. No sender claim is required.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Deriving payload boundaries from canonical content encoding and attachment descriptors avoids duplicate length fields while leaving application bytes unchanged.
 
@@ -61,7 +61,7 @@ self-contained.
 ## Decision history
 
 Derivation, mismatch, overflow, and transformation cases created an objective
-field-admission failure. LicoArc review on 2026-08-03 rejected the candidate
+field-admission failure. The decision rejected the candidate
 and recorded the disposition in the Field Registry.
 
 ## Definition evidence

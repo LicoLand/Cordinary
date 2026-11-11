@@ -27,7 +27,7 @@ establishment. A Station may carry, suppress, or replay public bundle bytes but
 cannot choose a prekey mode, extend validity, authorize use, or make the
 statement authoritative.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Makes asynchronous establishment available only through one exact
 Endpoint-authenticated hybrid pair while preserving initial forward-secrecy
@@ -72,7 +72,7 @@ cannot substitute for Endpoint validation.
 
 ## Decision history
 
-Repository review on 2026-08-31 adopted the paired-one-time bundle, exact
+The decision adopted the paired-one-time bundle, exact
 standard lengths, dual signatures, monotonic pair sequence, bounded active map,
 and atomic compare-and-commit redemption. This decision supersedes the
 previous incomplete Candidate bundle without retaining its wire or

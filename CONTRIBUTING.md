@@ -21,7 +21,7 @@ reviewable, and privacy-safe standards.
 - Preserve the first complete Protocol Line target: two Endpoints exchange an
   end-to-end protected message across a Network using untrusted Station
   carriage, malformed station-facing transport input is rejected, and Station
-  receipts never prove final delivery. Current relay-only
+  receipts never prove final delivery. Current station-facing transport
   checks must not be reported as proof that the `ciphertext` string is
   encrypted.
 - Treat all stations as globally coordinated, adaptive, and continuously
@@ -30,12 +30,13 @@ reviewable, and privacy-safe standards.
   instead of custom cryptography, and fail closed.
 - LicoArc is the unreleased initial V1 / Generation 1. Replace current sources,
   SDKs, and documentation together under the [runbook](docs/RUNBOOK.md).
-- Apply the canonical [LicoArc Decision Lifecycle](docs/DECISION-LIFECYCLE.md)
-  before every algorithm or message-field update. Algorithm Decisions and
-  Message Field Decisions are independent; a change affecting both requires
-  two records, and neither record inherits the other's status. Do not edit an
-  outcome authority before creating or updating the
-  applicable decision record.
+- Record every algorithm or message-field update in its decision workspace
+  before changing an outcome authority. Algorithm Decisions and
+  Message Field Decisions are independent tracks; a change affecting both
+  requires two records, and neither record inherits the other's status. A
+  decision record reaches `DECIDED` only with a bounded question, compared
+  alternatives, residual risks, and the durable authority updated in the same
+  change; `OPEN` and `READY` are not authority to add wire meaning.
 - Before adding, renaming, moving, or removing protocol data, update the
   [Field Decision Workspace](docs/field-decisions/README.md). Each conceptual
   field has one review covering necessity, values, visibility, alternatives,

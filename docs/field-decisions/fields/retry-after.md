@@ -24,7 +24,7 @@ placement, visibility, and trust boundary apply?
 The Station can suggest a bounded delay after a transient result, while the
 calling Endpoint retains all retry scheduling and policy decisions.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Provides a bounded untrusted scheduling hint without allowing a Station to
 control Endpoint retry correctness or terminal message state.
@@ -43,7 +43,7 @@ schedule.
 
 ## Decision history
 
-Repository review admitted a bounded relative hint on 2026-08-02 while
+The decision admitted a bounded relative hint while
 keeping scheduling local. This page is explanation and history, not a second
 specification; only `FIELD-REGISTRY.md` supplies normative semantics.
 

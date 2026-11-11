@@ -25,7 +25,7 @@ The receiver validates each raw-byte slice before durable acceptance. Every
 non-final attachment chunk has the fixed Protocol-Line length; the derived
 final chunk contains exactly the remaining bytes.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Deriving each chunk length from `byteLength`, `chunkIndex`, and the
 Protocol-Line chunk constant prevents conflicting size claims.
@@ -73,7 +73,7 @@ duplicate-authority question is self-contained.
 
 Derived, declared, and framing-only alternatives were closed during `OPEN`.
 Exact derivation and mismatch risk made a separate field inadmissible, so
-LicoArc review on 2026-08-03 moved it directly to `REJECTED` and recorded its
+The decision moved it directly to `REJECTED` and recorded its
 replacement in the Field Registry.
 
 ## Definition evidence

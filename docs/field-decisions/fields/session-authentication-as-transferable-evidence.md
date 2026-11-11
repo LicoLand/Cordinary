@@ -26,7 +26,7 @@ Those values authenticate live protocol processing or transport operations to
 their intended participants. They do not give an independent verifier a unique
 Endpoint-authored signature over the transferable statement.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Keeping symmetric session authentication and Station signals outside transferable proof prevents another holder of session keys or a carrier from being misrepresented as independently verifiable Endpoint authorship.
 
@@ -61,7 +61,7 @@ session, Station, and Endpoint evidence authorities is self-contained.
 
 ## Decision history
 
-LicoArc review on 2026-08-03 made the prior implicit distinction normative and
+The decision made the prior implicit distinction normative and
 rejected every compatibility alias that would present operational
 authentication as transferable attribution.
 

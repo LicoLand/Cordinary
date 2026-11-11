@@ -25,7 +25,7 @@ state named by `affiliationStateDigest`. Ordering supplies attempt preference
 only; the receiver retains local route-selection policy. Primary and alternate
 Station affiliation comes exclusively from `stationAffiliations`.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Provides bounded private transport candidates under one exact affiliation
 state while leaving global Station affiliation and local route choice in their
@@ -53,8 +53,8 @@ Endpoints must resist stale, conflicting, forked, and rollback route sets.
 
 ## Decision history
 
-Repository review decided that multiple authenticated transport candidates
-may be needed and must remain separate from Endpoint identity. Threat review
+The decision is that multiple authenticated transport candidates
+may be needed and must remain separate from Endpoint identity. Threat analysis
 then removed primary-affiliation authority from Route order: every Route now
 depends on an exact Endpoint-wide affiliation state, while ordering remains
 relationship-local attempt preference. This detail page does not define their wire grammar and

@@ -8,7 +8,7 @@
 | Decision ID | `ALG-core-v1-double-ratchet` |
 | Decision status | `DECIDED` |
 | Definition status | `SPECIFIED` |
-| Existing authority | [Pairwise Protection architecture](../../ARCHITECTURE.md#3-pairwise-protection) and the Core v1 Hybrid AKE decision |
+| Existing authority | [Pairwise Protection architecture](../../ARCHITECTURE.md#user-authority-and-pairwise-state-architecture) and the Core v1 Hybrid AKE decision |
 | Authority targets | `spec/v1/protection/`, `spec/FIELD-REGISTRY.md`, `formal/`, `conformance/v1/protection/`, `spec/v1/manifest.json`, and `spec/protocol-lines.json` |
 | Predecessor or successor | Supersedes the counter-only ratchet scope of `ALG-baseline-pairwise-protection-suite`; a future PQ ratchet requires a new successor decision and Profile identity. |
 
@@ -120,8 +120,7 @@ no-mutation-on-failure. Expected values derive from this Prototype in
 
 ## Decision outcome
 
-`OPEN → READY → DECIDED` is closed in this bounded authority change. The
-explicit outcome adopts the classic X25519 Double Ratchet, canonical
+`DECIDED`: the outcome adopts the classic X25519 Double Ratchet, canonical
 authenticated plaintext `DH/PN/N` header, ChaCha20-Poly1305 record framing,
 bounded tuple-indexed skipped-key state, atomic persistence, and the explicit
 nonclaim boundary. The joined Profile, formal, conformance, registry, and

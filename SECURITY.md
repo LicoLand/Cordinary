@@ -28,7 +28,7 @@ evidence for triage:
 
 ## In Scope
 
-- The relay envelope contract and its schema invariants.
+- The mailbox frame contract and its schema invariants.
 - Governance policy capability and limit definitions.
 - Conformance corpus correctness and synthetic-fixture hygiene.
 - Artifact digest generation and verification in `tools/`.

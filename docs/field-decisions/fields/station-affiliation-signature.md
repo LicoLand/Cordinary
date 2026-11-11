@@ -12,10 +12,10 @@ This record preserves decision history. Normative semantics come only from the
 | Decision status | `DECIDED` |
 | Definition status | `SPECIFIED` |
 | Candidate spellings | guarantor signature, affiliation attestation, home Station proof |
-| Candidate layer | AFFILIATE result and protected StationAffiliation |
+| Candidate layer | Offline-issued affiliation statement and protected StationAffiliation |
 | Observer set | Affiliating Endpoint and Station; peer Endpoints under protection |
 | Existing authority | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md) |
-| Authority targets | The HTTPS Transport AFFILIATE schema, Identity affiliation schema, signature profiles, and conformance corpora |
+| Authority targets | The Identity affiliation schema, signature profiles, policy, and conformance corpora |
 | Predecessor or successor | None |
 | Current conclusion | A Station signs only an opaque identity-bound commitment, exact descriptor, and finite affiliation expiry; it never signs or owns Endpoint identity state. |
 
@@ -26,11 +26,12 @@ affiliate when B never accepted the relationship?
 
 ## Role in communication
 
-B signs the descriptor digest, affiliation commitment, and not-after value.
-The Endpoint separately authenticates global ordering and set. Peers verify
+B signs the descriptor digest, affiliation commitment, and not-after value
+when it issues the affiliation statement offline at admission-credential
+minting. The Endpoint separately authenticates global ordering and set. Peers verify
 both halves; neither party can impersonate the other's authority.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Proves only that a Station accepted one opaque identity-bound affiliation for
 a finite interval, completing bilateral service affiliation without
@@ -48,7 +49,7 @@ user, read plaintext, or guarantee delivery.
 | Property | Finding |
 | --- | --- |
 | Semantic type | `Signature` |
-| Presence | Mandatory in accepted AFFILIATE result and StationAffiliation |
+| Presence | Mandatory in the issued affiliation statement and StationAffiliation |
 | Values or range | One signature under a key in the exact descriptor |
 | Canonical representation | Affiliation-domain-separated tuple of descriptor digest, commitment, and not-after; signature excluded |
 | Invalid input | Wrong key/profile, altered value, invalid signature, expired descriptor/affiliation, or unknown commitment fails closed |
@@ -96,7 +97,7 @@ and expiry; MLS informs Delivery Service separation.
 | Security | Prevents fabricated Station acceptance within signature assumptions. |
 | Privacy and metadata | Station sees an opaque commitment; peers see the protected statement. |
 | Interoperability | Exact key purpose, profile, domain separator, tuple, and failures are required. |
-| Implementation complexity | AFFILIATE signing, renewal, persistence, rotation, and peer verification. |
+| Implementation complexity | Offline signing at credential minting, renewal, persistence, rotation, and peer verification. |
 | CPU, memory, and wire cost | One bounded signature per Station affiliation. |
 | Evolution and downgrade | Retired or unknown profiles fail closed. |
 

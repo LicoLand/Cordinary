@@ -24,7 +24,7 @@ placement, visibility, and trust boundary apply?
 Discovery consumers use the declared public verification material to validate
 descriptor signatures under the exact declared key profile.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Publishes a bounded authenticated verification-key set so Station discovery
 can rotate keys without losing deterministic validation.
@@ -45,7 +45,7 @@ membership, or local admission.
 
 ## Decision history
 
-Repository review admitted explicit profile-scoped public keys on 2026-08-02
+The decision admitted explicit profile-scoped public keys
 to avoid implementation-selected signature interpretation. This page is
 explanation and history, not a second specification; normative semantics come
 only from `FIELD-REGISTRY.md`.

@@ -31,13 +31,13 @@ from whether it needs a named wire field.
 Name the producer, every consumer, the operation performed, and whether the
 value is security-authoritative, a transport hint, or opaque application data.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 State one direct contribution to the
-[LicoArc final protocol vision](../../PRODUCT.md#final-protocol-vision). For an
-admitted field, name the exact Endpoint, Station, or Network outcome it makes
-possible. For a rejected, replaced, or profile-owned value, name the vision
-property preserved by its absence or relocation. Do not cite or name a
+[Protocol Line goal](../../spec/FIELD-REGISTRY.md#protocol-line-goal-and-field-contribution-rule).
+For an admitted field, name the exact Endpoint, Station, or Network outcome
+it makes possible. For a rejected, replaced, or profile-owned value, name the
+goal property preserved by its absence or relocation. Do not cite or name a
 product, repository, implementation, language, library, Provider, deployment,
 external protocol, or reference implementation in this section.
 
@@ -124,6 +124,5 @@ authority link, rejected alternatives, and predecessor or successor.
 ## Definition evidence
 
 Record the exact normative scope closed by the linked authorities and any
-remaining ambiguity under the
-[LicoArc Decision Lifecycle](../DECISION-LIFECYCLE.md). Downstream
+remaining ambiguity under the record's definition status. Downstream
 implementation or validation evidence is not recorded here.

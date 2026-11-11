@@ -9,7 +9,7 @@
 | Decision status | `OPEN`, `READY`, `DECIDED`, `REJECTED`, or `RETIRED` |
 | Definition status | `NOT-SPECIFIED`, `PARTIAL`, or `SPECIFIED` |
 | Existing authority | `<link or none>` |
-| Authority targets | `<PRODUCT / ARCHITECTURE / spec / conformance paths>` |
+| Authority targets | `<ARCHITECTURE / spec / conformance paths>` |
 | Predecessor or successor | `<decision ID or none>` |
 
 ## Question and scope

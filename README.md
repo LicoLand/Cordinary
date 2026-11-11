@@ -46,7 +46,7 @@ The tracked source graph defines `licoarc.protocol-line.v1` as:
 | Active Protection Profile | `stable-core`, `COMPLETE` |
 
 The eight mandatory capabilities are Protocol Foundation, Identity, Pairwise
-Protection, Generic Messaging, Reliable Exchange, HTTPS Transport, Group
+Protection, Generic Messaging, Reliable Exchange, Mailbox Transport, Group
 Collaboration, and Federation Governance.
 
 Identity defines a user-authorized authority chain for multiple independent
@@ -82,13 +82,11 @@ Canonical current facts are in [`spec/v1/manifest.json`](spec/v1/manifest.json),
 The public English [documentation site](https://licoarc.com/) is an orientation
 layer; the repository sources below remain authoritative.
 
-- [Product authority and scope](PRODUCT.md)
 - [Architecture](ARCHITECTURE.md)
 - [Domain vocabulary](CONTEXT.md)
 - [Current status](docs/STATUS.md)
 - [Protocol documents](docs/protocols/)
 - [Definition verification](docs/conformance/verification.md)
-- [Decision lifecycle](docs/DECISION-LIFECYCLE.md)
 - [Canonical Field Registry](spec/FIELD-REGISTRY.md)
 - [Formal documentation index](docs/README.md)
 

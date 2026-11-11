@@ -42,7 +42,7 @@ Endpoint A ── 端点保护的 LicoArc 通信 ──▶
 | 活动 Protection Profile | `stable-core`，`COMPLETE` |
 
 八项强制能力是 Protocol Foundation、Identity、Pairwise Protection、Generic
-Messaging、Reliable Exchange、HTTPS Transport、Group Collaboration、
+Messaging、Reliable Exchange、Mailbox Transport、Group Collaboration、
 Federation Governance。
 
 Identity 为多个相互独立的 Endpoint 设备和恢复定义用户授权的权威链。每台设备
@@ -69,13 +69,11 @@ prekey，以 Ed25519 与 ML-DSA-65 双重认证，将固定协议身份与确认
 
 英文公开[文档网站](https://licoarc.com/)仅提供导读；下列仓库源文件仍是权威来源。
 
-- [产品权威与范围](PRODUCT.md)
 - [架构](ARCHITECTURE.md)
 - [领域词汇](CONTEXT.md)
 - [当前状态](docs/STATUS.md)
 - [协议文档](docs/protocols/)
 - [定义验证](docs/conformance/verification.md)
-- [决策生命周期](docs/DECISION-LIFECYCLE.md)
 - [规范字段注册表](spec/FIELD-REGISTRY.md)
 - [正式文档索引](docs/README.md)
 

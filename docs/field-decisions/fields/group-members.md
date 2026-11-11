@@ -35,7 +35,7 @@ aggregate per-member delivery results. Each entry is an Endpoint reference and
 its protected protocol role. No Station, Network, account, human, or product
 permission database can add, remove, or reorder a member.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Authorizes bounded Group collaboration from protected Endpoint references so
 independent implementations can derive the same recipients without creating a
@@ -115,7 +115,7 @@ lifecycle; the LicoArc-owned membership question is self-contained.
 
 ## Decision history
 
-LicoArc review admitted the complete protected member snapshot because recipient
+The decision admitted the complete protected member snapshot because recipient
 projection and authorization cannot be derived from a digest, transport
 observation, or product-local list. The role carried by each entry is decided
 independently in `FLD-group-member-role`; this record does not define product

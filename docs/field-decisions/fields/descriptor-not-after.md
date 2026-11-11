@@ -24,7 +24,7 @@ placement, visibility, and trust boundary apply?
 Discovery consumers stop using a descriptor after its bounded validity
 window, limiting indefinite acceptance of stale Station discovery state.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Bounds the lifetime of Station discovery state so an old descriptor cannot
 remain usable indefinitely after replacement or key change.
@@ -41,7 +41,7 @@ do not infer honest deletion, operation, or endpoint freshness from expiry.
 
 ## Decision history
 
-Repository review admitted a descriptor-use bound on 2026-08-02 while keeping
+The decision admitted a descriptor-use bound while keeping
 deletion and honesty claims outside the field. This page is explanation and
 history, not a second specification; only `FIELD-REGISTRY.md` is normative.
 

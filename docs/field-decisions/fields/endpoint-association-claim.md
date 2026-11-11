@@ -33,7 +33,7 @@ the existing protected `message.payload`; recipients apply local policy and
 may ignore, reject, or retain it. No field may merge Endpoint identities or
 set Group membership, trust, consent, account control, or product permission.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Rejecting a dedicated association field preserves independent Endpoint
 identity and keeps relationship assertions non-authoritative, while ordinary
@@ -110,7 +110,7 @@ lifecycle; the LicoArc-owned association question is self-contained.
 
 ## Decision history
 
-LicoArc review rejected the dedicated field because opaque protected Payload
+The decision rejected the dedicated field because opaque protected Payload
 already carries any application assertion and no protocol-level action requires
 LicoArc to interpret or authorize association. The rejection preserves the
 three-entity model and does not prevent local application policy. The

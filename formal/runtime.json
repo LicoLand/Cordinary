@@ -1,11 +1,14 @@
 {
   "contractVersion": "licoarc.tamarin-runtime.v1",
   "engineDefault": "docker",
-  "engineAlternatives": ["docker", "podman"],
+  "engineAlternatives": [
+    "docker",
+    "podman"
+  ],
   "automaticFallback": false,
   "platform": "linux/amd64",
   "imageTag": "licoarc-tamarin:1.12.0-source-82780bba",
-  "imageDigest": "sha256:bd9b8170e061a092d06ed20fa61ed53bf7af9e9495fc9672324c259d017fe8d2",
+  "imageDigest": "sha256:0d3cc4881fffcad28c3df026d6eb3340eb734442f813033c6932bb585aa7f66b",
   "baseImage": "docker.io/library/debian:bookworm-slim@sha256:5ae3c39ebd15e229dcedd5cee596b2497182493d41ff162e824ba13fc1b2b867",
   "tamarin": {
     "version": "1.12.0",
@@ -21,6 +24,12 @@
     "locale": "C.UTF-8",
     "heuristic": "s",
     "threads": 1,
-    "arguments": ["--prove", "--heuristic=s", "+RTS", "-N1", "-RTS"]
+    "arguments": [
+      "--prove",
+      "--heuristic=s",
+      "+RTS",
+      "-N1",
+      "-RTS"
+    ]
   }
 }
