@@ -56,7 +56,7 @@ statement.
 
 External material below is bounded comparison or risk evidence only.
 
-No external evidence is required because the distinction between LicoArc
+No external evidence is required because the distinction between Cordinary
 session, Station, and Endpoint evidence authorities is self-contained.
 
 ## Decision history

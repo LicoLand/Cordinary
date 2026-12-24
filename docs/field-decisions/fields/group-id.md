@@ -97,7 +97,7 @@ ownership, or membership outside the protected Group state.
 
 External material below is bounded comparison or risk evidence only. It cannot
 establish this field's necessity, name, placement, semantics, trust, or
-lifecycle; the LicoArc-owned identifier question is self-contained.
+lifecycle; the Cordinary-owned identifier question is self-contained.
 
 ## Technical evaluation
 

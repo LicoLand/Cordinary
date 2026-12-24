@@ -1,5 +1,5 @@
 {
-  "name": "@licoland/licoarc",
+  "name": "@licoland/cordinary",
   "version": "0.1.0",
   "private": false,
   "type": "module",
@@ -7,7 +7,7 @@
   "description": "Initial V1 end-to-end encrypted communication contracts for untrusted stations.",
   "repository": {
     "type": "git",
-    "url": "https://github.com/LicoLand/LicoArc.git"
+    "url": "https://github.com/LicoLand/Cordinary.git"
   },
   "scripts": {
     "artifacts:generate": "node tools/generate-artifact.mjs",

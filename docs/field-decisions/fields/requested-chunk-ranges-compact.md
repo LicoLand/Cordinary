@@ -75,7 +75,7 @@ anonymity claims.
 
 External material below is bounded comparison or risk evidence only.
 
-External evidence is unnecessary because the LicoArc-owned recovery and
+External evidence is unnecessary because the Cordinary-owned recovery and
 control-budget question is self-contained.
 
 ## Decision history

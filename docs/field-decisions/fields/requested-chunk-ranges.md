@@ -88,9 +88,9 @@ still reject or schedule it.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
-No external evidence is required because the LicoArc-owned recovery-state,
+No external evidence is required because the Cordinary-owned recovery-state,
 resource-bound, and canonical-representation questions are self-contained.
 
 ## Decision history

@@ -66,7 +66,7 @@ COSE supplies comparison evidence for detached
 signed content, multiple signers, external authenticated context, and exact
 signature inputs. NIST cryptographic standards
 supplies candidate signature primitive definitions only. Neither source defines
-LicoArc identity, statement meaning, profile composition, batching, or legal
+Cordinary identity, statement meaning, profile composition, batching, or legal
 effect, and no external object layout is adopted.
 
 ## Decision history

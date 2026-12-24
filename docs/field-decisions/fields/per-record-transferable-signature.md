@@ -53,7 +53,7 @@ necessary but does not replace checkpoint signatures.
 External material below is bounded comparison or risk evidence only.
 
 No external evidence is required because the wire, CPU, battery, and mandatory
-coverage trade-off is wholly LicoArc-owned.
+coverage trade-off is wholly Cordinary-owned.
 
 ## Decision history
 

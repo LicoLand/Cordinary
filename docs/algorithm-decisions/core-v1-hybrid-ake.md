@@ -25,12 +25,12 @@ field, select a Provider, or authorize a reduced-security fallback.
 
 ## Primary lineage and Algorithm Prototype
 
-The selected construction is the LicoArc `stable-core` composition with
+The selected construction is the Cordinary `stable-core` composition with
 `paired-one-time` prekeys. RFC-7748, RFC-8032, RFC-8439, RFC-5869, FIPS 203,
 and FIPS 204 provide comparative primitive lineage and vector conventions;
-they do not define LicoArc roles, fields, transcript, state, or trust.
+they do not define Cordinary roles, fields, transcript, state, or trust.
 
-The closed LicoArc Algorithm Prototype is:
+The closed Cordinary Algorithm Prototype is:
 
 1. **Primitive suite.** Raw X25519 supplies 32-byte private keys, public keys,
    and shared secrets. ML-KEM-768 supplies a 64-byte `dkSeed`, 1,184-byte
@@ -148,5 +148,5 @@ the selected algorithmic construction without making a downstream claim.
 ## Comparative evidence, never authority
 
 RFC-7748, RFC-8032, RFC-8439, RFC-5869, FIPS 203, and FIPS 204 inform
-primitive lineage and known risks only. They cannot define LicoArc fields,
+primitive lineage and known risks only. They cannot define Cordinary fields,
 roles, trust, transcript, state, or Protocol Line meaning.

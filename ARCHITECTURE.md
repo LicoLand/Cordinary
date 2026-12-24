@@ -1,4 +1,4 @@
-# Lico Arc Protocol Architecture
+# Cordinary Protocol Architecture
 
 This document projects the implementation-neutral architecture owned by the
 tracked definition graph. Exact wire and lifecycle authority remains in

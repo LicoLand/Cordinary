@@ -55,7 +55,7 @@ implementation. Disclosure reveals the line used but grants no new authority.
 External material below is bounded comparison or risk evidence only.
 
 No external evidence is required because Protocol Line authority and exported
-evidence closure are wholly LicoArc-owned.
+evidence closure are wholly Cordinary-owned.
 
 ## Decision history
 

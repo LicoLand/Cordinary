@@ -68,9 +68,9 @@ alter work geometry.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
-No external evidence is required because the LicoArc-owned derivation and
+No external evidence is required because the Cordinary-owned derivation and
 resource-bound question is self-contained.
 
 ## Decision history

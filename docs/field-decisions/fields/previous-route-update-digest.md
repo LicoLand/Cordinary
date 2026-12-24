@@ -99,7 +99,7 @@ public migration-history identifier.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - TUF supplies evidence for versioned, expiring,
   predecessor-aware state and rollback rejection; no TUF object or trust root

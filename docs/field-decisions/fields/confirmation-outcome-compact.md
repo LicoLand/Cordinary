@@ -60,7 +60,7 @@ it never upgrades a Station outcome or independently proves the claim true.
 
 External material below is bounded comparison or risk evidence only.
 
-External evidence is unnecessary because the LicoArc-owned result and
+External evidence is unnecessary because the Cordinary-owned result and
 aggregation question is self-contained.
 
 ## Decision history

@@ -62,7 +62,7 @@ checkpoint remain insufficient.
 
 External material below is bounded comparison or risk evidence only.
 
-External evidence is unnecessary because the LicoArc-owned evidence-stage and
+External evidence is unnecessary because the Cordinary-owned evidence-stage and
 control-traffic question is self-contained.
 
 ## Decision history

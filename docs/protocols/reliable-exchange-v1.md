@@ -1,4 +1,4 @@
-# Lico Arc Reliable Exchange v1
+# Cordinary Reliable Exchange v1
 
 Status: Candidate. This document is the normative projection of the machine
 sources in [`spec/v1/reliable`](../../spec/v1/reliable/) and the positive and

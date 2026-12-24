@@ -1,6 +1,6 @@
-# Lico Arc Protocol Documentation
+# Cordinary Protocol Documentation
 
-This directory indexes LicoArc's formal protocol-definition documents.
+This directory indexes Cordinary's formal protocol-definition documents.
 The [README Core Domain Model](../README.md#core-domain-model) owns the exact
 three-entity model; `ARCHITECTURE.md` owns implementation-neutral boundaries;
 and `STATUS.md` reports definition maturity and the independent
@@ -32,7 +32,7 @@ history but never replace formal or machine-readable authorities.
 
 ## Definition boundary
 
-- LicoArc tracks normative prose, schemas, CDDL, registries, policies, bounds,
+- Cordinary tracks normative prose, schemas, CDDL, registries, policies, bounds,
   manifests, definition-level corpora, decisions, and deterministic artifacts.
 - `docs/references/` is ignored local research. No tracked source links to,
   reads, embeds, or requires it.

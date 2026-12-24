@@ -17,7 +17,7 @@ specification; normative disposition comes only from the Field Registry.
 
 ## Question
 
-Must a sender report how many bytes LicoArc added?
+Must a sender report how many bytes Cordinary added?
 
 ## Role in communication
 
@@ -27,7 +27,7 @@ retransmitted Payload. A peer does not need the claim to process a Message.
 
 ## Contribution to the Protocol Line goal
 
-Deriving LicoArc overhead from canonical bytes lets conformance enforce compactness without spending wire bytes on a self-reported measurement.
+Deriving Cordinary overhead from canonical bytes lets conformance enforce compactness without spending wire bytes on a self-reported measurement.
 
 ## Field model and trade-offs
 

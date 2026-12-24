@@ -110,10 +110,10 @@ replace the Endpoint-authenticated route snapshot.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - Matrix shows the operational cost of coupling
-  account and device identity to a homeserver namespace; LicoArc keeps the
+  account and device identity to a homeserver namespace; Cordinary keeps the
   Station signature outside Endpoint identity and local peer acceptance.
 - TUF supplies evidence for exact signed scope,
   key resolution, versioning, expiry, and rollback checks without donating its

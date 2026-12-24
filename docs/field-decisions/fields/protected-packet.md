@@ -78,7 +78,7 @@ Trailing bytes, text armoring, and empty packets are forbidden.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - JWE uses
   Base64URL because JSON cannot represent arbitrary octets.

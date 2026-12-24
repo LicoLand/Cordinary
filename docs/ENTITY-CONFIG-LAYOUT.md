@@ -1,7 +1,7 @@
-# Lico Arc Protocol Entity And Configuration Layout
+# Cordinary Protocol Entity And Configuration Layout
 
 This document is the canonical map of the tracked entities that make up the
-Lico Arc Protocol authority and the rules each location follows.
+Cordinary Protocol authority and the rules each location follows.
 
 ## Layout
 

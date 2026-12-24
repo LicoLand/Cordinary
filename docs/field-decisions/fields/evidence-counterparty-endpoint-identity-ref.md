@@ -56,7 +56,7 @@ statement that lacks its own checkpoint.
 External material below is bounded comparison or risk evidence only.
 
 No external evidence is required because pairwise context binding and
-transferability are wholly LicoArc-owned.
+transferability are wholly Cordinary-owned.
 
 ## Decision history
 

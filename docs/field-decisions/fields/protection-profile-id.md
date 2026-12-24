@@ -73,7 +73,7 @@ profiles and their lifecycle; transport hints never become authoritative.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - TLS 1.3 authenticates
   negotiated parameters in the handshake transcript.
@@ -83,7 +83,7 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
   algorithm parameters to be authenticated when possible.
 - Matrix algorithm names select event layouts,
   but homeserver-visible event
-  metadata and Matrix identity cannot become LicoArc profile authority.
+  metadata and Matrix identity cannot become Cordinary profile authority.
 
 ## Decision history
 

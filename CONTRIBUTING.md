@@ -1,6 +1,6 @@
-# Contributing To Lico Arc Protocol
+# Contributing To Cordinary Protocol
 
-Lico Arc Protocol is a protocol and policy authority. Changes here redefine what
+Cordinary Protocol is a protocol and policy authority. Changes here redefine what
 every implementation must follow, so contributions are held to deterministic,
 reviewable, and privacy-safe standards.
 
@@ -28,7 +28,7 @@ reviewable, and privacy-safe standards.
   hostile. Protection-related changes must strengthen the boundary, preserve
   the fixed cryptographic composition and authenticated context, use reviewed open standards
   instead of custom cryptography, and fail closed.
-- LicoArc is the unreleased initial V1 / Generation 1. Replace current sources,
+- Cordinary is the unreleased initial V1 / Generation 1. Replace current sources,
   SDKs, and documentation together under the [runbook](docs/RUNBOOK.md).
 - Record every algorithm or message-field update in its decision workspace
   before changing an outcome authority. Algorithm Decisions and

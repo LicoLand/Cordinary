@@ -66,9 +66,9 @@ digest. Local corruption detection and storage repair remain Endpoint-local.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
-No external evidence is required because the LicoArc-owned integrity-layer
+No external evidence is required because the Cordinary-owned integrity-layer
 question is self-contained.
 
 ## Decision history

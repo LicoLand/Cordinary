@@ -53,7 +53,7 @@ the selector because that would create two finality contracts under one line.
 
 External material below is bounded comparison or risk evidence only.
 
-No external evidence is required because LicoArc owns its security and
+No external evidence is required because Cordinary owns its security and
 compatibility boundary.
 
 ## Decision history

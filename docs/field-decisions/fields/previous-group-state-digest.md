@@ -94,7 +94,7 @@ bytes, not human intent, Station honesty, or application effects.
 
 External material below is bounded comparison or risk evidence only. It cannot
 establish this field's necessity, name, placement, semantics, trust, or
-lifecycle; the LicoArc-owned predecessor question is self-contained.
+lifecycle; the Cordinary-owned predecessor question is self-contained.
 
 ## Technical evaluation
 

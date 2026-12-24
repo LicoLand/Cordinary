@@ -53,7 +53,7 @@ created after later key compromise without separate external proof.
 
 External material below is bounded comparison or risk evidence only.
 
-No external evidence is required because LicoArc currently defines no trusted
+No external evidence is required because Cordinary currently defines no trusted
 time role and cannot infer one from a clock field.
 
 ## Decision history

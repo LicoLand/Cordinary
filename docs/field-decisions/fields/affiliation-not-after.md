@@ -77,7 +77,7 @@ sender-selected TTL were rejected because their producers and scopes differ.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 TUF informs signed expiry;
 MLS informs state/delivery separation; and

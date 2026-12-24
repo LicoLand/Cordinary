@@ -25,10 +25,10 @@ select a Provider, or claim ongoing post-quantum recovery.
 
 The selected construction is the classic X25519 Double Ratchet initialized by
 the approved hybrid AKE. Double Ratchet lineage and HKDF/AEAD standards are
-comparative evidence; this record is the LicoArc authority for the exact
+comparative evidence; this record is the Cordinary authority for the exact
 composition, state boundary, and failure semantics.
 
-The closed LicoArc Algorithm Prototype is:
+The closed Cordinary Algorithm Prototype is:
 
 1. **Initialization.** The initiator ephemeral X25519 public key and the
    responder's redeemed X25519 one-time prekey are transferred into committed
@@ -135,5 +135,5 @@ line admission close the selected construction.
 ## Comparative evidence, never authority
 
 RFC-7748, RFC-5869, RFC-8439, and published Double Ratchet lineage inform
-primitive behavior and known risks only. They cannot define LicoArc fields,
+primitive behavior and known risks only. They cannot define Cordinary fields,
 state, trust, or Protocol Line meaning.

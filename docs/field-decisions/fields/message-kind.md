@@ -80,7 +80,7 @@ tuple, not Message kind, supplies its reassembly identity.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - MCP uses
   JSON-RPC request, response, error, and
@@ -91,7 +91,7 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
   extensibility at the cost of a larger server-visible event model.
 - MLS separates proposal, commit, and application
   content at its authenticated
-  framing layer; LicoArc needs its own pairwise Generic Message set.
+  framing layer; Cordinary needs its own pairwise Generic Message set.
 
 ## Decision history
 

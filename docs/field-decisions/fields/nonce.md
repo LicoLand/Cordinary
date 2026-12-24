@@ -71,13 +71,13 @@ No profile-neutral nonce range or compatibility representation exists.
 - Fixed context prefix plus transmitted partial IV.
 - Ratchet-derived nonce and key, with no separate field.
 - Provider-generated opaque nonce, rejected unless the exact observable
-  behavior is fixed by the LicoArc profile.
+  behavior is fixed by the Cordinary profile.
 
 ## Comparative evidence, never authority
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - COSE supports IV
   and Partial IV values and allows context to supply another portion.

@@ -26,7 +26,7 @@ test("decision workspaces define exactly two independent tracks", async () => {
     /Decision status is one of `OPEN`,\s+`READY`, `DECIDED`, `REJECTED`, or `RETIRED`/);
   assert.match(fieldIndex, /evidence and questions, not approved\s+definition intent/);
   assert.match(fieldIndex, /definition state remains\s+independent/);
-  assert.match(algorithmIndex, /not recorded as LicoArc decision\s+evidence/);
+  assert.match(algorithmIndex, /not recorded as Cordinary decision\s+evidence/);
 });
 
 test("field decisions expose approval and definition state only", async () => {
@@ -94,5 +94,5 @@ test("repository status is definition-only", async () => {
     [...status.matchAll(/^## (.+)$/gm)].map((match) => match[1]),
     ["Definition authority", "Tracked source closure", "Ownership boundary"]
   );
-  assert.match(status, /cannot\s+advance or block a LicoArc\s+definition/i);
+  assert.match(status, /cannot\s+advance or block a Cordinary\s+definition/i);
 });

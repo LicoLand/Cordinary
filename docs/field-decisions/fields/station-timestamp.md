@@ -55,7 +55,7 @@ freshness, replay, ordering, or Endpoint evidence.
 
 ## Value model
 
-There is no LicoArc endpoint-security or Mailbox Transport v1 timestamp field.
+There is no Cordinary endpoint-security or Mailbox Transport v1 timestamp field.
 Station-local clocks may drive local queue operations or diagnostics, but no such
 value enters the closed frame, protection, evidence, or freshness
 grammars. Any successor Transport Profile that proposes a visible timestamp
@@ -74,11 +74,11 @@ requires a new field decision and a distinct profile identity.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - Matrix federation transactions include
   `origin_server_ts`, reflecting a
-  homeserver-authored event and federation model that LicoArc does not trust.
+  homeserver-authored event and federation model that Cordinary does not trust.
 - Web Push uses a
   relative TTL for service retention rather than making service time
   application freshness evidence.

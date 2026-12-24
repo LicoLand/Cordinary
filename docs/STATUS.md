@@ -1,4 +1,4 @@
-# LicoArc Status
+# Cordinary Status
 
 ## Definition authority
 
@@ -60,4 +60,4 @@ confirmation reducers, and corpus executors. Those focused paths do not
 establish complete product integration, Provider correctness, device custody,
 cross-language interoperability, external audit, package release, publication,
 deployment, support, or operation. Each claim closes separately in its owner
-and cannot advance or block a LicoArc definition or alter its bytes.
+and cannot advance or block a Cordinary definition or alter its bytes.

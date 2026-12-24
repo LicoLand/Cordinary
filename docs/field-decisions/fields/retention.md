@@ -75,7 +75,7 @@ separate `FLD-transport-retention` decision.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - Web Push TTL
   uses seconds, permits shorter retention, and separates service retention

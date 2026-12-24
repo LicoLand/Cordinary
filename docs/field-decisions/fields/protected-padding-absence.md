@@ -74,7 +74,7 @@ new decision records and a distinct profile identity.
 
 External material below is bounded comparison or risk evidence only.
 
-No external evidence is required because the LicoArc-owned performance and
+No external evidence is required because the Cordinary-owned performance and
 metadata-boundary question is self-contained.
 
 ## Technical evaluation
