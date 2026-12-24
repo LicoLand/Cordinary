@@ -24,13 +24,13 @@ introduce a fourth entity, merge Endpoint identities, or select a Provider.
 
 ## Primary lineage and Algorithm Prototype
 
-This is a LicoArc-originated procedure.  Its primary lineage is the first
+This is a Cordinary-originated procedure.  Its primary lineage is the first
 complete implementation-neutral definition in this record, identified by
 `ALG-group-state-evolution` and its source-derived conformance map. RFC 9420
 and RFC 8949 are comparative evidence for epoch/transcript and deterministic
-encoding hazards only; neither defines LicoArc membership or roles.
+encoding hazards only; neither defines Cordinary membership or roles.
 
-The closed LicoArc Algorithm Prototype is:
+The closed Cordinary Algorithm Prototype is:
 
 1. **State identity.**  A state is the canonical tuple
    `(groupId, epoch, predecessorDigest, members, roles, transitionDigest)`.
@@ -102,7 +102,7 @@ construction requires a successor decision and independent field decisions.
 | Dimension | Assessment |
 | --- | --- |
 | Correctness and security claims | Canonical state, exact predecessor, epoch succession, authorization, fork, and projection behavior are closed at the Prototype level. |
-| Known attacks and limitations | The named attacks, misuse conditions, and residual assumptions constrain downstream implementations without becoming LicoArc delivery gates. |
+| Known attacks and limitations | The named attacks, misuse conditions, and residual assumptions constrain downstream implementations without becoming Cordinary delivery gates. |
 | Misuse and failure behavior | Gaps, forks, duplicate members, unknown roles, unauthorized operations, and over-bounds fail closed without state advance. |
 | Side channels and secret handling | Downstream implementations own provider behavior, secret erasure, runtime memory, and side-channel controls. |
 | Interoperability | One exact implementation-neutral Prototype and source-derived vector map are closed. |
@@ -119,7 +119,7 @@ construction requires a successor decision and independent field decisions.
 
 The official RFC 9420 and RFC 8949 material supplies comparative epoch,
 transcript, canonical-order, duplicate, and indefinite-length cases.  The
-LicoArc Prototype derives positive, negative, boundary, and adversarial cases:
+Cordinary Prototype derives positive, negative, boundary, and adversarial cases:
 genesis; valid add/remove/role change; exact duplicate; stale epoch; missing
 predecessor; gap; fork; concurrent successor; removed-member replay; duplicate
 or unsorted member; maximum and over-maximum membership; unauthorized role;
@@ -149,4 +149,4 @@ The definition status is `SPECIFIED`. The implementation-neutral Prototype, para
 ## Comparative evidence, never authority
 
 RFC 9420 and RFC 8949 are comparative lineage only; they cannot define
-LicoArc membership, roles, fields, trust, or state transitions.
+Cordinary membership, roles, fields, trust, or state transitions.

@@ -1,4 +1,4 @@
-# LicoArc Mailbox Transport v1
+# Cordinary Mailbox Transport v1
 
 Capability: `licoarc.mailbox-transport.v1` (lifecycle: Candidate).
 
@@ -18,7 +18,7 @@ The upgrade request carries:
 
 - `Sec-WebSocket-Protocol: licoarc.mailbox.v1` — the Station must echo it;
 - `Authorization: Bearer <station admission credential>` — the credential
-  format is Station-defined and opaque to LicoArc.
+  format is Station-defined and opaque to Cordinary.
 
 Every message is one **binary** frame holding one deterministic-CBOR
 closed map: definite shortest lengths, no tags, no floats, no indefinite

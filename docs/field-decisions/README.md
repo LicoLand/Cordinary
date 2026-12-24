@@ -1,7 +1,7 @@
 # Field Decision Workspace
 
 This directory is the public, non-normative workspace for deciding whether a
-piece of information deserves a LicoArc wire field. It prevents a convenient
+piece of information deserves a Cordinary wire field. It prevents a convenient
 implementation shape from becoming protocol authority before its necessity,
 layer, visibility, value space, and security effects have been justified.
 
@@ -38,7 +38,7 @@ A product, repository, implementation, language, library, Provider,
 deployment, schema convenience, storage layout, compatibility adapter, or
 reference implementation cannot establish field necessity or retention. An
 external protocol or standard may expose a risk, fact, alternative, or
-algorithm lineage only after the LicoArc-owned question and necessity proof
+algorithm lineage only after the Cordinary-owned question and necessity proof
 are complete. Comparative evidence never supplies a field name, placement,
 semantic value, authority, trust, failure behavior, or lifecycle.
 
@@ -63,7 +63,7 @@ work.
 
 New field reviews must use [TEMPLATE.md](TEMPLATE.md). Comparative research
 stays local and untracked; a record contains only the self-contained rationale
-needed for its LicoArc-owned decision.
+needed for its Cordinary-owned decision.
 
 ## Field admission rule
 
@@ -108,12 +108,12 @@ A candidate is admitted only when its review answers all of these questions:
    string, structure, or derived observation? What are its exact bounds?
 7. Which comparison conclusion, if any, is needed to explain a risk or rejected
    trust assumption without linking to or requiring local research? A
-   self-contained LicoArc decision does not require an external precedent.
+   self-contained Cordinary decision does not require an external precedent.
 8. What are the privacy, security, interoperability, performance, complexity,
    and evolution costs?
 
 Questions 1 through 6 and the field's goal contribution must be answered
-entirely from LicoArc roles, invariants, and observable interoperability. A
+entirely from Cordinary roles, invariants, and observable interoperability. A
 comparison source may support question 7 or challenge an answer, but it cannot
 substitute for the required action, removal consequence, or authority model.
 

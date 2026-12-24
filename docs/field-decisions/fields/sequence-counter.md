@@ -76,7 +76,7 @@ exists.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - Double Ratchet
   transmits message-number information to support skipped keys and ratchet
@@ -87,7 +87,7 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
   counter for ordered transport
   messages.
 - QUIC packet numbers are transport security state and cannot substitute for
-  end-to-end LicoArc counters across Stations.
+  end-to-end Cordinary counters across Stations.
 
 ## Decision history
 

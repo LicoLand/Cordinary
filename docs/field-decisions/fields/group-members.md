@@ -100,7 +100,7 @@ consent, or product permission.
 
 External material below is bounded comparison or risk evidence only. It cannot
 establish this field's necessity, name, placement, semantics, trust, or
-lifecycle; the LicoArc-owned membership question is self-contained.
+lifecycle; the Cordinary-owned membership question is self-contained.
 
 ## Technical evaluation
 

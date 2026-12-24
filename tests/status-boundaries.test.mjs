@@ -17,7 +17,7 @@ test("status projects the manifest lifecycle without becoming another authority"
   assert.match(status, new RegExp(escapeRegExp(manifest.definitionStatus), "u"));
   assert.match(status, /tracked definition graph/i);
   assert.match(status, /docs\/references\/.*ignored local research/is);
-  assert.match(status, /cannot advance or block a LicoArc definition/i);
+  assert.match(status, /cannot advance or block a Cordinary definition/i);
 });
 
 test("public projections mirror current manifest state and keep the definition-only boundary", () => {

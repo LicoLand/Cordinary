@@ -80,7 +80,7 @@ fail closed.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - MCP transports
   preserve one JSON-RPC message format while transport selection remains
@@ -93,7 +93,7 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
   carrier hint.
 - Matrix room versions select event rules, but
   its room and homeserver model
-  is not a LicoArc trust authority.
+  is not a Cordinary trust authority.
 
 ## Decision history
 

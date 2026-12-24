@@ -65,7 +65,7 @@ the checkpoint signature supplies independent Endpoint attribution.
 
 External material below is bounded comparison or risk evidence only.
 
-External evidence is unnecessary because the LicoArc-owned evidence
+External evidence is unnecessary because the Cordinary-owned evidence
 correlation and wire-budget question is self-contained.
 
 ## Decision history

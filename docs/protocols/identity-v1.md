@@ -1,4 +1,4 @@
-# Lico Arc Protocol identity and transparency v1
+# Cordinary Protocol identity and transparency v1
 
 Status: Candidate specification. This document projects the machine-readable
 contract in [`spec/v1/identity/identity.schema.json`](../../spec/v1/identity/identity.schema.json),

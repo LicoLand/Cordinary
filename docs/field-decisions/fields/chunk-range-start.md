@@ -65,9 +65,9 @@ bounded peer request, not authority to exceed local resource policy.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
-No external evidence is required because the LicoArc-owned interval-boundary
+No external evidence is required because the Cordinary-owned interval-boundary
 question is self-contained.
 
 ## Decision history

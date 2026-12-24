@@ -82,7 +82,7 @@ affiliation fact.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 The applicable pinned evidence is TUF,
 MLS, and Matrix; no

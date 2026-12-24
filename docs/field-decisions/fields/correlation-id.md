@@ -74,7 +74,7 @@ cross-session or cyclic use.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - JSON-RPC returns the request `id`
   in the response, demonstrating direct-reference correlation.
@@ -82,7 +82,7 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
   adds protocol lifecycle rules.
 - Matrix relation events support richer event
   graphs, but their room-visible
-  identifiers and server graph semantics exceed LicoArc's bounded first
+  identifiers and server graph semantics exceed Cordinary's bounded first
   release.
 
 ## Decision history

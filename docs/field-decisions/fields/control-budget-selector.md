@@ -57,7 +57,7 @@ and cannot silently change wire meaning.
 
 External material below is bounded comparison or risk evidence only.
 
-External evidence is unnecessary because the LicoArc-owned resource authority
+External evidence is unnecessary because the Cordinary-owned resource authority
 question is self-contained.
 
 ## Decision history

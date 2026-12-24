@@ -1,6 +1,6 @@
-# Lico Arc Protocol Runbook
+# Cordinary Protocol Runbook
 
-Operational procedures for maintaining the Lico Arc Protocol contract line and its
+Operational procedures for maintaining the Cordinary Protocol contract line and its
 artifacts. All commands run from the repository root and require Node.js 24.15
 or newer.
 
@@ -36,7 +36,7 @@ review and regeneration. Never mutate or hand-edit a Published artifact.
 
 ## Update The Initial Contract
 
-LicoArc is an unreleased V1 / Generation 1. Update its current decision records,
+Cordinary is an unreleased V1 / Generation 1. Update its current decision records,
 canonical sources, public projections, and independent SDKs together. Recompute
 content identities, regenerate the declared corpus and proof bindings, and
 regenerate the Candidate bundle before checking the resulting source closure.

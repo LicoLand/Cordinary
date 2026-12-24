@@ -20,7 +20,7 @@ network hops it traverses?
 
 No protocol role is admitted. Implementations may keep bounded local
 operational telemetry under their own privacy policy, but it is not forwarded
-as LicoArc message state and cannot establish authenticity, delivery, or trust.
+as Cordinary message state and cannot establish authenticity, delivery, or trust.
 
 ## Contribution to the Protocol Line goal
 

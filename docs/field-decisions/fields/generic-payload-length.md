@@ -48,7 +48,7 @@ the carrier.
 ## Alternatives
 
 - Derive from canonical encoding: selected.
-- Add uncompressed or logical length: rejected because LicoArc does not
+- Add uncompressed or logical length: rejected because Cordinary does not
   transform ordinary Payload.
 
 ## Comparative evidence, never authority

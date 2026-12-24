@@ -13,26 +13,26 @@ specification; normative disposition comes only from the Field Registry.
 | Definition status | `NOT-SPECIFIED` |
 | Existing authority | [Field Registry](../../../spec/FIELD-REGISTRY.md) |
 | Predecessor or successor | None. |
-| Current conclusion | Reject common `compression`, `compressionAlgorithm`, and `originalLength` fields; LicoArc never transforms ordinary user Payload. |
+| Current conclusion | Reject common `compression`, `compressionAlgorithm`, and `originalLength` fields; Cordinary never transforms ordinary user Payload. |
 
 ## Question
 
-Should LicoArc select a codec and rewrite user-intent Payload to save traffic?
+Should Cordinary select a codec and rewrite user-intent Payload to save traffic?
 
 ## Role in communication
 
 Applications may produce any opaque bytes, including content they chose to
-compress. LicoArc protects and transports those exact bytes and does not
+compress. Cordinary protects and transports those exact bytes and does not
 negotiate, apply, or reverse an application codec.
 
 ## Contribution to the Protocol Line goal
 
-Keeping compression outside LicoArc preserves application payload as user intent and prevents protocol-controlled transforms, compression oracles, and repeated codec negotiation.
+Keeping compression outside Cordinary preserves application payload as user intent and prevents protocol-controlled transforms, compression oracles, and repeated codec negotiation.
 
 ## Field model and trade-offs
 
 There is no common field. Application Payload identity is the exact supplied
-byte string. LicoArc control Payloads are already compact deterministic
+byte string. Cordinary control Payloads are already compact deterministic
 structures and cannot enable an open codec negotiation.
 
 ## Necessity proof
@@ -49,7 +49,7 @@ full authority and risk ownership for their bytes.
 ## Alternatives
 
 - Application supplies its chosen exact bytes: selected.
-- Mandatory or negotiated LicoArc compression: rejected.
+- Mandatory or negotiated Cordinary compression: rejected.
 - Silent opportunistic compression: rejected because it changes byte identity.
 
 ## Comparative evidence, never authority

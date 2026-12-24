@@ -58,7 +58,7 @@ External material below is bounded comparison or risk evidence only.
 
 Matrix supplies risk evidence for binding signer
 inputs and handling key changes, while its user, device, server, and key-query
-authorities are rejected. LicoArc owns the Endpoint identity and verification
+authorities are rejected. Cordinary owns the Endpoint identity and verification
 rules used here.
 
 ## Decision history

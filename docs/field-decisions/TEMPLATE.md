@@ -45,7 +45,7 @@ external protocol, or reference implementation in this section.
 
 Describe the field's semantic model and the security, privacy,
 interoperability, resource, complexity, and evolution costs of the selected
-representation. These costs inform the LicoArc-owned choice but cannot create
+representation. These costs inform the Cordinary-owned choice but cannot create
 field necessity by convenience or familiarity.
 
 ### Value model
@@ -96,12 +96,12 @@ no-field option.
 
 External material in this section is bounded comparison or risk evidence
 only. It cannot establish this field's necessity, name, placement, semantics,
-trust, or lifecycle; every resulting decision remains wholly LicoArc-owned.
+trust, or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 Keep protocol references and research local and untracked. Record only the
-self-contained comparison conclusion needed to explain the LicoArc choice;
+self-contained comparison conclusion needed to explain the Cordinary choice;
 do not link to, mirror, or require local research material. If no comparison
-is needed, state that the LicoArc-owned question is self-contained.
+is needed, state that the Cordinary-owned question is self-contained.
 
 ## Technical evaluation
 

@@ -1,4 +1,4 @@
-# Lico Arc Protocol Context
+# Cordinary Protocol Context
 
 This glossary projects the current protocol vocabulary. The Core Domain Model
 in [`README.md`](README.md#core-domain-model) is authoritative.

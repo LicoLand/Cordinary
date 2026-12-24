@@ -22,7 +22,7 @@ physical device, or legal subject in addition to the Endpoint?
 
 ## Role in communication
 
-Such a field would ask LicoArc to validate an identity system and legal meaning
+Such a field would ask Cordinary to validate an identity system and legal meaning
 outside the pairwise protocol. The checkpoint instead proves only that an
 authorized key for the named Endpoint signed exact statements.
 
@@ -54,7 +54,7 @@ continuity, not proof of human knowledge, consent, truth, or liability.
 
 External material below is bounded comparison or risk evidence only.
 
-No external evidence is required because LicoArc deliberately does not define a
+No external evidence is required because Cordinary deliberately does not define a
 person, account, device, or legal-identity authority.
 
 ## Decision history

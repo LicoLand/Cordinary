@@ -13,11 +13,11 @@
 | Observer set | Endpoint, Station, carrier |
 | Existing authority | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md); this record explains the rejection decision and is not a second field specification. |
 | Authority targets | Mailbox Transport v1 specifies native binary framing and bounded packet processing without redefining Generic Messaging attachment chunks. |
-| Current conclusion | Reject a generic or duplicate LicoArc `packetLength` field. The selected Transport Profile supplies the actual encoded-body boundary; this decision does not fix one universal packet maximum or alter Protocol-Line-owned attachment chunking. |
+| Current conclusion | Reject a generic or duplicate Cordinary `packetLength` field. The selected Transport Profile supplies the actual encoded-body boundary; this decision does not fix one universal packet maximum or alter Protocol-Line-owned attachment chunking. |
 
 ## Question
 
-Does the selected Transport Profile need a LicoArc-owned length field to
+Does the selected Transport Profile need a Cordinary-owned length field to
 delimit or preflight a packet, or can it use existing frame boundaries and
 derive the length?
 
@@ -64,7 +64,7 @@ of `1..MAX_PACKET_BYTES`, `MAX_FRAME_BYTES = MAX_PACKET_BYTES + 128` bounds
 allocation, and text frames, fragmentation beyond platform reassembly, and
 compression extensions are forbidden. Any
 successor byte-stream profile that needs a bounded length prefix must make it
-part of that Profile's framing grammar, not a generic LicoArc message field.
+part of that Profile's framing grammar, not a generic Cordinary message field.
 
 Endpoint-protected attachment chunking and selective recovery are
 owned by Generic Messaging and Reliable Exchange; a Transport Profile may
@@ -83,7 +83,7 @@ bound their opaque packets but cannot regrid or reinterpret them.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - TCP is a byte stream and does
   not preserve application-message boundaries.

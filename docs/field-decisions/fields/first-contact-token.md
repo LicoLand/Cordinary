@@ -84,7 +84,7 @@ Neither meaning can be derived from Station routing success.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - Web Push capability URLs
   use unguessable bearer URLs for bounded resource access, while warning that

@@ -99,7 +99,7 @@ remains possible, and expiry cannot reset retained state.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - TUF supplies evidence that signed metadata needs
   explicit expiry and retained rollback checks; TUF role and repository

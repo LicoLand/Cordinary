@@ -13,11 +13,11 @@ specification; normative disposition comes only from the Field Registry.
 | Definition status | `NOT-SPECIFIED` |
 | Existing authority | [Field Registry](../../../spec/FIELD-REGISTRY.md) |
 | Predecessor or successor | None. |
-| Current conclusion | Reject mandatory LicoArc `heartbeat`, `presence`, `pingInterval`, and idle acknowledgement fields; idle relationships emit no LicoArc record. |
+| Current conclusion | Reject mandatory Cordinary `heartbeat`, `presence`, `pingInterval`, and idle acknowledgement fields; idle relationships emit no Cordinary record. |
 
 ## Question
 
-Must LicoArc generate periodic traffic merely to keep a relationship alive?
+Must Cordinary generate periodic traffic merely to keep a relationship alive?
 
 ## Role in communication
 
@@ -31,7 +31,7 @@ Keeping idle relationships silent avoids mandatory background traffic, radio wak
 
 ## Field model and trade-offs
 
-There is no common field or periodic LicoArc Message. Required expiry, retry,
+There is no common field or periodic Cordinary Message. Required expiry, retry,
 and reconnect transitions remain explicit and bounded. Carrier-native liveness
 cannot advance Endpoint evidence.
 
@@ -56,7 +56,7 @@ offline status or availability.
 
 External material below is bounded comparison or risk evidence only.
 
-External evidence is unnecessary because the LicoArc-owned idle-state and
+External evidence is unnecessary because the Cordinary-owned idle-state and
 traffic question is self-contained.
 
 ## Decision history

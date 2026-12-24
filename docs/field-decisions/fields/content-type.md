@@ -13,7 +13,7 @@
 | Observer set | Peer Endpoints |
 | Existing authority | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md); this record explains the decision and is not a second field specification. |
 | Predecessor or successor | Succeeded by `FLD-content-type-user-intent`. |
-| Current conclusion | Retired: the successor keeps a compact dispatch token but removes LicoArc authority over ordinary application Payload schemas. |
+| Current conclusion | Retired: the successor keeps a compact dispatch token but removes Cordinary authority over ordinary application Payload schemas. |
 
 ## Question
 
@@ -25,12 +25,12 @@ router?
 
 The receiving Endpoint uses the value for compact dispatch after Pairwise
 Protection and Generic Message validation. The successor leaves ordinary
-application decoding entirely at the application boundary; LicoArc validates
+application decoding entirely at the application boundary; Cordinary validates
 only the discriminator itself and reserved Control Payload grammars.
 
 ## Contribution to the Protocol Line goal
 
-Retiring LicoArc interpretation of ordinary application `contentType` preserves compact dispatch while returning Payload schema authority to the application boundary.
+Retiring Cordinary interpretation of ordinary application `contentType` preserves compact dispatch while returning Payload schema authority to the application boundary.
 
 ## Field model and trade-offs
 
@@ -57,9 +57,9 @@ Retiring LicoArc interpretation of ordinary application `contentType` preserves 
 ## Value model
 
 The value remains a registered unsigned 32-bit integer. In the retired scope,
-every entry selected a LicoArc-owned decoder and schema. The successor reserves
-exact entries for LicoArc Control Payloads while treating every ordinary
-application entry as an opaque dispatch token whose schema is not LicoArc
+every entry selected a Cordinary-owned decoder and schema. The successor reserves
+exact entries for Cordinary Control Payloads while treating every ordinary
+application entry as an opaque dispatch token whose schema is not Cordinary
 authority. Stations cannot observe or route on either form.
 
 ## Alternatives
@@ -76,7 +76,7 @@ authority. Stations cannot observe or route on either form.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - COSE content type
   identifies payload content and recommends it when structure is ambiguous.
@@ -87,7 +87,7 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
   therefore are not a direct substitute.
 - Matrix event types combine room event semantics
   and content dispatch, a
-  broader server-visible model than LicoArc intends.
+  broader server-visible model than Cordinary intends.
 
 ## Decision history
 
@@ -96,7 +96,7 @@ representation open. The Canonical Field Registry selected a mandatory
 registered `uint32`; the future governed registry must bind each value to one
 exact schema and lifecycle without importing product commands into the core.
 
-The decision closed the need for two LicoArc-owned content
+The decision closed the need for two Cordinary-owned content
 semantics for resumable attachments without adding a Message kind or allowing
 an application-defined chunk grammar. A later overhead and Payload-authority decision retired the broader application-schema scope in favor
 of `FLD-content-type-user-intent`.

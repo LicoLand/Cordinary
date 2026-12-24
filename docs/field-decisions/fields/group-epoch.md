@@ -92,7 +92,7 @@ member set. The value is not freshness, delivery, or human-time evidence.
 
 External material below is bounded comparison or risk evidence only. It cannot
 establish this field's necessity, name, placement, semantics, trust, or
-lifecycle; the LicoArc-owned ordering question is self-contained.
+lifecycle; the Cordinary-owned ordering question is self-contained.
 
 ## Technical evaluation
 

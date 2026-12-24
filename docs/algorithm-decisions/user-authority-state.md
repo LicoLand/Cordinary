@@ -8,7 +8,7 @@
 | Decision ID | `ALG-user-authority-state` |
 | Decision status | `DECIDED` |
 | Definition status | `SPECIFIED` |
-| Existing authority | LicoArc Endpoint authority boundary in `spec/v1/identity/` |
+| Existing authority | Cordinary Endpoint authority boundary in `spec/v1/identity/` |
 | Authority targets | [Canonical Field Registry](../../spec/FIELD-REGISTRY.md), [identity schema](../../spec/v1/identity/identity.schema.json), [identity labels](../../spec/v1/identity/labels.json), [identity runtime grammar](../../spec/v1/identity/runtime.cddl), [identity policy](../../spec/v1/identity/identity.policy.json), [handshake schema](../../spec/v1/protection/handshake.schema.json), [SessionAccept schema](../../spec/v1/protection/session-accept.schema.json), [formal bindings](../../spec/v1/security/formal-bindings.json), and [identity corpus](../../conformance/v1/identity/cases.json) |
 | Predecessor or successor | Replaces the incomplete single-Endpoint identity-continuity model; no legacy authority wire or imported account state survives. |
 

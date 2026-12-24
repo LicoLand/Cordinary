@@ -96,7 +96,7 @@ create membership, receipt, product permission, or human identity authority.
 
 External material below is bounded comparison or risk evidence only. It cannot
 establish this field's necessity, name, placement, semantics, trust, or
-lifecycle; the LicoArc-owned Group Message binding question is self-contained.
+lifecycle; the Cordinary-owned Group Message binding question is self-contained.
 
 ## Technical evaluation
 

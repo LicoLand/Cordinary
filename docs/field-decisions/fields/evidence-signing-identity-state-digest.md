@@ -61,7 +61,7 @@ External material below is bounded comparison or risk evidence only.
 
 Matrix supplies comparison evidence for key
 hierarchies, key-change handling, and sender binding. Its server-provided user,
-device, and key-list state is rejected as LicoArc authority.
+device, and key-list state is rejected as Cordinary authority.
 
 ## Decision history
 

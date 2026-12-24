@@ -17,7 +17,7 @@ specification; normative field semantics come only from the Field Registry.
 
 ## Question
 
-How can LicoArc make Endpoint statements independently attributable without
+How can Cordinary make Endpoint statements independently attributable without
 copying full Payloads into evidence or attaching one signature to every record?
 
 ## Role in communication
@@ -74,7 +74,7 @@ External material below is bounded comparison or risk evidence only.
 
 COSE supplies comparison evidence that detached
 content and externally authenticated context require an application-defined,
-unambiguous construction. LicoArc does not adopt its object layout, headers, or
+unambiguous construction. Cordinary does not adopt its object layout, headers, or
 algorithm registry and defines its own statement projection.
 
 ## Decision history

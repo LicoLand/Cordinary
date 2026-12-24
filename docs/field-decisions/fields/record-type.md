@@ -54,7 +54,7 @@ independent verifier, which is the gap closed by the successor.
 
 External material below is bounded comparison or risk evidence only.
 
-No external evidence is required because the missing LicoArc-owned parser and
+No external evidence is required because the missing Cordinary-owned parser and
 state-transition distinction is self-contained.
 
 ## Decision history

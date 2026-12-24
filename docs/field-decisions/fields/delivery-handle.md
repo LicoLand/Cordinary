@@ -39,7 +39,7 @@ and message meaning separate from Station addressing.
 | --- | --- |
 | Security | Must authorize only bounded routing and must not authenticate an Endpoint. Bearer capability theft is a direct risk. |
 | Privacy and metadata | Equality, reuse duration, Station scope, and colluding-Station visibility dominate the metadata cost. |
-| Interoperability | Exact entropy, encoding, comparison, and expiry rules are needed if LicoArc owns the value. |
+| Interoperability | Exact entropy, encoding, comparison, and expiry rules are needed if Cordinary owns the value. |
 | Implementation complexity | Transport-target carriage is simpler than duplicating route data inside the packet. |
 | CPU, memory, and wire cost | Small, but Station indexes and abuse controls must remain implementation-local. |
 | Evolution and downgrade | Stable handles become difficult to retire; rotation must not silently change Endpoint identity. |
@@ -92,14 +92,14 @@ database keys are not acceptable substitutes.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - Web Push routes
   through capability URLs and requires substantial random entropy in those
   URLs. The routing value is not inside the encrypted message body.
 - Matrix room and user identifiers enable rich
   server-side routing and state,
-  but their stable, homeserver-visible semantics conflict with LicoArc's
+  but their stable, homeserver-visible semantics conflict with Cordinary's
   minimized Station role.
 - MLS uses an untrusted Delivery Service, but group
   identifiers and group

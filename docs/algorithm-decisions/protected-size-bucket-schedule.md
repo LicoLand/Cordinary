@@ -36,7 +36,7 @@ and timing remain explicit residual metadata.
 | Dimension | Assessment |
 | --- | --- |
 | Correctness and security claims | No schedule is selected and no anonymity or traffic-analysis-resistance claim is made. |
-| Known attacks and limitations | The named attacks, misuse conditions, and residual assumptions constrain downstream implementations without becoming LicoArc delivery gates. |
+| Known attacks and limitations | The named attacks, misuse conditions, and residual assumptions constrain downstream implementations without becoming Cordinary delivery gates. |
 | Misuse and failure behavior | A profile that adds discretionary traffic-shaping bytes is not the mandatory profile and must not claim compatibility under its identifier. |
 | Side channels and secret handling | Downstream implementations own provider behavior, secret erasure, runtime memory, and side-channel controls. |
 | Interoperability | No schedule is defined; the active profile grammar normatively excludes discretionary traffic-shaping bytes. |

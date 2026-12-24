@@ -84,7 +84,7 @@ trust.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - Web Push returns a
   created message resource and separately defines user-agent acknowledgement.
@@ -94,7 +94,7 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
   a response; they do not establish a third party's completed effect.
 - Matrix federation transaction responses
   represent homeserver processing,
-  which carries more server authority than LicoArc permits.
+  which carries more server authority than Cordinary permits.
 
 ## Decision history
 

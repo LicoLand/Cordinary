@@ -66,9 +66,9 @@ shape remains a residual correlation channel.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
-No external evidence is required because the LicoArc-owned identity and
+No external evidence is required because the Cordinary-owned identity and
 duplicate-authority question is self-contained.
 
 ## Decision history

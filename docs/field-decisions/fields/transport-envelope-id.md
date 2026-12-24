@@ -74,7 +74,7 @@ closed. No such model is currently approved.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - Web Push lets the
   push service create a message resource and return its URI rather than
@@ -84,7 +84,7 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
   delivery identity.
 - Matrix event IDs participate in room graphs and
   server federation, a much
-  stronger server-visible role than LicoArc has justified.
+  stronger server-visible role than Cordinary has justified.
 
 ## Decision history
 

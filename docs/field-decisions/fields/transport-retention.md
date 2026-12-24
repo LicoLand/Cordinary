@@ -89,12 +89,12 @@ Endpoints cannot treat the storage rule as security or deletion evidence.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - Web Push supplies comparison evidence for a
-  relative TTL. LicoArc rejects that per-message control because one fixed
+  relative TTL. Cordinary rejects that per-message control because one fixed
   profile window satisfies the required action with less visible metadata.
-- HTTP supplies only carrier vocabulary; LicoArc
+- HTTP supplies only carrier vocabulary; Cordinary
   must define any retention parameter itself.
 - Matrix server timestamps and event age do not
   satisfy the Endpoint-authoritative trust boundary.
