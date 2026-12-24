@@ -63,5 +63,5 @@ and supplies no active normative definition or Protocol Line input.
 ## Comparative evidence, never authority
 
 COSE, RFC 8032, RFC 5869, FIPS 204, and RFC 8949 were comparative lineage for
-the retired proposal. They do not define current LicoArc fields, state, trust,
+the retired proposal. They do not define current Cordinary fields, state, trust,
 or finality.

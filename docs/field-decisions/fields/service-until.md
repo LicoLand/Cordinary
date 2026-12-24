@@ -14,9 +14,9 @@ specification. Normative field semantics come only from the
 | Definition status | `SPECIFIED` |
 | Candidate spellings | route-service expiry, handle expiry, Route commitment expiry |
 | Candidate layer | Transport Profile and protected Route |
-| Observer set | Reserving Endpoint and Station; peer Endpoints after protected projection |
+| Observer set | Issued Endpoint and Station; peer Endpoints after protected projection |
 | Existing authority | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md) |
-| Authority targets | Canonical Field Registry, HTTPS Transport v1, the Identity Route schema, and conformance corpora |
+| Authority targets | Canonical Field Registry, Mailbox Transport v1, the Identity Route schema, and conformance corpora |
 | Predecessor or successor | None |
 | Current conclusion | A Station-signed route capability needs a Station-selected upper validity bound distinct from the Endpoint-selected route-set expiry. |
 
@@ -28,12 +28,13 @@ freshness or delivery evidence?
 
 ## Role in communication
 
-The Station produces `serviceUntil` with an accepted asynchronous `RESERVE` result and
-binds it into `stationServiceSignature`. The reserving Endpoint copies the
+The Station produces `serviceUntil` when it issues the route service statement
+offline at admission-credential minting and
+binds it into `stationServiceSignature`. The Endpoint copies the
 unchanged value into the protected Route. The peer consumes it only to bound
 use of that Station-issued route capability.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Gives every signed asynchronous Route a finite interoperable stopping point
 without turning Station availability or delivery claims into Endpoint
@@ -53,7 +54,7 @@ membership, Endpoint freshness, or message-delivery evidence.
 | Property | Finding |
 | --- | --- |
 | Semantic type | Unsigned Unix seconds |
-| Presence | Mandatory in an accepted asynchronous `RESERVE` result and its projected `Route`; not a first-contact field |
+| Presence | Mandatory in the issued route service statement and its projected `Route`; not a first-contact field |
 | Values or range | Safe non-negative Unix seconds no later than the exact descriptor `notAfter` and matched `affiliationNotAfter` |
 | Canonical representation | Deterministic integer representation selected by the containing Transport Profile or Protocol Line |
 | Invalid input | Missing, malformed, expired, after descriptor `notAfter`, after matched `affiliationNotAfter`, or changed after signing fails closed rather than being truncated |
@@ -65,16 +66,16 @@ membership, Endpoint freshness, or message-delivery evidence.
 | Required action | Verify that the Station's signed service commitment has not outlived the interval the Station itself issued. |
 | Field-level necessity | `routeNotAfter` is chosen by the Endpoint and cannot state the Station's independent commitment bound. |
 | Removal consequence | An Endpoint could present a Station signature as indefinitely current or choose a route expiry beyond the Station-issued handle lifetime. |
-| Existing-field evidence | Station descriptor expiry bounds the descriptor and key, not one reserved Delivery Handle. |
+| Existing-field evidence | Station descriptor expiry bounds the descriptor and key, not one issued Delivery Handle. |
 | Derivation | A peer cannot derive Station-local handle lifetime from the opaque handle or Transport Profile framing. |
-| Lower-layer carrier | A transport response may deliver the value to the reserving Endpoint, but the remote peer also needs it inside the protected Route. |
+| Lower-layer carrier | Credential minting may deliver the value to the issued Endpoint, but the remote peer also needs it inside the protected Route. |
 | Existing carrier | Neither `routeNotAfter` nor descriptor `notAfter` has the same producer or scope. |
 | Protected placement | The Station sees the value it issues; the peer copy remains endpoint-protected with the relationship route. |
 | Duplicate-authority risk | `serviceUntil` must fit within descriptor and affiliation validity; `routeNotAfter` may shorten Route use but cannot repair an invalid Station bound. |
 
 ## Visibility and trust
 
-The Station chooses and observes the value during `RESERVE`; the peer sees it
+The Station chooses and observes the value at issuance; the peer sees it
 only within endpoint protection. The signature gives integrity, not accurate
 clock behavior, availability, deletion, or delivery. A value later than the
 descriptor or matched affiliation expiry is invalid. Once valid, the Endpoint
@@ -98,7 +99,7 @@ remains possible, and expiry cannot reset retained state.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - TUF supplies evidence that signed metadata needs
   explicit expiry and retained rollback checks; TUF role and repository
@@ -115,17 +116,17 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
 | Security | Prevents indefinite replay of a Station-issued route commitment but cannot force the Station to serve it. |
 | Privacy and metadata | Hidden from unrelated Stations; the issuing Station already knows its own expiry and handle. |
 | Interoperability | Requires exact clock-skew, upper-lifetime, reject-not-truncate, and Route-shortening rules. |
-| Implementation complexity | Adds one comparison to reservation, route validation, persistence, and selection. |
+| Implementation complexity | Adds one comparison to issuance, route validation, persistence, and selection. |
 | CPU, memory, and wire cost | One bounded integer; constant-time validation and state. |
 | Evolution and downgrade | A successor profile may shorten the maximum but cannot reinterpret an existing field as message or retention expiry. |
 
 ## Decision history
 
-LicoArc review of the portable Station-affiliation requirement found that
+Review of the portable Station-affiliation requirement found that
 the existing Endpoint-selected `routeNotAfter` could not represent the
 Station's independent service commitment. A dedicated signed upper bound was
 selected over implicit lifetime, duplicated timestamps, and sender-selected
-TTL. Threat review fixed the conflict rule: a value beyond descriptor or
+TTL. Threat analysis fixed the conflict rule: a value beyond descriptor or
 affiliation validity is rejected, not silently capped. The Transport and
 Identity schemas close its safe-integer encoding, conditional presence,
 covered signature tuple, and fail-closed bounds.

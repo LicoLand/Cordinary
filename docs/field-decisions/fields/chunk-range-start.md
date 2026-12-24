@@ -25,7 +25,7 @@ The receiving Endpoint names the first chunk it requests. The sender validates
 the value against the descriptor-derived chunk count and the surrounding
 canonical range array before reading or transmitting any bytes.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Identifies the first needed chunk in a recovery interval so Endpoint progress
 remains independent of arrival order and transport sessions.
@@ -65,16 +65,16 @@ bounded peer request, not authority to exceed local resource policy.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
-No external evidence is required because the LicoArc-owned interval-boundary
+No external evidence is required because the Cordinary-owned interval-boundary
 question is self-contained.
 
 ## Decision history
 
 The question advanced from `OPEN` to `READY` after inclusive, exclusive,
 implicit, byte-offset, overflow, and malformed-order cases were closed.
-LicoArc review on 2026-08-03 selected the explicit inclusive chunk index,
+The decision selected the explicit inclusive chunk index,
 updated the Field Registry, and moved the record to `DECIDED`.
 
 ## Definition evidence

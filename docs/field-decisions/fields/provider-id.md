@@ -22,7 +22,7 @@ No protocol role is admitted. Endpoints execute the pinned Protocol Line and
 its profile semantics; dependency and Provider selection remain local
 implementation concerns and cannot affect peer interpretation.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Rejecting Provider identity keeps protocol meaning invariant under library,
 vendor, hosting, service, and implementation replacement.
@@ -42,9 +42,9 @@ the Protocol Line and enable downgrade.
 
 ## Decision history
 
-Repository review rejected the field because conformance depends on observable
+The decision rejected the field because conformance depends on observable
 protocol behavior, not implementation identity. The portable
-Station-affiliation review confirmed that a Station service relationship uses
+Station-affiliation decision confirmed that a Station service relationship uses
 the protocol Station identity and exact signed Route commitment; it never
 names the Station's vendor, hosting, adapter, or implementation Provider. This
 detail page is rejection evidence, not a second protocol specification.

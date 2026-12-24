@@ -11,7 +11,7 @@
 | Candidate spellings | `userIdentityRef`, display name, account ID, or random caller label |
 | Candidate layer | User Authority State |
 | Observer set | Endpoints validating the authority state |
-| Existing authority | Explicit initial V1 user direction |
+| Existing authority | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md) |
 | Authority targets | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md), [identity schema](../../../spec/v1/identity/identity.schema.json), [labels](../../../spec/v1/identity/labels.json), [runtime grammar](../../../spec/v1/identity/runtime.cddl), [identity policy](../../../spec/v1/identity/identity.policy.json), and [identity corpus](../../../conformance/v1/identity/cases.json) |
 | Predecessor or successor | No predecessor; account, display-name, and directory aliases are rejected. |
 | Current conclusion | `userIdentityRef` is a mandatory self-certifying digest derived from canonical genesis management and recovery public-key material. |
@@ -28,7 +28,7 @@ possession proof preserves it. Verifiers recompute it at genesis and reject a
 mismatch. It provides probabilistic cryptographic uniqueness, not one-human
 uniqueness.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Keeps user-controlled authority portable across Endpoints and Stations.
 
@@ -66,8 +66,7 @@ new Protocol Line.
 
 ## Decision history
 
-The implementation selected this field on 2026-09-08 to realize the
-authorized Endpoint confirmation outcome.
+The decision admitted this field into the initial V1 definition.
 
 ## Definition evidence
 

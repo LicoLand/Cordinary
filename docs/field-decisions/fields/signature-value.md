@@ -25,7 +25,7 @@ The signer emits the bytes after canonicalizing the containing object as that
 object specifies. The verifier resolves `keyId`, applies its exact profile,
 reconstructs the same covered bytes, and validates the signature.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Carries exact bounded signature bytes in a common object while leaving
 algorithm interpretation and covered data under their owning profile and
@@ -47,7 +47,7 @@ lifecycle, and signature verification all succeed.
 ## Decision history
 
 The registry originally named `Signature` but left its output implicit.
-Closure review made `signatureValue` explicit and kept algorithm identifiers,
+The closure decision made `signatureValue` explicit and kept algorithm identifiers,
 component signatures, and Provider encodings inside the selected key profile.
 
 ## Definition evidence

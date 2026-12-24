@@ -11,7 +11,7 @@
 | Candidate spellings | `authorityEpoch`, arrival order, timestamp, or implicit counter |
 | Candidate layer | User Authority State |
 | Observer set | Endpoints validating the authority chain |
-| Existing authority | Explicit initial V1 user direction |
+| Existing authority | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md) |
 | Authority targets | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md), [identity schema](../../../spec/v1/identity/identity.schema.json), [labels](../../../spec/v1/identity/labels.json), [runtime grammar](../../../spec/v1/identity/runtime.cddl), [identity policy](../../../spec/v1/identity/identity.policy.json), and [identity corpus](../../../conformance/v1/identity/cases.json) |
 | Predecessor or successor | No predecessor. |
 | Current conclusion | Genesis is epoch zero and every valid successor increments exactly once. |
@@ -25,7 +25,7 @@ How are authority successors ordered independently of transport order and time?
 The authorizing Endpoint sets the epoch; validators combine it with the exact
 predecessor digest. The value orders one chain but cannot resolve siblings alone.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Makes user authority rollback- and gap-detectable across transport changes.
 
@@ -62,8 +62,7 @@ simple deterministic evolution; exhaustion rejects and requires a new line.
 
 ## Decision history
 
-The implementation selected this field on 2026-09-08 to realize the
-authorized Endpoint confirmation outcome.
+The decision admitted this field into the initial V1 definition.
 
 ## Definition evidence
 

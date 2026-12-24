@@ -24,7 +24,7 @@ upgrades a Station response into Endpoint Accepted or Effect Completed. The
 successor shares one outcome over a bounded Message set and permits an
 attachment chunk only for exceptional rejection or failure.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Retiring routine per-chunk success outcomes preserves Endpoint result authority while eliminating one reverse control record per attachment chunk.
 
@@ -44,14 +44,14 @@ must reject unauthenticated, replayed, impossible, or regressive outcomes.
 
 ## Decision history
 
-Repository review decided to represent endpoint outcome explicitly and keep
+The decision is to represent endpoint outcome explicitly and keep
 its producer and trust domain separate from transport results. This detail
 page is decision evidence, not a second protocol specification.
 [`spec/FIELD-REGISTRY.md`](../../../spec/FIELD-REGISTRY.md) is the sole field
 semantics authority and wins over any conflicting explanation here.
 
-LicoArc review on 2026-08-03 first admitted per-chunk success as a checkpoint.
-The later compact-control review retired that behavior and moved
+The decision first admitted per-chunk success as a checkpoint.
+The later compact-control decision retired that behavior and moved
 current grouped outcomes to `FLD-confirmation-outcome-compact`.
 
 ## Definition evidence

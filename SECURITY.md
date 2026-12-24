@@ -1,6 +1,6 @@
 # Security Policy
 
-Lico Arc Protocol defines candidate protocol contracts and governance policy.
+Cordinary Protocol defines candidate protocol contracts and governance policy.
 Security reports are handled as operational facts, not public claims.
 
 ## Supported State
@@ -17,7 +17,7 @@ patch.
 Do not report vulnerabilities through public issues.
 
 Use the repository host's private vulnerability reporting at
-<https://github.com/LicoLand/LicoArc/security>. Include enough technical
+<https://github.com/LicoLand/Cordinary/security>. Include enough technical
 evidence for triage:
 
 - the affected contract, policy, corpus, or tool;
@@ -28,7 +28,7 @@ evidence for triage:
 
 ## In Scope
 
-- The relay envelope contract and its schema invariants.
+- The mailbox frame contract and its schema invariants.
 - Governance policy capability and limit definitions.
 - Conformance corpus correctness and synthetic-fixture hygiene.
 - Artifact digest generation and verification in `tools/`.
@@ -46,7 +46,7 @@ continually strengthen, preserve cryptographic agility, resist downgrade,
 prefer reviewed open standards, minimize metadata, fail closed, and define
 replacement and retirement paths. Endpoint implementations own cryptographic
 code, keys, entropy, protected runtime state, providers, executable validation,
-and delivery. Lico Arc Protocol owns only the exact versioned
+and delivery. Cordinary Protocol owns only the exact versioned
 protection-profile and transition semantics and must keep stations outside both
 authorities.
 

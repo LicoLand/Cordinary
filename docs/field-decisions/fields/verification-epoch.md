@@ -23,7 +23,7 @@ An Endpoint advances the epoch for the applicable peer-verification state,
 and its peer compares it with retained accepted state. The epoch orders state;
 it does not itself prove identity, user approval, or evidence validity.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Orders protected verification records so stale or replayed evidence cannot
 roll back the peer relationship's verification process.
@@ -44,7 +44,7 @@ retain sufficient state to detect rollback.
 
 ## Decision history
 
-Repository review decided that verification changes need protocol ordering
+The decision is that verification changes need protocol ordering
 independent of transport order. This detail page is not a second protocol
 specification. The sole field semantics authority is
 [`spec/FIELD-REGISTRY.md`](../../../spec/FIELD-REGISTRY.md), and it wins over

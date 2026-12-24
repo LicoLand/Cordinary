@@ -29,7 +29,7 @@ must use separate confirmations. The complete confirmation is one Transferable
 Statement and must be covered by a valid Evidence Checkpoint before any listed
 Message advances.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Amortizes Endpoint evidence across a bounded canonical Message set so confirmation traffic does not require one protected record per successful Message.
 
@@ -65,15 +65,14 @@ the checkpoint signature supplies independent Endpoint attribution.
 
 External material below is bounded comparison or risk evidence only.
 
-External evidence is unnecessary because the LicoArc-owned evidence
+External evidence is unnecessary because the Cordinary-owned evidence
 correlation and wire-budget question is self-contained.
 
 ## Decision history
 
-The predecessor admitted singular confirmation correlation. LicoArc review on
-2026-08-03 selected bounded aggregation, retained independent per-Message state
+The predecessor admitted singular confirmation correlation. The decision selected bounded aggregation, retained independent per-Message state
 effects, updated the Field Registry, and retired the singular wire shape. The
-transferable-evidence review kept the compact list and required its complete
+transferable-evidence decision kept the compact list and required its complete
 confirmation statement to be checkpoint-covered before finality.
 
 ## Definition evidence

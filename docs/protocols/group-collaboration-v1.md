@@ -1,4 +1,4 @@
-# Lico Arc Protocol v1 — Bounded Group Collaboration Profile
+# Cordinary Protocol v1 — Bounded Group Collaboration Profile
 
 This document projects the machine-readable Bounded Group Collaboration
 Profile v1. It is one max-64 per-member projection construction, not the

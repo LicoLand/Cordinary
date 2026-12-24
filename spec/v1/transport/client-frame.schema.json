@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://licoarc.com/spec/v1/transport/client-frame.schema.json",
+  "title": "Mailbox Transport Client Frame",
+  "description": "Deterministic-CBOR closed maps sent client-to-Station. Label 0 is the frame type. Unknown, duplicate, or unordered labels, wrong sizes, and trailing bytes reject the frame.",
+  "oneOf": [
+    { "$ref": "#/$defs/hello" },
+    { "$ref": "#/$defs/send" },
+    { "$ref": "#/$defs/ack" }
+  ],
+  "$defs": {
+    "hello": {
+      "type": "object",
+      "description": "{0:1, 1:bstr32 deviceKey, 2:bstr64 signature}",
+      "required": ["0", "1", "2"],
+      "properties": {
+        "0": { "const": 1 },
+        "1": { "type": "string", "contentEncoding": "base64url", "description": "Ed25519 device public key, exactly 32 bytes" },
+        "2": { "type": "string", "contentEncoding": "base64url", "description": "Ed25519 signature over \"licoarc-mailbox-hello-v1\" || nonce, exactly 64 bytes" }
+      },
+      "additionalProperties": false
+    },
+    "send": {
+      "type": "object",
+      "description": "{0:2, 1:requestId, 2:bstr32 handle, 3:bstr 1..524288 packet}",
+      "required": ["0", "1", "2", "3"],
+      "properties": {
+        "0": { "const": 2 },
+        "1": { "type": "integer", "minimum": 0, "maximum": 4294967295 },
+        "2": { "type": "string", "contentEncoding": "base64url", "description": "delivery handle, exactly 32 bytes" },
+        "3": { "type": "string", "contentEncoding": "base64url", "description": "protected packet, 1..524288 bytes" }
+      },
+      "additionalProperties": false
+    },
+    "ack": {
+      "type": "object",
+      "description": "{0:3, 1:deliverySequence}",
+      "required": ["0", "1"],
+      "properties": {
+        "0": { "const": 3 },
+        "1": { "type": "integer", "minimum": 0 }
+      },
+      "additionalProperties": false
+    }
+  }
+}

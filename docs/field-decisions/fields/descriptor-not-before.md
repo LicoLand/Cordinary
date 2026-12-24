@@ -24,7 +24,7 @@ placement, visibility, and trust boundary apply?
 Discovery consumers use `notBefore` to decide when an otherwise valid Station
 descriptor may begin participating in discovery.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Defines when authenticated Station discovery state becomes eligible without
 turning Station time into Endpoint message freshness.
@@ -42,7 +42,7 @@ honesty.
 
 ## Decision history
 
-Repository review admitted a purpose-specific activation bound on 2026-08-02
+The decision admitted a purpose-specific activation bound
 while rejecting time-authority expansion. This is explanatory history, not a
 second specification; normative semantics come only from
 `FIELD-REGISTRY.md`.

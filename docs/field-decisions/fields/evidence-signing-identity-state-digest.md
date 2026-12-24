@@ -28,7 +28,7 @@ signature key has evidence-signing purpose. The peer or later verifier obtains
 that state and its bounded continuity proof independently and rejects any
 unresolved or unacceptable history.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Pins the exact identity-key authorization state needed to verify evidence across key rotation without repeating public keys in every checkpoint.
 
@@ -61,12 +61,12 @@ External material below is bounded comparison or risk evidence only.
 
 Matrix supplies comparison evidence for key
 hierarchies, key-change handling, and sender binding. Its server-provided user,
-device, and key-list state is rejected as LicoArc authority.
+device, and key-list state is rejected as Cordinary authority.
 
 ## Decision history
 
-LicoArc review on 2026-08-03 rejected verification by bare `keyId` because that
-identifier is scoped to an authenticated identity context. The review admitted
+The decision rejected verification by bare `keyId` because that
+identifier is scoped to an authenticated identity context. The the decision admitted
 one exact state digest so transferable evidence remains resolvable through
 Endpoint-controlled continuity after migration and key rotation.
 

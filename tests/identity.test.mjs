@@ -323,8 +323,7 @@ test("Station observers receive only bounded opaque commitments and finite servi
   const route = makeRouteGenesis().routes[0];
   const stationVisibleAffiliation = {
     stationDescriptorDigest: affiliation.stationDescriptorDigest,
-    affiliationCommitment: affiliation.affiliationCommitment,
-    operationId: "operation-local"
+    affiliationCommitment: affiliation.affiliationCommitment
   };
   const stationVisibleRoute = {
     stationDescriptorDigest: route.stationDescriptorDigest,

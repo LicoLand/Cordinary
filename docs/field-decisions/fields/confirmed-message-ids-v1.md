@@ -25,7 +25,7 @@ How can compatible Message transitions share one confirmation without partial no
 The confirming Endpoint groups eligible IDs; the sender applies the
 authenticated result independently and atomically to every exact entry.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Amortizes endpoint-authenticated confirmation while preserving per-Message state.
 
@@ -60,8 +60,7 @@ remain idempotent and exact.
 
 ## Decision history
 
-The implementation selected this field on 2026-09-08 to realize the
-authorized Endpoint confirmation outcome.
+The decision admitted this field into the initial V1 definition.
 
 ## Definition evidence
 

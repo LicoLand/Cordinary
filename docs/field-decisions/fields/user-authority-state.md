@@ -14,7 +14,7 @@ come only from the Canonical Field Registry and initial V1 machine sources.
 | Candidate spellings | `userAuthorityState`, account record, device list, or local-only state |
 | Candidate layer | Identity authority control; protected when delivered to a peer |
 | Observer set | Authorizing Endpoints and the peer Endpoint receiving protected authority context |
-| Existing authority | Explicit initial V1 user direction |
+| Existing authority | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md) |
 | Authority targets | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md), [identity schema](../../../spec/v1/identity/identity.schema.json), [labels](../../../spec/v1/identity/labels.json), [runtime grammar](../../../spec/v1/identity/runtime.cddl), [identity policy](../../../spec/v1/identity/identity.policy.json), and [identity corpus](../../../conformance/v1/identity/cases.json) |
 | Predecessor or successor | Replaces incomplete single-Endpoint continuity and active association-claim source shapes; preserves rejected `FLD-endpoint-association-claim` as history only. |
 | Current conclusion | One bounded signed snapshot carries the complete current user-authorized Endpoint authority context. |
@@ -30,7 +30,7 @@ The user-authorized predecessor keys produce the snapshot; an Endpoint validates
 it before accepting a device as an application-record sender. It is security
 authority for Endpoint admission, never proof of peer trust or human identity.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Carries portable, recoverable Endpoint authority without assigning identity or
 consistency authority to a Station.
@@ -74,8 +74,7 @@ old identity/association wire rather than translating it.
 
 ## Decision history
 
-The implementation selected this field on 2026-09-08 to realize the
-authorized Endpoint confirmation outcome.
+The decision admitted this field into the initial V1 definition.
 
 ## Definition evidence
 

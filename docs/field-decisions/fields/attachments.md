@@ -28,7 +28,7 @@ identity, type, total bytes, and final integrity; actual bytes travel only in
 separately protected `streamChunk` Messages. Storage, scanning, execution, and
 user interaction remain local.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Commits a bounded protected manifest for resumable attachment transfer so
 peers share identity, type, total length, integrity, and completion authority.
@@ -50,8 +50,7 @@ or alter authenticated descriptors without rejection.
 ## Decision history
 
 The field was admitted to keep attachment metadata structured and bounded
-without embedding attachment bytes in the descriptor collection. LicoArc
-review on 2026-08-03 closed its role as the immutable root for protected
+without embedding attachment bytes in the descriptor collection. The decision closed its role as the immutable root for protected
 chunking, selective recovery, and final verification without adding a locator,
 transfer token, or Station-visible attachment field.
 

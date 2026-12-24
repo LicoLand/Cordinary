@@ -27,7 +27,7 @@ attachment, and index is the stable chunk identity across retry, restart,
 re-protection, and Route migration. It is not a Pairwise Protection counter or
 Station delivery sequence.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Gives protected streaming a bounded order so peers can reject duplicates,
 gaps, and ambiguous reassembly.
@@ -53,7 +53,7 @@ them; traffic shape can remain externally observable.
 The field was admitted because stream position cannot be inferred reliably
 from arrival order, retransmission order, or protection-layer counters.
 
-LicoArc review on 2026-08-03 closed the attachment use: the index and existing
+The decision closed the attachment use: the index and existing
 declaring Message and attachment identities form the durable chunk key and
 bind one stable chunk Message identity, while offset, length, count, final
 marker, and per-chunk digest remain derived or rejected.

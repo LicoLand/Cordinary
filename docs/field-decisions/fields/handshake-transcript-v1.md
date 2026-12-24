@@ -25,7 +25,7 @@ IDs, hybrid ephemeral inputs, two initiator signatures and client confirmation.
 The responder checks the exact identity/key bindings before accepting the
 confirmation and atomically redeeming the prekey pair.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Establishes private Endpoint communication through an untrusted Station while
 leaving delivery and identity authority at the Endpoints.

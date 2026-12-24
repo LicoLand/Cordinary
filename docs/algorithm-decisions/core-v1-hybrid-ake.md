@@ -8,7 +8,7 @@
 | Decision ID | `ALG-core-v1-hybrid-ake` |
 | Decision status | `DECIDED` |
 | Definition status | `SPECIFIED` |
-| Existing authority | [Final Protocol Vision](../../PRODUCT.md#final-protocol-vision) and [Pairwise Protection architecture](../../ARCHITECTURE.md#3-pairwise-protection) |
+| Existing authority | [stable-core Profile sources](../../spec/v1/protection/) and [pairwise state architecture](../../ARCHITECTURE.md#user-authority-and-pairwise-state-architecture) |
 | Authority targets | `spec/v1/protection/`, `spec/v1/protection/registry.json`, `spec/FIELD-REGISTRY.md`, `formal/`, `conformance/v1/protection/`, `spec/v1/manifest.json`, and `spec/protocol-lines.json` |
 | Predecessor or successor | Supersedes the ratchet-establishment scope of `ALG-baseline-pairwise-protection-suite`; the retired high-assurance construction has no active successor. |
 
@@ -25,12 +25,12 @@ field, select a Provider, or authorize a reduced-security fallback.
 
 ## Primary lineage and Algorithm Prototype
 
-The selected construction is the LicoArc `stable-core` composition with
+The selected construction is the Cordinary `stable-core` composition with
 `paired-one-time` prekeys. RFC-7748, RFC-8032, RFC-8439, RFC-5869, FIPS 203,
 and FIPS 204 provide comparative primitive lineage and vector conventions;
-they do not define LicoArc roles, fields, transcript, state, or trust.
+they do not define Cordinary roles, fields, transcript, state, or trust.
 
-The closed LicoArc Algorithm Prototype is:
+The closed Cordinary Algorithm Prototype is:
 
 1. **Primitive suite.** Raw X25519 supplies 32-byte private keys, public keys,
    and shared secrets. ML-KEM-768 supplies a 64-byte `dkSeed`, 1,184-byte
@@ -132,8 +132,7 @@ Expected bytes and outcomes must be derived from this Prototype in
 
 ## Decision outcome
 
-`OPEN → READY → DECIDED` is closed in this bounded authority change. The
-explicit outcome adopts the `stable-core` Hybrid AKE, final-standard
+`DECIDED`: the outcome adopts the `stable-core` Hybrid AKE, final-standard
 primitive set, `paired-one-time` redemption, full SessionAccept HMAC,
 canonical transcript binding, no-fallback rule, and atomic failure boundary.
 The joined `spec/v1/protection/` authority, formal bindings, conformance
@@ -149,5 +148,5 @@ the selected algorithmic construction without making a downstream claim.
 ## Comparative evidence, never authority
 
 RFC-7748, RFC-8032, RFC-8439, RFC-5869, FIPS 203, and FIPS 204 inform
-primitive lineage and known risks only. They cannot define LicoArc fields,
+primitive lineage and known risks only. They cannot define Cordinary fields,
 roles, trust, transcript, state, or Protocol Line meaning.

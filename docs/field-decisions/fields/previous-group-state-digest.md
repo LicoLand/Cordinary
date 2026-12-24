@@ -32,7 +32,7 @@ state. Member Endpoints verify the digest before applying the new state, which
 lets them detect a gap, fork, rewrite, or cross-Group substitution independently
 of Station delivery order. A Station cannot choose or certify the predecessor.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Binds each protected Group state successor to its exact immediate predecessor
 so forks, skipped generations, and rewritten membership history fail closed
@@ -94,7 +94,7 @@ bytes, not human intent, Station honesty, or application effects.
 
 External material below is bounded comparison or risk evidence only. It cannot
 establish this field's necessity, name, placement, semantics, trust, or
-lifecycle; the LicoArc-owned predecessor question is self-contained.
+lifecycle; the Cordinary-owned predecessor question is self-contained.
 
 ## Technical evaluation
 
@@ -109,7 +109,7 @@ lifecycle; the LicoArc-owned predecessor question is self-contained.
 
 ## Decision history
 
-LicoArc review admitted the immediate-predecessor digest because an epoch alone
+The decision admitted the immediate-predecessor digest because an epoch alone
 cannot detect a same-epoch fork or prove that a successor did not skip a state.
 The decision remains independent of `ALG-group-state-evolution`; the algorithm
 record does not confer field status. The registry was updated in the same

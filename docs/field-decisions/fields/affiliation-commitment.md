@@ -12,27 +12,29 @@ This record explains the decision and defers all normative semantics to the
 | Decision status | `DECIDED` |
 | Definition status | `SPECIFIED` |
 | Candidate spellings | affiliation handle, subject commitment, service subject |
-| Candidate layer | Station operation and protected affiliation/route state |
-| Observer set | Calling Endpoint and Station; peer Endpoints under protection |
+| Candidate layer | Station-issued statement and protected affiliation/route state |
+| Observer set | Affiliating Endpoint and Station; peer Endpoints under protection |
 | Existing authority | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md) |
-| Authority targets | HTTPS Transport AFFILIATE/RESERVE and Identity affiliation/Route schemas and corpora |
+| Authority targets | Offline-issued Station statements and Identity affiliation/Route schemas and corpora |
 | Predecessor or successor | None |
 | Current conclusion | One domain-separated identity-bound digest is the privacy-minimal join key between Station acceptance, global affiliation state, and relationship Route issuance. |
 
 ## Question
 
-What value can B sign and later recognize during Route reservation without
-seeing stable Endpoint identity or allowing its statement to be copied to
-another Endpoint?
+What value can B sign and later recognize when it issues affiliation and
+route service statements without seeing stable Endpoint identity or allowing
+its statement to be copied to another Endpoint?
 
 ## Role in communication
 
 The Endpoint computes the commitment from its stable identity reference,
-Protocol Line, B's stable `stationId`, and a fresh nonce. B signs and stores
-only the digest. Peers recompute it from protected affiliation state. An
-asynchronous Route repeats it, and B covers it in the route-service signature.
+Protocol Line, B's stable `stationId`, and a fresh nonce. B signs only the
+opaque digest tuple when it issues the affiliation statement offline at
+admission-credential minting. Peers recompute it from protected affiliation
+state. An asynchronous Route repeats it, and B covers it in the route-service
+signature issued at the same minting.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Links Endpoint-controlled identity continuity to a Station-accepted
 affiliation and its private Routes without exposing stable Endpoint identity
@@ -49,7 +51,7 @@ per-peer Routes without embedding a Station namespace in Endpoint identity.
 | Property | Finding |
 | --- | --- |
 | Semantic type | `DIGEST256` |
-| Presence | Mandatory in AFFILIATE request/result, asynchronous RESERVE request, StationAffiliation, and Route |
+| Presence | Mandatory in the issued affiliation and route service statements, StationAffiliation, and Route |
 | Values or range | Domain-separated digest of the exact tuple named by the registry |
 | Canonical representation | Protocol-Line-pinned deterministic tuple under the selected digest profile |
 | Invalid input | Mismatch, unknown profile, wrong Station, copied Endpoint binding, or missing value fails closed |
@@ -59,7 +61,7 @@ per-peer Routes without embedding a Station namespace in Endpoint identity.
 | Test | Finding |
 | --- | --- |
 | Required action | Bind Station acceptance and Route issuance to the same Endpoint-specific affiliation without Station-visible identity. |
-| Field-level necessity | Station operations and protected state need one exact common comparison value. |
+| Field-level necessity | The issued Station statements and protected state need one exact common comparison value. |
 | Removal consequence | Direct identity exposure or copyable unbound Station statements remain. |
 | Derivation | Station receives it from the Endpoint; peers derive it only with protected nonce and identity context. |
 | Lower-layer carrier | Transport authentication identifies a local caller but supplies no portable peer-verifiable binding. |
@@ -69,8 +71,8 @@ per-peer Routes without embedding a Station namespace in Endpoint identity.
 
 ## Visibility and trust
 
-Equality lets one Station correlate affiliation and Route reservations during
-the bounded affiliation lifetime. It does not reveal Endpoint identity without
+Equality lets one Station correlate its issued affiliation and route service
+statements during the bounded affiliation lifetime. It does not reveal Endpoint identity without
 the nonce and identity context, and proves nothing until both Endpoint and
 Station authentication validate the containing states.
 
@@ -83,7 +85,7 @@ Direct identity, a public mailbox/account identifier, `providerId`,
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 Matrix provides rejection evidence;
 TUF informs exact signed scope and expiry; and
@@ -96,13 +98,13 @@ MLS informs separation from the Delivery Service.
 | Security | Ties Station statements to one Endpoint identity and Station under digest assumptions. |
 | Privacy and metadata | Hides identity but creates bounded Station-local operation linkage. |
 | Interoperability | Exact tuple, domain separator, digest profile, and comparison are mandatory. |
-| Implementation complexity | Shared validation across AFFILIATE, RESERVE, affiliation, and Route admission. |
+| Implementation complexity | Shared validation across the issued affiliation statement, affiliation, and Route admission. |
 | CPU, memory, and wire cost | One 32-octet value and digest computation. |
 | Evolution and downgrade | Profile changes create a new commitment and affiliation update. |
 
 ## Decision history
 
-Threat review showed that a Station-signed opaque handle could be copied to a
+Threat analysis showed that a Station-signed opaque handle could be copied to a
 different Endpoint, while signing `endpointIdentityRef` would leak stable
 identity. The identity-bound randomized commitment was selected.
 

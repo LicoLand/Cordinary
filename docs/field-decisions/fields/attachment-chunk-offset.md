@@ -25,7 +25,7 @@ immutable index?
 The derived offset locates raw bytes in the immutable attachment grid. It
 must never let a sender reposition, overlap, or leave undeclared holes.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Deriving byte offset from `chunkIndex` and the Protocol-Line chunk constant
 prevents overlapping or sender-repositioned attachment bytes.
@@ -61,16 +61,16 @@ storage addressing remains implementation-local.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
-No external evidence is required because the LicoArc-owned placement and
+No external evidence is required because the Cordinary-owned placement and
 overlap question is self-contained.
 
 ## Decision history
 
 Index-derived, transmitted-offset, and arrival-order alternatives were closed
 during `OPEN`. Exact derivation and duplicate-placement risk created an
-objective admission failure, so LicoArc review on 2026-08-03 moved the field
+objective admission failure, so the decision moved the field
 directly to `REJECTED` and recorded its replacement in the Field Registry.
 
 ## Definition evidence

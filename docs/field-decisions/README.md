@@ -1,54 +1,59 @@
 # Field Decision Workspace
 
 This directory is the public, non-normative workspace for deciding whether a
-piece of information deserves a LicoArc wire field. It prevents a convenient
+piece of information deserves a Cordinary wire field. It prevents a convenient
 implementation shape from becoming protocol authority before its necessity,
 layer, visibility, value space, and security effects have been justified.
 
-This workspace is the Message Field Decision track governed by the canonical
-[LicoArc Decision Lifecycle](../DECISION-LIFECYCLE.md). It is independent from
-the [Algorithm Decision Workspace](../algorithm-decisions/README.md): a field
-record cannot select an algorithm, and an algorithm record cannot admit a
-field.
+This workspace is the Message Field Decision track. It is independent from
+the [Algorithm Decision Workspace](../algorithm-decisions/README.md). A
+Message Field Decision cannot authorize an algorithm, and an Algorithm
+Decision cannot admit or encode a wire field.
 
 Nothing in this directory changes a Candidate Protocol Line. A field enters a
 wire contract only after the owning formal authority is updated, closed
 machine-readable sources and conformance material exist, and repository
 verification passes. `OPEN` material is evidence and questions, not approved
-product intent. A `DECIDED` row must point to an existing authority; its
+definition intent. A `DECIDED` row must point to an existing authority; its
 definition state remains independent.
 
 For the active target inventory, that formal authority is exclusively the
 [Canonical Field Registry](../../spec/FIELD-REGISTRY.md). A record in this
-workspace explains the field's role, direct contribution to the LicoArc final
-vision, visibility, alternatives, comparative evidence, and decision history.
+workspace explains the field's role, direct contribution to the Protocol Line
+goal, visibility, alternatives, comparative evidence, and decision history.
 When a future question invalidates the registry, the registry is updated or
 rebuilt first through the lifecycle and every affected explanation and
 projection is migrated in the same change.
 
-## Vision-first authority rule
+## Goal-first authority rule
 
 Field purpose comes only from the
-[LicoArc final protocol vision](../../PRODUCT.md#final-protocol-vision) and the
-observable Endpoint, Station, or Network action needed to realize it. Every
-active field must name that direct contribution. Every rejected, replaced, or
-profile-owned value must name the vision property preserved by its absence or
-relocation.
+[Protocol Line goal](../../spec/FIELD-REGISTRY.md#protocol-line-goal-and-field-contribution-rule)
+and the observable Endpoint, Station, or Network action needed to realize it.
+Every active field must name that direct contribution. Every rejected,
+replaced, or profile-owned value must name the goal property preserved by
+its absence or relocation.
 
 A product, repository, implementation, language, library, Provider,
 deployment, schema convenience, storage layout, compatibility adapter, or
 reference implementation cannot establish field necessity or retention. An
 external protocol or standard may expose a risk, fact, alternative, or
-algorithm lineage only after the LicoArc-owned question and necessity proof
+algorithm lineage only after the Cordinary-owned question and necessity proof
 are complete. Comparative evidence never supplies a field name, placement,
 semantic value, authority, trust, failure behavior, or lifecycle.
 
 ## Lifecycle binding
 
-Every field record uses the shared decision statuses `OPEN`, `READY`,
-`DECIDED`, `REJECTED`, or `RETIRED` and reports its independent definition
-status. The exact gates are defined only by the
-[Decision Lifecycle](../DECISION-LIFECYCLE.md#decision-status).
+Every field record reports a decision status — `OPEN` (the question is
+registered), `READY` (scope, alternatives, and acceptance criteria are
+complete enough for review), `DECIDED` (the bounded conclusion was approved
+and linked to its durable authority), `REJECTED` (the proposal was rejected),
+or `RETIRED` (a formerly decided conclusion is no longer active) — and an
+independent definition status: `NOT-SPECIFIED` (no active normative definition
+exists for the scope), `PARTIAL` (only the explicitly named normative scope is
+defined), or `SPECIFIED` (exact implementation-neutral semantics are closed in
+the owning formal and machine-readable sources). `DECIDED` is required before
+`SPECIFIED`, but does not imply it.
 
 A field record has ID `FLD-<file-name-without-extension>`. Its decision status
 applies only to its explicitly bounded scope. If inclusion is decided while
@@ -58,7 +63,7 @@ work.
 
 New field reviews must use [TEMPLATE.md](TEMPLATE.md). Comparative research
 stays local and untracked; a record contains only the self-contained rationale
-needed for its LicoArc-owned decision.
+needed for its Cordinary-owned decision.
 
 ## Field admission rule
 
@@ -103,12 +108,12 @@ A candidate is admitted only when its review answers all of these questions:
    string, structure, or derived observation? What are its exact bounds?
 7. Which comparison conclusion, if any, is needed to explain a risk or rejected
    trust assumption without linking to or requiring local research? A
-   self-contained LicoArc decision does not require an external precedent.
+   self-contained Cordinary decision does not require an external precedent.
 8. What are the privacy, security, interoperability, performance, complexity,
    and evolution costs?
 
-Questions 1 through 6 and the field's vision contribution must be answered
-entirely from LicoArc roles, invariants, and observable interoperability. A
+Questions 1 through 6 and the field's goal contribution must be answered
+entirely from Cordinary roles, invariants, and observable interoperability. A
 comparison source may support question 7 or challenge an answer, but it cannot
 substitute for the required action, removal consequence, or authority model.
 
@@ -121,7 +126,7 @@ implementation's storage layout is not a necessity proof.
 The [Canonical Field Registry](../../spec/FIELD-REGISTRY.md) is the sole
 authority for active fields and excluded, replaced, or profile-owned values.
 Its `Detailed description（详细说明）` column links directly to the applicable
-record below. These pages preserve role, vision contribution, field model,
+record below. These pages preserve role, goal contribution, field model,
 visibility, alternatives, comparative evidence, decision history, and
 definition evidence only; they cannot change a field.
 
@@ -138,38 +143,37 @@ same bounded change.
 | [attachment-chunk-digest.md](fields/attachment-chunk-digest.md) | [attachment-chunk-length.md](fields/attachment-chunk-length.md) | [attachment-chunk-offset.md](fields/attachment-chunk-offset.md) | [attachment-chunk-size.md](fields/attachment-chunk-size.md) |
 | [attachment-content-digest.md](fields/attachment-content-digest.md) | [attachment-id-recovery.md](fields/attachment-id-recovery.md) | [attachment-id.md](fields/attachment-id.md) | [attachment-media-type.md](fields/attachment-media-type.md) |
 | [attachment-transfer-token.md](fields/attachment-transfer-token.md) | [attachments.md](fields/attachments.md) | [authority-epoch.md](fields/authority-epoch.md) | [authority-signatures.md](fields/authority-signatures.md) |
-| [authority-transition-kind.md](fields/authority-transition-kind.md) | [authorized-devices.md](fields/authorized-devices.md) | [certification-refs.md](fields/certification-refs.md) | [chunk-final-attachment.md](fields/chunk-final-attachment.md) |
-| [chunk-final.md](fields/chunk-final.md) | [chunk-index.md](fields/chunk-index.md) | [chunk-range-end-exclusive.md](fields/chunk-range-end-exclusive.md) | [chunk-range-start.md](fields/chunk-range-start.md) |
-| [claim-epoch.md](fields/claim-epoch.md) | [claim-id.md](fields/claim-id.md) | [claimed-items.md](fields/claimed-items.md) | [confirmation-id.md](fields/confirmation-id.md) |
-| [confirmation-outcome-compact.md](fields/confirmation-outcome-compact.md) | [confirmation-outcome-v1.md](fields/confirmation-outcome-v1.md) | [confirmation-outcome.md](fields/confirmation-outcome.md) | [confirmation-result-digest.md](fields/confirmation-result-digest.md) |
-| [confirmation-stage-compact.md](fields/confirmation-stage-compact.md) | [confirmation-stage-v1.md](fields/confirmation-stage-v1.md) | [confirmation-stage.md](fields/confirmation-stage.md) | [confirmed-message-id.md](fields/confirmed-message-id.md) |
-| [confirmed-message-ids-v1.md](fields/confirmed-message-ids-v1.md) | [confirmed-message-ids.md](fields/confirmed-message-ids.md) | [content-type-user-intent.md](fields/content-type-user-intent.md) | [content-type.md](fields/content-type.md) |
-| [content-user-intent.md](fields/content-user-intent.md) | [content.md](fields/content.md) | [control-budget-selector.md](fields/control-budget-selector.md) | [correlation-id-recovery.md](fields/correlation-id-recovery.md) |
-| [correlation-id.md](fields/correlation-id.md) | [delivery-handle.md](fields/delivery-handle.md) | [descriptor-not-after.md](fields/descriptor-not-after.md) | [descriptor-not-before.md](fields/descriptor-not-before.md) |
+| [authority-transition-kind.md](fields/authority-transition-kind.md) | [authorized-devices.md](fields/authorized-devices.md) | [certification-refs.md](fields/certification-refs.md) | [challenge-nonce.md](fields/challenge-nonce.md) |
+| [chunk-final-attachment.md](fields/chunk-final-attachment.md) | [chunk-final.md](fields/chunk-final.md) | [chunk-index.md](fields/chunk-index.md) | [chunk-range-end-exclusive.md](fields/chunk-range-end-exclusive.md) |
+| [chunk-range-start.md](fields/chunk-range-start.md) | [claim-id.md](fields/claim-id.md) | [confirmation-id.md](fields/confirmation-id.md) | [confirmation-outcome-compact.md](fields/confirmation-outcome-compact.md) |
+| [confirmation-outcome-v1.md](fields/confirmation-outcome-v1.md) | [confirmation-outcome.md](fields/confirmation-outcome.md) | [confirmation-result-digest.md](fields/confirmation-result-digest.md) | [confirmation-stage-compact.md](fields/confirmation-stage-compact.md) |
+| [confirmation-stage-v1.md](fields/confirmation-stage-v1.md) | [confirmation-stage.md](fields/confirmation-stage.md) | [confirmed-message-id.md](fields/confirmed-message-id.md) | [confirmed-message-ids-v1.md](fields/confirmed-message-ids-v1.md) |
+| [confirmed-message-ids.md](fields/confirmed-message-ids.md) | [content-type-user-intent.md](fields/content-type-user-intent.md) | [content-type.md](fields/content-type.md) | [content-user-intent.md](fields/content-user-intent.md) |
+| [content.md](fields/content.md) | [control-budget-selector.md](fields/control-budget-selector.md) | [correlation-id-recovery.md](fields/correlation-id-recovery.md) | [correlation-id.md](fields/correlation-id.md) |
+| [delivery-handle.md](fields/delivery-handle.md) | [delivery-sequence.md](fields/delivery-sequence.md) | [descriptor-not-after.md](fields/descriptor-not-after.md) | [descriptor-not-before.md](fields/descriptor-not-before.md) |
 | [descriptor-sequence.md](fields/descriptor-sequence.md) | [descriptor-signatures.md](fields/descriptor-signatures.md) | [device-status.md](fields/device-status.md) | [endpoint-failure-code-v1.md](fields/endpoint-failure-code-v1.md) |
 | [endpoint-failure-code.md](fields/endpoint-failure-code.md) | [endpoint-identity-session-binding.md](fields/endpoint-identity-session-binding.md) | [endpoint-identity.md](fields/endpoint-identity.md) | [endpoint-uri.md](fields/endpoint-uri.md) |
 | [evidence-counterparty-endpoint-identity-ref.md](fields/evidence-counterparty-endpoint-identity-ref.md) | [evidence-id.md](fields/evidence-id.md) | [evidence-protocol-line-id.md](fields/evidence-protocol-line-id.md) | [evidence-signatures.md](fields/evidence-signatures.md) |
 | [evidence-signer-endpoint-identity-ref.md](fields/evidence-signer-endpoint-identity-ref.md) | [evidence-signing-identity-state-digest.md](fields/evidence-signing-identity-state-digest.md) | [evidence-statement-digests.md](fields/evidence-statement-digests.md) | [evidence-timestamp.md](fields/evidence-timestamp.md) |
 | [explicit-packet-length.md](fields/explicit-packet-length.md) | [extension-criticality.md](fields/extension-criticality.md) | [extensions.md](fields/extensions.md) | [failure-class.md](fields/failure-class.md) |
-| [first-contact-token.md](fields/first-contact-token.md) | [generic-payload-length.md](fields/generic-payload-length.md) | [handle-class.md](fields/handle-class.md) | [handshake-purpose.md](fields/handshake-purpose.md) |
-| [handshake-role.md](fields/handshake-role.md) | [hop-trace.md](fields/hop-trace.md) | [initiator-user-authority-state-digest.md](fields/initiator-user-authority-state-digest.md) | [invitation-binding.md](fields/invitation-binding.md) |
-| [item-id.md](fields/item-id.md) | [legal-identity-evidence.md](fields/legal-identity-evidence.md) | [listeners.md](fields/listeners.md) | [logical-message-id.md](fields/logical-message-id.md) |
-| [management-signing-keys.md](fields/management-signing-keys.md) | [message-kind.md](fields/message-kind.md) | [network-id.md](fields/network-id.md) | [non-repudiation-selector.md](fields/non-repudiation-selector.md) |
-| [nonce.md](fields/nonce.md) | [payload-compression.md](fields/payload-compression.md) | [per-record-transferable-signature.md](fields/per-record-transferable-signature.md) | [periodic-keepalive.md](fields/periodic-keepalive.md) |
-| [plaintext.md](fields/plaintext.md) | [possession-proof.md](fields/possession-proof.md) | [previous-affiliation-update-digest.md](fields/previous-affiliation-update-digest.md) | [previous-descriptor-digest.md](fields/previous-descriptor-digest.md) |
-| [previous-route-update-digest.md](fields/previous-route-update-digest.md) | [previous-user-authority-state-digest.md](fields/previous-user-authority-state-digest.md) | [protected-packet.md](fields/protected-packet.md) | [protected-padding-absence.md](fields/protected-padding-absence.md) |
-| [protection-profile-id-session-binding.md](fields/protection-profile-id-session-binding.md) | [protection-profile-id.md](fields/protection-profile-id.md) | [protocol-overhead-length.md](fields/protocol-overhead-length.md) | [provider-id.md](fields/provider-id.md) |
-| [record-type-evidence-checkpoint.md](fields/record-type-evidence-checkpoint.md) | [record-type.md](fields/record-type.md) | [recovery-signing-keys.md](fields/recovery-signing-keys.md) | [requested-chunk-ranges-compact.md](fields/requested-chunk-ranges-compact.md) |
-| [requested-chunk-ranges.md](fields/requested-chunk-ranges.md) | [responder-user-authority-state-digest.md](fields/responder-user-authority-state-digest.md) | [retention.md](fields/retention.md) | [retry-after.md](fields/retry-after.md) |
-| [revoked-authority-epoch.md](fields/revoked-authority-epoch.md) | [route-epoch.md](fields/route-epoch.md) | [route-not-after.md](fields/route-not-after.md) | [routes.md](fields/routes.md) |
-| [sequence-counter.md](fields/sequence-counter.md) | [service-until.md](fields/service-until.md) | [session-authentication-as-transferable-evidence.md](fields/session-authentication-as-transferable-evidence.md) | [session-id.md](fields/session-id.md) |
-| [settle-action.md](fields/settle-action.md) | [settle-outcome.md](fields/settle-outcome.md) | [settlement-results.md](fields/settlement-results.md) | [settlements.md](fields/settlements.md) |
-| [signature-value.md](fields/signature-value.md) | [signing-key-id.md](fields/signing-key-id.md) | [signing-key-profile-id.md](fields/signing-key-profile-id.md) | [signing-key-public-bytes.md](fields/signing-key-public-bytes.md) |
-| [signing-keys.md](fields/signing-keys.md) | [station-affiliation-signature.md](fields/station-affiliation-signature.md) | [station-affiliations.md](fields/station-affiliations.md) | [station-descriptor-digest.md](fields/station-descriptor-digest.md) |
-| [station-id.md](fields/station-id.md) | [station-operation-id.md](fields/station-operation-id.md) | [station-receipt.md](fields/station-receipt.md) | [station-service-signature.md](fields/station-service-signature.md) |
-| [station-timestamp.md](fields/station-timestamp.md) | [transport-envelope-id.md](fields/transport-envelope-id.md) | [transport-framing.md](fields/transport-framing.md) | [transport-profile-id.md](fields/transport-profile-id.md) |
-| [transport-retention.md](fields/transport-retention.md) | [user-authority-state.md](fields/user-authority-state.md) | [user-identity-ref.md](fields/user-identity-ref.md) | [verification-epoch.md](fields/verification-epoch.md) |
-| [verification-evidence.md](fields/verification-evidence.md) | [verification-method-id.md](fields/verification-method-id.md) |  |  |
+| [first-contact-token.md](fields/first-contact-token.md) | [generic-payload-length.md](fields/generic-payload-length.md) | [handle-tag.md](fields/handle-tag.md) | [handshake-purpose.md](fields/handshake-purpose.md) |
+| [handshake-role.md](fields/handshake-role.md) | [hello-signature.md](fields/hello-signature.md) | [hop-trace.md](fields/hop-trace.md) | [initiator-user-authority-state-digest.md](fields/initiator-user-authority-state-digest.md) |
+| [invitation-binding.md](fields/invitation-binding.md) | [legal-identity-evidence.md](fields/legal-identity-evidence.md) | [listeners.md](fields/listeners.md) | [logical-message-id.md](fields/logical-message-id.md) |
+| [mailbox-id.md](fields/mailbox-id.md) | [management-signing-keys.md](fields/management-signing-keys.md) | [message-kind.md](fields/message-kind.md) | [network-id.md](fields/network-id.md) |
+| [non-repudiation-selector.md](fields/non-repudiation-selector.md) | [nonce.md](fields/nonce.md) | [payload-compression.md](fields/payload-compression.md) | [per-record-transferable-signature.md](fields/per-record-transferable-signature.md) |
+| [periodic-keepalive.md](fields/periodic-keepalive.md) | [plaintext.md](fields/plaintext.md) | [possession-proof.md](fields/possession-proof.md) | [previous-affiliation-update-digest.md](fields/previous-affiliation-update-digest.md) |
+| [previous-descriptor-digest.md](fields/previous-descriptor-digest.md) | [previous-route-update-digest.md](fields/previous-route-update-digest.md) | [previous-user-authority-state-digest.md](fields/previous-user-authority-state-digest.md) | [protected-packet.md](fields/protected-packet.md) |
+| [protected-padding-absence.md](fields/protected-padding-absence.md) | [protection-profile-id-session-binding.md](fields/protection-profile-id-session-binding.md) | [protection-profile-id.md](fields/protection-profile-id.md) | [protocol-overhead-length.md](fields/protocol-overhead-length.md) |
+| [provider-id.md](fields/provider-id.md) | [record-type-evidence-checkpoint.md](fields/record-type-evidence-checkpoint.md) | [record-type.md](fields/record-type.md) | [recovery-signing-keys.md](fields/recovery-signing-keys.md) |
+| [request-id.md](fields/request-id.md) | [requested-chunk-ranges-compact.md](fields/requested-chunk-ranges-compact.md) | [requested-chunk-ranges.md](fields/requested-chunk-ranges.md) | [responder-user-authority-state-digest.md](fields/responder-user-authority-state-digest.md) |
+| [retention.md](fields/retention.md) | [retry-after.md](fields/retry-after.md) | [revoked-authority-epoch.md](fields/revoked-authority-epoch.md) | [route-epoch.md](fields/route-epoch.md) |
+| [route-not-after.md](fields/route-not-after.md) | [routes.md](fields/routes.md) | [sequence-counter.md](fields/sequence-counter.md) | [service-until.md](fields/service-until.md) |
+| [session-authentication-as-transferable-evidence.md](fields/session-authentication-as-transferable-evidence.md) | [session-id.md](fields/session-id.md) | [signature-value.md](fields/signature-value.md) | [signing-key-id.md](fields/signing-key-id.md) |
+| [signing-key-profile-id.md](fields/signing-key-profile-id.md) | [signing-key-public-bytes.md](fields/signing-key-public-bytes.md) | [signing-keys.md](fields/signing-keys.md) | [station-affiliation-signature.md](fields/station-affiliation-signature.md) |
+| [station-affiliations.md](fields/station-affiliations.md) | [station-descriptor-digest.md](fields/station-descriptor-digest.md) | [station-id.md](fields/station-id.md) | [station-receipt.md](fields/station-receipt.md) |
+| [station-service-signature.md](fields/station-service-signature.md) | [station-timestamp.md](fields/station-timestamp.md) | [transport-envelope-id.md](fields/transport-envelope-id.md) | [transport-framing.md](fields/transport-framing.md) |
+| [transport-profile-id.md](fields/transport-profile-id.md) | [transport-retention.md](fields/transport-retention.md) | [user-authority-state.md](fields/user-authority-state.md) | [user-identity-ref.md](fields/user-identity-ref.md) |
+| [verification-epoch.md](fields/verification-epoch.md) | [verification-evidence.md](fields/verification-evidence.md) | [verification-method-id.md](fields/verification-method-id.md) |
 
 ## Initial V1 field authority
 
@@ -213,11 +217,12 @@ independent field decisions:
 
 ## How a decision becomes authoritative
 
-Follow the full [mandatory change procedure](../DECISION-LIFECYCLE.md#mandatory-change-procedure).
 For this track, a record reaches `READY` only after the field admission rule
-in this document is complete. A `DECIDED` transition updates or links the owning durable
-intent authority in the same change. Definition status advances only when the
-linked normative sources close the declared scope.
+in this document is complete. A `DECIDED` transition updates or links the
+owning durable authority in the same bounded change; a replacement creates
+its successor record and removes the superseded definition, compatibility
+path, tests, and documentation in the same migration. Definition status
+advances only when the linked normative sources close the declared scope.
 
 If the field is admitted to a Candidate wire, its definition includes the
 schema or CDDL, registry entry, positive and negative definition-level corpus

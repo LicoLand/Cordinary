@@ -22,11 +22,11 @@ physical device, or legal subject in addition to the Endpoint?
 
 ## Role in communication
 
-Such a field would ask LicoArc to validate an identity system and legal meaning
+Such a field would ask Cordinary to validate an identity system and legal meaning
 outside the pairwise protocol. The checkpoint instead proves only that an
 authorized key for the named Endpoint signed exact statements.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Binding evidence only to portable Endpoint identity avoids falsely converting a cryptographic key statement into proof of a person, account, device, or legal responsibility.
 
@@ -54,12 +54,12 @@ continuity, not proof of human knowledge, consent, truth, or liability.
 
 External material below is bounded comparison or risk evidence only.
 
-No external evidence is required because LicoArc deliberately does not define a
+No external evidence is required because Cordinary deliberately does not define a
 person, account, device, or legal-identity authority.
 
 ## Decision history
 
-LicoArc review on 2026-08-03 separated technical non-repudiation from legal and
+The decision separated technical non-repudiation from legal and
 human identity claims and rejected every core field that would blur that
 boundary.
 

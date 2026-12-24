@@ -11,7 +11,7 @@
 | Candidate spellings | `authorityTransitionKind` or inferred roster diff |
 | Candidate layer | User Authority State |
 | Observer set | Endpoints validating authority succession |
-| Existing authority | Explicit initial V1 user direction |
+| Existing authority | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md) |
 | Authority targets | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md), [identity schema](../../../spec/v1/identity/identity.schema.json), [labels](../../../spec/v1/identity/labels.json), [runtime grammar](../../../spec/v1/identity/runtime.cddl), [identity policy](../../../spec/v1/identity/identity.policy.json), and [identity corpus](../../../conformance/v1/identity/cases.json) |
 | Predecessor or successor | No predecessor. |
 | Current conclusion | A mandatory closed enum distinguishes `genesis`, `management`, and `recovery`. |
@@ -26,7 +26,7 @@ inferring security meaning from a roster diff?
 The transition author declares the path; validators require the corresponding
 predecessor management or recovery composition and reject inconsistent changes.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Keeps ordinary management and loss recovery explicit and interoperable.
 
@@ -61,8 +61,7 @@ Constant-size dispatch with fail-closed unknown values and no algorithm menu.
 
 ## Decision history
 
-The implementation selected this field on 2026-09-08 to realize the
-authorized Endpoint confirmation outcome.
+The decision admitted this field into the initial V1 definition.
 
 ## Definition evidence
 

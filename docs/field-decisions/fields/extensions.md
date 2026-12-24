@@ -25,7 +25,7 @@ The sender supplies registered or namespaced values and the receiver applies
 the registry's criticality and ownership rules. Extensions cannot redefine
 core fields or become implicit product commands.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Allows bounded namespaced evolution without expanding the fixed core or
 permitting product-local semantics to redefine common fields.

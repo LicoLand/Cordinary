@@ -13,23 +13,23 @@ specification; normative field semantics come only from the Field Registry.
 | Definition status | `NOT-SPECIFIED` |
 | Existing authority | [Field Registry](../../../spec/FIELD-REGISTRY.md) |
 | Predecessor or successor | Succeeded by `FLD-content-user-intent`. |
-| Current conclusion | Retired: the successor renames ordinary content to `payload`, preserves exact user bytes, and limits LicoArc parsing to its control Payloads. |
+| Current conclusion | Retired: the successor renames ordinary content to `payload`, preserves exact user bytes, and limits Cordinary parsing to its control Payloads. |
 
 ## Question
 
 Where does a Generic Message carry application content without importing
-product semantics into LicoArc or exposing plaintext to a Station?
+product semantics into Cordinary or exposing plaintext to a Station?
 
 ## Role in communication
 
 The predecessor used `content` for both ordinary application bytes and
-LicoArc-owned structures. The successor names the field `payload`: ordinary
+Cordinary-owned structures. The successor names the field `payload`: ordinary
 bytes and raw attachment slices pass unchanged to the peer application, while
 only reserved Control Payloads receive protocol grammar validation.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
-Retiring protocol interpretation of ordinary `content` leaves user Payload semantics outside LicoArc while retaining closed validation for LicoArc control structures.
+Retiring protocol interpretation of ordinary `content` leaves user Payload semantics outside Cordinary while retaining closed validation for Cordinary control structures.
 
 ## Field model and trade-offs
 
@@ -48,12 +48,12 @@ plaintext, logging, or transport interpretation is authorized.
 ## Decision history
 
 The field was admitted as the application-neutral payload carrier. Product
-commands, approvals, UI events, and local effects remain outside LicoArc.
+commands, approvals, UI events, and local effects remain outside Cordinary.
 
-LicoArc review on 2026-08-03 closed its attachment roles without adding
+The decision closed its attachment roles without adding
 `chunkData` or a second recovery body field: `contentType` supplies the exact
 grammar and this existing protected byte string carries it. The later
-Payload-authority review retired this broad scope and assigned current meaning
+Payload-authority decision retired this broad scope and assigned current meaning
 to `FLD-content-user-intent`.
 
 ## Definition evidence

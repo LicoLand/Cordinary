@@ -8,7 +8,7 @@
 | Decision ID | `ALG-confirmation-driven-finality` |
 | Decision status | `DECIDED` |
 | Definition status | `SPECIFIED` |
-| Existing authority | Explicit initial V1 user direction and authenticated Reliable Exchange boundary |
+| Existing authority | Authenticated Reliable Exchange boundary in `spec/v1/reliable/` |
 | Authority targets | [Canonical Field Registry](../../spec/FIELD-REGISTRY.md), [confirmation schema](../../spec/v1/reliable/confirmation.schema.json), [Reliable labels](../../spec/v1/reliable/labels.json), [Reliable runtime grammar](../../spec/v1/reliable/runtime.cddl), [Reliable registry](../../spec/v1/reliable/registry.json), [Reliable bounds](../../spec/v1/reliable/bounds.json), [Group schema](../../spec/v1/group/group.schema.json), [formal bindings](../../spec/v1/security/formal-bindings.json), [Reliable corpus](../../conformance/v1/reliable/cases.json), and [Group corpus](../../conformance/v1/group/cases.json) |
 | Predecessor or successor | Succeeds retired `ALG-transferable-evidence-checkpoint`; no checkpoint compatibility path survives. |
 
@@ -46,7 +46,7 @@ verification, storage, cloud behavior, or exactly-once external effects.
 
 Omission conflates carrier acceptance with Endpoint acceptance and makes effect
 completion unverifiable to the sender. Transferable checkpoints add a property
-the user did not require and permit checkpoint suppression to block ordinary
+the line does not require and permit checkpoint suppression to block ordinary
 finality. Timers and Station receipts have no Endpoint authority. Exact session
 authenticated confirmations provide the required peer result with the smallest
 authority surface.
@@ -78,9 +78,8 @@ and Group results with each confirmation authority value.
 
 ## Decision outcome
 
-The implementation selected this construction on 2026-09-08 to realize the
-authorized initial V1 confirmation finality and checkpoint retirement.
-Residual
+`DECIDED`: the construction closes initial V1 confirmation finality and
+checkpoint retirement. Residual
 risks are peer dishonesty, suppression, and external-effect ambiguity; the exact
 authenticated result makes those limits explicit without inventing a notary.
 

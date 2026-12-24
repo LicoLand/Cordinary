@@ -28,7 +28,7 @@ content or namespaced extensions. Attachment chunks remain `streamChunk`;
 Attachment Receive State reuses `event` with one Protocol-Line-owned
 `contentType`, so recovery does not add a product or transport kind.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Defines a small application-neutral protected record core so independent
 Endpoints share deterministic state transitions without importing product
@@ -80,7 +80,7 @@ tuple, not Message kind, supplies its reassembly identity.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - MCP uses
   JSON-RPC request, response, error, and
@@ -91,7 +91,7 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
   extensibility at the cost of a larger server-visible event model.
 - MLS separates proposal, commit, and application
   content at its authenticated
-  framing layer; LicoArc needs its own pairwise Generic Message set.
+  framing layer; Cordinary needs its own pairwise Generic Message set.
 
 ## Decision history
 
@@ -100,7 +100,7 @@ encoding open. The Canonical Field Registry and complete Messaging schema now
 select the protected semantic field `kind`, exact compact values including
 `streamChunk`, every valid variant, and fail-closed invalid unions.
 
-LicoArc review on 2026-08-03 confirmed that selective attachment recovery
+The decision confirmed that selective attachment recovery
 requires no seventh kind: a protected `event` reports receive state and
 existing `streamChunk` carries immutable raw-byte slices.
 

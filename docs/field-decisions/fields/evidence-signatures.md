@@ -26,7 +26,7 @@ The Endpoint signs the canonical checkpoint with keys authorized for evidence
 signing by the pinned identity state. The peer verifies before covered state can
 advance; a later verifier performs the same check without session secrets.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Makes the complete bounded checkpoint transferable and independently verifiable while allowing one signature set to cover many statements under mobile resource limits.
 
@@ -66,12 +66,12 @@ COSE supplies comparison evidence for detached
 signed content, multiple signers, external authenticated context, and exact
 signature inputs. NIST cryptographic standards
 supplies candidate signature primitive definitions only. Neither source defines
-LicoArc identity, statement meaning, profile composition, batching, or legal
+Cordinary identity, statement meaning, profile composition, batching, or legal
 effect, and no external object layout is adopted.
 
 ## Decision history
 
-LicoArc review on 2026-08-03 admitted a bounded collection rather than one
+The decision admitted a bounded collection rather than one
 algorithm selector or per-record signature. The exact evidence signature
 composition remains an independent Algorithm Decision and cannot be inferred
 from these field semantics.

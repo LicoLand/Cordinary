@@ -33,7 +33,7 @@ that a state, transition, or Group Message belongs to the same protected
 collaboration object across epochs. No Station, Network, account, or other
 service role creates or interprets the identifier.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Keeps one protected collaboration namespace stable across membership epochs
 while every participant remains an Endpoint and Stations cannot observe or own
@@ -97,7 +97,7 @@ ownership, or membership outside the protected Group state.
 
 External material below is bounded comparison or risk evidence only. It cannot
 establish this field's necessity, name, placement, semantics, trust, or
-lifecycle; the LicoArc-owned identifier question is self-contained.
+lifecycle; the Cordinary-owned identifier question is self-contained.
 
 ## Technical evaluation
 
@@ -112,7 +112,7 @@ lifecycle; the LicoArc-owned identifier question is self-contained.
 
 ## Decision history
 
-The review admitted `groupId` because Group-wide continuity cannot be derived
+The the decision admitted `groupId` because Group-wide continuity cannot be derived
 from the changing epoch, predecessor, or current-state digest. The decision is
 independent of `ALG-group-state-evolution`: that Algorithm Decision supplies no
 field status and cannot create a wire field. The registry and Candidate Group

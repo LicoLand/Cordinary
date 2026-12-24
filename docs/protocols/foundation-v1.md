@@ -1,4 +1,4 @@
-# Lico Arc Protocol Foundation v1
+# Cordinary Protocol Foundation v1
 
 Status: complete mandatory capability in the Candidate Protocol Line. This
 document closes the representation, registry, schema, parsing, and generation
@@ -111,7 +111,7 @@ totals. No Foundation limit is inherited as a universal protocol ceiling.
 | `MAX_INTEGER` | 9,007,199,254,740,991 | Safe integer ceiling |
 
 The lifecycle registry closes `Draft → Candidate → Published`, with an explicit
-Candidate regeneration transition. LicoArc currently has one unreleased
+Candidate regeneration transition. Cordinary currently has one unreleased
 V1 / Generation 1 Candidate. Endpoints admit its exact fixed content identities.
 Foundation identifiers name source or encoding contracts; they do not identify
 Providers, products, accounts, or runtime instances.

@@ -110,7 +110,7 @@ test("all seven Group field questions close independently", async () => {
     );
     for (const heading of [
       "Role in communication",
-      "Contribution to LicoArc's final vision",
+      "Contribution to the Protocol Line goal",
       "Field model and trade-offs",
       "Necessity proof",
       "Visibility and trust",

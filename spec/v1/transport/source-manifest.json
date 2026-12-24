@@ -1,10 +1,10 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://licoarc.com/spec/v1/transport/source-manifest.json",
-  "manifestVersion": "licoarc.https-transport-source-manifest.v1",
-  "contractVersion": "licoarc.https-transport.v1",
+  "manifestVersion": "licoarc.mailbox-transport-source-manifest.v1",
+  "contractVersion": "licoarc.mailbox-transport.v1",
   "lifecycle": "Candidate",
-  "representation": "restricted-jcs-json-plus-deterministic-cbor-control-and-raw-packet",
+  "representation": "restricted-jcs-json-plus-deterministic-cbor-frames",
   "digestAlgorithm": "sha256",
   "sourceRoots": [
     "conformance/v1/transport",
@@ -14,11 +14,11 @@
     "conformance/v1/transport/cases.json",
     "conformance/v1/transport/manifest.json",
     "spec/v1/transport/bounds.json",
+    "spec/v1/transport/client-frame.schema.json",
     "spec/v1/transport/labels.json",
     "spec/v1/transport/registry.json",
-    "spec/v1/transport/request.schema.json",
-    "spec/v1/transport/response.schema.json",
-    "spec/v1/transport/runtime.cddl"
+    "spec/v1/transport/runtime.cddl",
+    "spec/v1/transport/station-frame.schema.json"
   ],
   "sorted": true,
   "undeclaredFiles": "reject",

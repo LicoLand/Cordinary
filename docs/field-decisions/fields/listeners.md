@@ -24,7 +24,7 @@ placement, visibility, and trust boundary apply?
 Discovery consumers obtain the bounded carrier/location alternatives at which
 the described Station can be contacted.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Publishes a bounded set of authenticated Station connection choices without
 elevating any location or Transport Profile into identity authority.
@@ -42,8 +42,7 @@ listener special identity, federation, endpoint, or security authority.
 
 ## Decision history
 
-Repository review admitted bounded replaceable listener alternatives on
-2026-08-02. This detail page records rationale and history only; it is not a
+The decision admitted bounded replaceable listener alternatives. This detail page records rationale and history only; it is not a
 second specification, and `FIELD-REGISTRY.md` remains the sole normative
 source.
 

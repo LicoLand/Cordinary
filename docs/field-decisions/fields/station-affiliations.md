@@ -32,7 +32,7 @@ first entry is primary, later unique Stations are alternates, and each entry
 contains a Station-accepted identity-bound commitment. A Station signs only
 its own entry and never selects ordering or the complete set.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 States one Endpoint-wide primary and bounded alternates so every peer can
 distinguish current Station affiliation from private per-peer routing.
@@ -82,7 +82,7 @@ membership list, and an unbounded or patch-based set were rejected.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 Matrix supplies rejection evidence;
 TUF informs atomic versioned state; and
@@ -102,7 +102,7 @@ routing without contributing group membership semantics.
 
 ## Decision history
 
-Threat review found that a relationship-scoped primary Route did not satisfy
+Threat analysis found that a relationship-scoped primary Route did not satisfy
 the Endpoint-wide migration requirement. The table was restructured: this
 field became the sole global primary/alternate authority, and Routes became
 relationship projections bound back by digest.

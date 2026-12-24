@@ -31,13 +31,13 @@ from whether it needs a named wire field.
 Name the producer, every consumer, the operation performed, and whether the
 value is security-authoritative, a transport hint, or opaque application data.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 State one direct contribution to the
-[LicoArc final protocol vision](../../PRODUCT.md#final-protocol-vision). For an
-admitted field, name the exact Endpoint, Station, or Network outcome it makes
-possible. For a rejected, replaced, or profile-owned value, name the vision
-property preserved by its absence or relocation. Do not cite or name a
+[Protocol Line goal](../../spec/FIELD-REGISTRY.md#protocol-line-goal-and-field-contribution-rule).
+For an admitted field, name the exact Endpoint, Station, or Network outcome
+it makes possible. For a rejected, replaced, or profile-owned value, name the
+goal property preserved by its absence or relocation. Do not cite or name a
 product, repository, implementation, language, library, Provider, deployment,
 external protocol, or reference implementation in this section.
 
@@ -45,7 +45,7 @@ external protocol, or reference implementation in this section.
 
 Describe the field's semantic model and the security, privacy,
 interoperability, resource, complexity, and evolution costs of the selected
-representation. These costs inform the LicoArc-owned choice but cannot create
+representation. These costs inform the Cordinary-owned choice but cannot create
 field necessity by convenience or familiarity.
 
 ### Value model
@@ -96,12 +96,12 @@ no-field option.
 
 External material in this section is bounded comparison or risk evidence
 only. It cannot establish this field's necessity, name, placement, semantics,
-trust, or lifecycle; every resulting decision remains wholly LicoArc-owned.
+trust, or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 Keep protocol references and research local and untracked. Record only the
-self-contained comparison conclusion needed to explain the LicoArc choice;
+self-contained comparison conclusion needed to explain the Cordinary choice;
 do not link to, mirror, or require local research material. If no comparison
-is needed, state that the LicoArc-owned question is self-contained.
+is needed, state that the Cordinary-owned question is self-contained.
 
 ## Technical evaluation
 
@@ -124,6 +124,5 @@ authority link, rejected alternatives, and predecessor or successor.
 ## Definition evidence
 
 Record the exact normative scope closed by the linked authorities and any
-remaining ambiguity under the
-[LicoArc Decision Lifecycle](../DECISION-LIFECYCLE.md). Downstream
+remaining ambiguity under the record's definition status. Downstream
 implementation or validation evidence is not recorded here.

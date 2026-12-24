@@ -1,4 +1,4 @@
-# Lico Arc Protocol identity and transparency v1
+# Cordinary Protocol identity and transparency v1
 
 Status: Candidate specification. This document projects the machine-readable
 contract in [`spec/v1/identity/identity.schema.json`](../../spec/v1/identity/identity.schema.json),
@@ -215,9 +215,15 @@ Each `stationAffiliation` contains only:
 - `stationAffiliationSignature` over that descriptor digest, commitment, and
   finite bound.
 
-The Station receives only the opaque commitment and operation context during
-`AFFILIATE`. It does not receive the stable Endpoint identity, nonce opening,
-or complete affiliation set. The signature proves only that this Station
+The Station issues `stationAffiliationSignature` and
+`stationServiceSignature` offline when it mints the Endpoint's admission
+credential, signing the exact statement scopes declared in
+`identity.policy.json`; the Mailbox Transport defines no online affiliation
+or route-reservation operation.
+
+The Station receives only the opaque admission credential and mailbox context
+when an Endpoint connects. It does not receive the stable Endpoint identity,
+nonce opening, or complete affiliation set. The signature proves only that this Station
 accepted one finite identity-bound service commitment. It does not prove
 Endpoint identity, peer trust, honesty, availability, retention, delivery,
 receipt, acceptance, or an application effect. A Station cannot choose the

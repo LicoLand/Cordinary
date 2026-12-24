@@ -8,7 +8,7 @@
 | Decision ID | `ALG-protocol-line-admission` |
 | Decision status | `DECIDED` |
 | Definition status | `SPECIFIED` |
-| Existing authority | Approved initial V1 / Generation 1 product intent |
+| Existing authority | Fixed initial V1 / Generation 1 definition in `spec/protocol-lines.json` |
 | Authority targets | `spec/protocol-lines.json`, `spec/protection-profiles.json`, and `spec/v1/protection/` |
 | Predecessor or successor | None; the protocol has never been published. |
 
@@ -50,8 +50,8 @@ authority epochs and ratchet counters keep their separate security meanings.
 
 ## Decision outcome
 
-The user's confirmed initial V1 / Generation 1 direction is adopted. There
-is one closed wire and state shape, with no version compatibility surface.
+`DECIDED`: the initial V1 / Generation 1 line adopts one closed wire and
+state shape, with no version compatibility surface.
 
 ## Definition evidence
 

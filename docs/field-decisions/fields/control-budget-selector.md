@@ -26,7 +26,7 @@ Each exact Protocol Line supplies closed upper bounds. An Endpoint may apply a
 stricter local resource policy and fail explicitly, but no peer field can
 raise work or create a budget-negotiation exchange.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Keeping overhead budgets Protocol-Line-owned prevents senders from increasing control traffic or creating negotiation chatter.
 
@@ -57,12 +57,12 @@ and cannot silently change wire meaning.
 
 External material below is bounded comparison or risk evidence only.
 
-External evidence is unnecessary because the LicoArc-owned resource authority
+External evidence is unnecessary because the Cordinary-owned resource authority
 question is self-contained.
 
 ## Decision history
 
-LicoArc review on 2026-08-03 rejected all sender selectors after derivation,
+The decision rejected all sender selectors after derivation,
 amplification, downgrade, and local-policy cases were closed.
 
 ## Definition evidence

@@ -1,15 +1,15 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://licoarc.com/spec/v1/transport/registry.json",
-  "registryVersion": "licoarc.https-transport.v1",
-  "wireId": "licoarc.https-transport.v1",
+  "registryVersion": "licoarc.mailbox-transport.v1",
+  "wireId": "licoarc.mailbox-transport.v1",
   "lifecycle": "Candidate",
-  "scope": "https-tls13-raw-protected-packet-store-and-forward-v1",
+  "scope": "wss-tls13-mailbox-store-and-forward-v1",
   "sourcePaths": {
     "bounds": "spec/v1/transport/bounds.json",
     "labels": "spec/v1/transport/labels.json",
-    "requestSchema": "spec/v1/transport/request.schema.json",
-    "responseSchema": "spec/v1/transport/response.schema.json",
+    "clientFrameSchema": "spec/v1/transport/client-frame.schema.json",
+    "stationFrameSchema": "spec/v1/transport/station-frame.schema.json",
     "runtime": "spec/v1/transport/runtime.cddl",
     "sourceManifest": "spec/v1/transport/source-manifest.json",
     "conformanceManifest": "conformance/v1/transport/manifest.json"
@@ -23,13 +23,13 @@
     "tags": "forbidden",
     "floats": "forbidden",
     "indefiniteLengths": "forbidden",
-    "duplicateLabels": "reject-record",
-    "unknownLabels": "reject-record",
-    "trailingBytes": "reject-record"
+    "duplicateLabels": "reject-frame",
+    "unknownLabels": "reject-frame",
+    "trailingBytes": "reject-frame"
   },
   "carrier": {
-    "scheme": "https",
-    "httpVersion": "HTTP/2-only",
+    "scheme": "wss",
+    "httpVersion": "HTTP/1.1-Upgrade-RFC6455",
     "tlsVersion": "TLS-1.3-only",
     "tlsCipherSuites": [
       "TLS_AES_128_GCM_SHA256",
@@ -39,7 +39,6 @@
     "earlyData": "forbidden",
     "renegotiation": "forbidden",
     "h2c": "forbidden",
-    "http1": "forbidden",
     "http3": "forbidden",
     "certificateValidation": {
       "chain": "required",
@@ -51,104 +50,127 @@
       "pinning": "no-application-specific-certificate-pin",
       "clientCertificate": "not-required-by-this-profile"
     },
-    "requestHeaders": {
-      "required": [
-        ":method",
-        ":scheme",
-        ":authority",
-        ":path",
-        "content-type",
-        "content-length",
-        "licoarc-operation-id"
+    "upgradeRequest": {
+      "method": "GET",
+      "path": "/v1/mailbox",
+      "requiredHeaders": [
+        "upgrade",
+        "connection",
+        "sec-websocket-key",
+        "sec-websocket-version",
+        "sec-websocket-protocol",
+        "authorization"
       ],
-      "lowercase": "required-by-http2",
-      "unknownExtensionHeaders": "ignored-only-when-not-profile-semantic"
+      "subprotocol": "licoarc.mailbox.v1",
+      "subprotocolEcho": "required-on-101",
+      "authorization": "Bearer station-defined-opaque-admission-credential",
+      "credentialFormat": "station-defined-and-opaque-to-LicoArc"
     },
-    "framing": {
-      "contentLength": "required-and-equals-body-octets",
-      "contentLengthSyntax": "canonical-decimal-no-leading-zero",
-      "transferEncoding": "forbidden",
-      "contentEncoding": "identity-only",
-      "trailers": "forbidden",
-      "streaming": "forbidden",
-      "query": "forbidden",
-      "fragment": "forbidden",
-      "bodyBoundary": "carrier-content-length-only"
-    },
-    "mediaTypes": {
-      "control": "application/licoarc-transport+cbor",
-      "protectedPacket": "application/licoarc-protected-packet"
-    },
-    "mediaTypeParameters": "forbidden"
-  },
-  "headers": {
-    "operationId": "LicoArc-Operation-Id"
-  },
-  "operations": {
-    "AFFILIATE": {
-      "method": "POST",
-      "path": "/v1/affiliate",
-      "requestMediaType": "application/licoarc-transport+cbor",
-      "responseMediaType": "application/licoarc-transport+cbor",
-      "requestBody": "affiliate-request",
-      "responseBody": "affiliate-response",
-      "acceptedStatus": 201,
-      "target": "no-delivery-handle",
-      "idempotency": "required-operation-id-fixed-window"
-    },
-    "RESERVE": {
-      "method": "POST",
-      "path": "/v1/reserve",
-      "requestMediaType": "application/licoarc-transport+cbor",
-      "responseMediaType": "application/licoarc-transport+cbor",
-      "requestBody": "reserve-request",
-      "responseBody": "reserve-response",
-      "acceptedStatus": 201,
-      "target": "no-delivery-handle",
-      "idempotency": "required-operation-id-fixed-window"
-    },
-    "SUBMIT": {
-      "method": "POST",
-      "path": "/v1/handles/{deliveryHandle}/submit",
-      "requestMediaType": "application/licoarc-protected-packet",
-      "responseMediaType": "application/licoarc-transport+cbor",
-      "requestBody": "one-raw-protected-packet",
-      "responseBody": "submit-response",
-      "acceptedStatus": 202,
-      "target": "one-delivery-handle",
-      "idempotency": "required-operation-id-fixed-window"
-    },
-    "CLAIM": {
-      "method": "POST",
-      "path": "/v1/handles/{deliveryHandle}/claim",
-      "requestMediaType": "application/licoarc-transport+cbor",
-      "responseMediaType": "application/licoarc-transport+cbor",
-      "requestBody": "claim-request",
-      "responseBody": "claim-response-with-bounded-packets",
-      "acceptedStatus": 200,
-      "target": "one-delivery-handle",
-      "idempotency": "required-operation-id-fixed-window"
-    },
-    "SETTLE": {
-      "method": "POST",
-      "path": "/v1/handles/{deliveryHandle}/settle",
-      "requestMediaType": "application/licoarc-transport+cbor",
-      "responseMediaType": "application/licoarc-transport+cbor",
-      "requestBody": "settle-request",
-      "responseBody": "settle-response",
-      "acceptedStatus": 200,
-      "target": "one-delivery-handle",
-      "idempotency": "required-operation-id-fixed-window"
+    "messageFraming": {
+      "payload": "one-binary-frame-per-CBOR-map",
+      "text": "forbidden",
+      "fragmentation": "platform-reassembly-only",
+      "compression": "permessage-deflate-forbidden",
+      "controlOpcodes": "ping-pong-close-per-RFC6455",
+      "stationPings": "forbidden",
+      "clientKeepalive": "RFC6455-Ping-permitted-free",
+      "bodyBoundary": "one-complete-CBOR-map-per-binary-frame"
     }
   },
-  "bodyRules": {
-    "control": "one-deterministic-cbor-closed-map",
-    "submit": "exactly-one-raw-protected-packet",
-    "claimPackets": "each-claimed-item-has-one-bounded-protected-packet",
-    "responseAuthority": "deterministic-CBOR-body-is-the-sole-outcome-failure-and-payload-authority",
-    "httpStatus": "consistency-check-only-and-never-creates-or-replaces-body-semantics",
-    "semanticResponseHeaders": "forbidden",
-    "json": "forbidden"
+  "frames": {
+    "clientToStation": {
+      "HELLO": {
+        "type": 1,
+        "labels": {
+          "1": "deviceKey-bstr32",
+          "2": "signature-bstr64"
+        },
+        "signatureContext": "\"licoarc-mailbox-hello-v1\" || challengeNonce",
+        "presence": "exactly-first-frame-after-upgrade"
+      },
+      "SEND": {
+        "type": 2,
+        "labels": {
+          "1": "requestId-uint-le-4294967295",
+          "2": "deliveryHandle-bstr32",
+          "3": "packet-bstr-1-to-MAX_PACKET_BYTES"
+        },
+        "presence": "ready-only"
+      },
+      "ACK": {
+        "type": 3,
+        "labels": {
+          "1": "deliverySequence-uint"
+        },
+        "presence": "ready-only"
+      }
+    },
+    "stationToClient": {
+      "CHALLENGE": {
+        "type": 16,
+        "labels": {
+          "1": "nonce-bstr32"
+        },
+        "presence": "first-frame-after-upgrade"
+      },
+      "READY": {
+        "type": 17,
+        "labels": {
+          "1": "mailboxId-bstr16"
+        },
+        "presence": "after-valid-HELLO"
+      },
+      "RESULT": {
+        "type": 18,
+        "labels": {
+          "1": "requestId-uint-le-4294967295",
+          "2": "outcome-uint-le-2",
+          "3": "failureClass-uint-le-4-optional",
+          "4": "retryAfterMs-uint-le-60000-optional"
+        },
+        "presence": "one-per-SEND"
+      },
+      "DELIVER": {
+        "type": 19,
+        "labels": {
+          "1": "deliverySequence-uint",
+          "2": "deliveryHandle-bstr32",
+          "3": "packet-bstr-1-to-MAX_PACKET_BYTES"
+        },
+        "presence": "ready-only"
+      },
+      "DRAINED": {
+        "type": 20,
+        "labels": {},
+        "presence": "when-nothing-stored-and-nothing-inflight"
+      }
+    }
+  },
+  "deliveryHandle": {
+    "bytes": 32,
+    "structure": "mailboxId-16 || endpointTag-16",
+    "routing": "station-routes-by-mailboxId-only",
+    "endpointTag": "opaque-to-station-returned-verbatim-in-DELIVER",
+    "minting": "endpoint-mints-locally-from-own-mailboxId-no-reserve-operation"
+  },
+  "semantics": {
+    "mailboxExistence": "first-valid-HELLO-binds-deviceKey-and-creates-mailbox",
+    "delivery": "at-least-once",
+    "storage": "permanent-until-ACK-or-revocation-no-expiry",
+    "inflightWindow": 16,
+    "outstandingSends": 16,
+    "supersede": "one-live-connection-per-mailbox-new-READY-closes-older-4000",
+    "redelivery": "unacked-packets-replay-in-sequence-order-on-next-connection",
+    "drained": "DRAINED-signals-empty-mailbox-one-shot-clients-finish",
+    "acknowledge": "ACK-deletes-stored-row-and-releases-window-slot",
+    "ambiguousSend": "connection-loss-before-RESULT-is-client-side-ambiguous-resend-on-new-connection"
+  },
+  "closeCodes": {
+    "1002": "malformed-frame-CBOR",
+    "1008": "state-or-limit-violation-or-bad-signature",
+    "4000": "superseded-by-new-READY",
+    "4001": "mailbox-revoked",
+    "4003": "device-key-differs-from-bound-key"
   },
   "outcomes": {
     "values": [
@@ -157,99 +179,65 @@
       "transient",
       "ambiguous"
     ],
-    "statusMap": {
-      "accepted": {
-        "affiliate": 201,
-        "reserve": 201,
-        "submit": 202,
-        "claim": 200,
-        "settle": 200
-      },
-      "rejected": [
-        400,
-        404,
-        406,
-        409,
-        413
-      ],
-      "transient": [
-        429,
-        500,
-        503
-      ],
-      "ambiguous": [
-        504
-      ]
+    "encoding": {
+      "accepted": 0,
+      "rejected": 1,
+      "transient": 2,
+      "ambiguous": "client-side-only-never-in-RESULT"
     },
     "failureClasses": [
       "invalidRequest",
-      "unsupportedProfile",
       "targetUnavailable",
       "packetTooLarge",
-      "capacityUnavailable",
-      "rateLimited",
-      "conflict",
+      "mailboxFull",
+      "internalUnavailable"
+    ],
+    "transientClasses": [
+      "mailboxFull",
       "internalUnavailable"
     ],
     "stationAuthority": "transport-hint-only",
     "endpointFinalityAuthority": "none",
-    "acceptedStoragePrecondition": "station-must-be-able-to-honor-fixed-window-before-accepting-submit"
-  },
-  "statusConsistency": {
-    "validationOrder": "validate-carrier-then-canonical-response-body-then-status-consistency-before-state-change",
-    "mismatch": "carrier-status-mismatch-with-byte-identical-pre-state",
-    "missingOrMalformedBody": "invalid-response-with-byte-identical-pre-state",
-    "unknownStatus": "carrier-status-mismatch-with-byte-identical-pre-state"
-  },
-  "resourceAccounting": {
-    "claimPacketBytes": "sum-of-protectedPacket-octets-at-most-MAX_CLAIM_BYTES",
-    "claimControlBytes": "complete-claim-response-CBOR-minus-protectedPacket-octets-at-most-MAX_CLAIM_RESPONSE_CONTROL_BYTES",
-    "claimResponseBytes": "claimPacketBytes-plus-claimControlBytes-at-most-MAX_CLAIM_RESPONSE_BYTES",
-    "controlBodyBytes": "canonical-CBOR-octets-excluding-embedded-protectedPacket-octets",
-    "transportOverhead": "request-and-response-header-field-sections-plus-request-target-plus-control-body-octets-excluding-protectedPacket-octets",
-    "protectedPacketBytes": "charged-only-to-Pairwise-Protection-and-Reliable-retransmission-budgets",
-    "http2TlsFraming": "implementation-carriage-outside-the-deterministic-profile-overhead-count"
+    "acceptedStorageMeaning": "packet-durably-stored-in-target-mailbox-until-ACK-or-revocation"
   },
   "retry": {
-    "accepted": "same-operation-id-and-identical-canonical-request-replays-identical-result",
-    "rejected": "do-not-retry-unless-request-is-corrected-or-new-operation-id-is-used",
-    "transient": "same-operation-id-and-identical-canonical-request-may-retry-without-new-authorization",
-    "ambiguous": "same-operation-id-and-identical-canonical-request-only;-result-may-have-committed",
-    "conflict": "same-operation-id-with-different-canonical-request-fails-closed",
-    "submitBytes": "retry-must-use-identical-protected-packet-octets",
-    "windowReset": "retry-reconnect-route-change-and-station-migration-never-reset-or-extend"
-  },
-  "atomicity": {
-    "operation": "validate-complete-request-against-one-tentative-state-then-commit-operation-result-once",
-    "idempotency": "commit-canonical-request-digest-and-canonical-response-body-in-the-same-transaction-as-operation-state",
-    "retry": "same-operation-id-and-identical-request-replays-the-committed-body-without-reapplying-state",
-    "restart": "restore-queue-claim-and-idempotency-state-before-accepting-an-operation",
-    "failure": "malformed-conflicting-stale-over-bound-and-status-mismatched-input-leaves-state-byte-identical"
+    "accepted": "result-committed-sender-must-not-resend",
+    "rejected": "do-not-retry-unless-request-is-corrected",
+    "transient": "sender-keeps-packet-and-retries-with-backoff-nothing-is-dropped",
+    "ambiguous": "connection-loss-before-RESULT-resend-on-new-connection-may-duplicate",
+    "mailboxFull": "transient-retry-later-mailbox-is-permanent",
+    "duplicateDelivery": "endpoint-session-replay-protection-absorbs-no-station-deduplication"
   },
   "stateLifecycle": {
-    "affiliate": "accepted-affiliation-is-finite-and-station-scoped",
-    "reserve": "returns-one-short-lived-opaque-handle-and-finite-service-window",
-    "asyncHandle": "multiple-submissions-allowed-within-storage-window",
-    "firstContactHandle": "one-accepted-submission-then-consumed",
-    "submit": "accepted-packet-is-stored-with-one-fixed-storage-window",
-    "claim": "returns-bounded-items-and-one-live-claim-epoch",
-    "settle": "complete-removes-or-release-returns-each-item-and-closes-each-claim-membership-atomically-for-the-whole-request",
+    "bind": "first-valid-HELLO-persists-deviceKey-until-revocation",
+    "notAfter": "credential-bounds-only-first-binding-bound-device-stays-admitted",
+    "packet": "stored-until-recipient-ACK-or-mailbox-revocation",
+    "connection": "one-live-ready-socket-per-mailbox",
+    "revocation": "station-local-administrative-act-with-a-station-defined-mechanism-afterwards-the-station-deletes-stored-packets-closes-live-connections-with-4001-and-refuses-the-credential",
     "stationSignals": "never-advance-endpoint-accepted-or-effect-completed"
+  },
+  "resourceAccounting": {
+    "packetBytes": "charged-only-to-Pairwise-Protection-and-Reliable-retransmission-budgets",
+    "frameBytes": "bounded-CBOR-map-octets-at-most-MAX_FRAME_BYTES",
+    "websocketFraming": "implementation-carriage-outside-the-deterministic-profile-overhead-count"
   },
   "metadataBudget": {
     "visible": [
-      "deliveryHandle-in-request-target-for-handle-bound-operations",
-      "actual-framed-body-length",
-      "method-and-fixed-path",
-      "HTTP-version-and-TLS-certificate-name",
-      "operationId-within-fixed-idempotency-scope",
-      "mediaType-and-status",
-      "typed-Station-outcome",
-      "bounded-retry-hint-when-transient",
-      "timing-frequency-route-and-connection-activity"
+      "mailboxId-in-upgrade-target-and-credential",
+      "deliveryHandle-tag-bytes-in-SEND-and-DELIVER",
+      "packet-lengths",
+      "frame-types-and-sizes",
+      "connection-activity-timing-frequency-route",
+      "bound-device-key-presence"
     ],
-    "correlation": "handle-equality-operation-equality-packet-equality-length-timing-frequency-route-and-certificate-correlation-remain-possible",
-    "retention": "Station-retains-only-within-fixed-storage-idempotency-and-claim-windows; Endpoint-retains-local-policy",
+    "hidden": [
+      "plaintext",
+      "endpoint-identity",
+      "session-meaning",
+      "endpoint-tag-interpretation"
+    ],
+    "correlation": "mailboxId-equality-handle-tag-equality-packet-length-timing-frequency-route-and-connection-correlation-remain-possible",
+    "retention": "Station-retains-packets-until-ACK-or-revocation-by-design-permanent-mailbox; Endpoint-retains-local-policy",
     "confidentiality": "no-plaintext-or-application-meaning-is-carried-outside-protected-packet",
     "anonymity": "not-claimed",
     "unlinkability": "not-claimed",
@@ -265,8 +253,9 @@
     "anonymity",
     "unlinkability",
     "traffic-analysis-resistance",
-    "http-server-or-client-implementation",
-    "credentials-and-certificates",
+    "websocket-server-or-client-implementation",
+    "station-admission-credential-issuance",
+    "station-affiliation-and-route-service-statement-issuance",
     "station-storage-engine",
     "station-quotas",
     "retry-scheduling",

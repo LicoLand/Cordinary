@@ -1,8 +1,8 @@
-# Lico Arc Protocol
+# Cordinary Protocol
 
 [简体中文](README.zh-CN.md)
 
-Lico Arc Protocol is LicoLand's implementation-neutral **Protocol Layer**. It
+Cordinary Protocol is LicoLand's implementation-neutral **Protocol Layer**. It
 owns protocol meaning: closed schemas and registries, deterministic wire
 representations, security and lifecycle rules, definition-level conformance
 corpora, content-addressed Protocol Line artifacts, and federation governance.
@@ -14,7 +14,7 @@ separate downstream concerns.
 
 ## Core Domain Model
 
-This section is the sole authority for LicoArc's three domain entities.
+This section is the sole authority for Cordinary's three domain entities.
 
 | Entity | Definition | Authority boundary |
 | --- | --- | --- |
@@ -23,7 +23,7 @@ This section is the sole authority for LicoArc's three domain entities.
 | **Network** | A federation interoperability context whose participants recognize communication under one pinned Protocol Line. | Provides recognition and transport context; it is not a trust root, identity authority, plaintext authority, or endpoint security authority. |
 
 ```text
-Endpoint A ── endpoint-protected LicoArc exchange ──▶
+Endpoint A ── endpoint-protected Cordinary exchange ──▶
     Network { one or more untrusted Stations } ──▶ Endpoint B
 ```
 
@@ -46,7 +46,7 @@ The tracked source graph defines `licoarc.protocol-line.v1` as:
 | Active Protection Profile | `stable-core`, `COMPLETE` |
 
 The eight mandatory capabilities are Protocol Foundation, Identity, Pairwise
-Protection, Generic Messaging, Reliable Exchange, HTTPS Transport, Group
+Protection, Generic Messaging, Reliable Exchange, Mailbox Transport, Group
 Collaboration, and Federation Governance.
 
 Identity defines a user-authorized authority chain for multiple independent
@@ -79,16 +79,14 @@ Canonical current facts are in [`spec/v1/manifest.json`](spec/v1/manifest.json),
 
 ## Documentation
 
-The public English [documentation site](https://licoarc.com/) is an orientation
+The public English [documentation site](https://cordinary.org/) is an orientation
 layer; the repository sources below remain authoritative.
 
-- [Product authority and scope](PRODUCT.md)
 - [Architecture](ARCHITECTURE.md)
 - [Domain vocabulary](CONTEXT.md)
 - [Current status](docs/STATUS.md)
 - [Protocol documents](docs/protocols/)
 - [Definition verification](docs/conformance/verification.md)
-- [Decision lifecycle](docs/DECISION-LIFECYCLE.md)
 - [Canonical Field Registry](spec/FIELD-REGISTRY.md)
 - [Formal documentation index](docs/README.md)
 

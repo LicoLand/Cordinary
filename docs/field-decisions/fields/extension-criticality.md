@@ -26,7 +26,7 @@ either processes all declared critical semantics or rejects the record. The
 field does not make an extension trustworthy; endpoint authentication still
 does that.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Makes unsupported security-relevant extensions fail closed instead of being
 silently ignored or stripped during protocol evolution.
@@ -74,7 +74,7 @@ extensions may be ignored according to the selected Protocol Line.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - COSE `crit`
   requires named protected header parameters to be understood.
@@ -85,7 +85,7 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
   but their handshake context is different from Generic Message content.
 - Matrix's open event content often relies on
   clients ignoring unknown fields;
-  that convention is insufficient for security-changing LicoArc semantics.
+  that convention is insufficient for security-changing Cordinary semantics.
 
 ## Decision history
 

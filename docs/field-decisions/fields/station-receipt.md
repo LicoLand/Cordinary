@@ -16,16 +16,16 @@
 
 ## Question
 
-Which Station submission outcomes need interoperable representation without
+Which Station send outcomes need interoperable representation without
 turning them into endpoint evidence?
 
 ## Role in communication
 
-The submitting Endpoint uses the signal to manage transport retry and route
+The sending Endpoint uses the signal to manage transport retry and route
 selection. Reliable Exchange remains responsible for protected Endpoint
 Accepted and Effect Completed confirmations.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Keeps Station operation outcomes typed but non-authoritative, preserving the
 distinction between carriage, Endpoint acceptance, and completed effect.
@@ -48,19 +48,19 @@ distinction between carriage, Endpoint acceptance, and completed effect.
 | Required action | Classify one transport attempt as accepted, rejected, ambiguous, or failed. |
 | Removal consequence | The sender cannot distinguish immediate rejection from an accepted transport attempt. |
 | Derivation | Carrier status may already provide the result. |
-| Lower-layer carrier | Transport Profile status, response body, stream reset, or profile-specific acknowledgement. |
+| Lower-layer carrier | Transport Profile frames, stream outcomes, or profile-specific acknowledgement. |
 | Protected placement | Endpoint confirmations must be protected and are different messages. |
 | Duplicate-authority risk | A receipt field and carrier status can disagree; one Transport Profile authority is required. |
 
 ## Value model
 
 The semantic classes are `accepted`, `rejected`, `transient`, and `ambiguous`.
-HTTPS Transport v1 fixes their operation-specific HTTP consistency map,
-canonical response-body authority, malformed-response behavior, idempotency,
-conflict handling, and retry consequences.
+Mailbox Transport v1 fixes their RESULT-frame encoding, `requestId`
+correlation to each SEND, the client-side-only `ambiguous` case on connection
+loss, failure classes, conflict handling, and retry consequences.
 
 There is no independent receipt value, token, or accepted-resource identifier
-in the baseline. A request/response profile can use its native response status; another
+in the baseline. The frame-based profile uses its native RESULT outcome; another
 profile must define one equivalent native outcome mechanism. If later polling
 or cancellation proves necessary, its Station-generated resource handle is a
 new field question with an independent necessity, scope, lifetime,
@@ -84,7 +84,7 @@ trust.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - Web Push returns a
   created message resource and separately defines user-agent acknowledgement.
@@ -94,11 +94,11 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
   a response; they do not establish a third party's completed effect.
 - Matrix federation transaction responses
   represent homeserver processing,
-  which carries more server authority than LicoArc permits.
+  which carries more server authority than Cordinary permits.
 
 ## Decision history
 
-Repository review approved the baseline representation on 2026-08-02. One
+The decision approved the baseline representation. One
 Transport-Profile-native response outcome is sufficient for immediate flow
 control, so the baseline contains no standalone receipt field, token, body, or
 pollable receipt resource. This preserves one response authority and avoids

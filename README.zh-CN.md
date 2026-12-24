@@ -1,8 +1,8 @@
-# Lico Arc Protocol
+# Cordinary Protocol
 
 [English](README.md)
 
-Lico Arc Protocol 是 LicoLand 的实现中立**协议层（Protocol Layer）**。它拥有
+Cordinary Protocol 是 LicoLand 的实现中立**协议层（Protocol Layer）**。它拥有
 协议语义：封闭 schema 与注册表、确定性 wire 表示、安全与生命周期规则、定义级
 一致性语料、内容寻址 Protocol Line 产物以及联邦治理。
 
@@ -11,7 +11,7 @@ Lico Arc Protocol 是 LicoLand 的实现中立**协议层（Protocol Layer）**�
 
 ## 核心领域模型
 
-本节是 LicoArc 三种领域实体的唯一权威定义。
+本节是 Cordinary 三种领域实体的唯一权威定义。
 
 | 实体 | 定义 | 权威边界 |
 | --- | --- | --- |
@@ -20,7 +20,7 @@ Lico Arc Protocol 是 LicoLand 的实现中立**协议层（Protocol Layer）**�
 | **Network（网络）** | 参与方在同一固定 Protocol Line 下互认通信的联邦互操作上下文。 | 只提供互认与传输上下文；不是信任根、身份权威、明文权威或端点安全权威。 |
 
 ```text
-Endpoint A ── 端点保护的 LicoArc 通信 ──▶
+Endpoint A ── 端点保护的 Cordinary 通信 ──▶
     Network { 一个或多个不可信 Station } ──▶ Endpoint B
 ```
 
@@ -42,7 +42,7 @@ Endpoint A ── 端点保护的 LicoArc 通信 ──▶
 | 活动 Protection Profile | `stable-core`，`COMPLETE` |
 
 八项强制能力是 Protocol Foundation、Identity、Pairwise Protection、Generic
-Messaging、Reliable Exchange、HTTPS Transport、Group Collaboration、
+Messaging、Reliable Exchange、Mailbox Transport、Group Collaboration、
 Federation Governance。
 
 Identity 为多个相互独立的 Endpoint 设备和恢复定义用户授权的权威链。每台设备
@@ -67,15 +67,13 @@ prekey，以 Ed25519 与 ML-DSA-65 双重认证，将固定协议身份与确认
 
 ## 文档
 
-英文公开[文档网站](https://licoarc.com/)仅提供导读；下列仓库源文件仍是权威来源。
+英文公开[文档网站](https://cordinary.org/)仅提供导读；下列仓库源文件仍是权威来源。
 
-- [产品权威与范围](PRODUCT.md)
 - [架构](ARCHITECTURE.md)
 - [领域词汇](CONTEXT.md)
 - [当前状态](docs/STATUS.md)
 - [协议文档](docs/protocols/)
 - [定义验证](docs/conformance/verification.md)
-- [决策生命周期](docs/DECISION-LIFECYCLE.md)
 - [规范字段注册表](spec/FIELD-REGISTRY.md)
 - [正式文档索引](docs/README.md)
 

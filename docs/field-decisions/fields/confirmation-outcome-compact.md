@@ -27,7 +27,7 @@ applies it independently to each identity. Different failure codes or outcomes
 must be split into separate records. No result advances until the complete
 confirmation statement joins a valid Evidence Checkpoint.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Shares one Endpoint-authenticated result across a bounded Message set without turning Station success or attachment chunk arrival into final evidence.
 
@@ -60,15 +60,15 @@ it never upgrades a Station outcome or independently proves the claim true.
 
 External material below is bounded comparison or risk evidence only.
 
-External evidence is unnecessary because the LicoArc-owned result and
+External evidence is unnecessary because the Cordinary-owned result and
 aggregation question is self-contained.
 
 ## Decision history
 
 The predecessor admitted explicit Endpoint outcomes and later assigned every
-successful attachment chunk a checkpoint. LicoArc review on 2026-08-03 kept
+successful attachment chunk a checkpoint. The decision kept
 the closed outcome set, selected bounded grouping, removed routine per-chunk
-success, and retired the broader predecessor. The transferable-evidence review
+success, and retired the broader predecessor. The transferable-evidence decision
 retained the values and made the complete confirmation, rather than this enum
 alone, the mandatory signed statement.
 

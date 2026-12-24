@@ -27,7 +27,7 @@ with the declaring `messageId` to index immutable chunk and receive-state
 facts. It is not a content address, storage path, retrieval locator, bearer
 credential, or globally meaningful identity.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Keeps descriptor, protected chunks, and receive-state reconciliation on one
 Message-scoped attachment identity without creating a transport locator or
@@ -77,16 +77,16 @@ rewrite the attachment identity.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
-No external evidence is required because the LicoArc-owned attachment scope
+No external evidence is required because the Cordinary-owned attachment scope
 and recovery identity question is self-contained.
 
 ## Decision history
 
 The question advanced from `OPEN` to `READY` after identifier reuse,
 multi-attachment ambiguity, privacy, migration, and duplicate-authority cases
-were closed. LicoArc review on 2026-08-03 selected the single Message-scoped
+were closed. The decision selected the single Message-scoped
 identity, updated every active placement in the Field Registry, and moved this
 successor to `DECIDED`. `FLD-attachment-id` is retained as retired history.
 

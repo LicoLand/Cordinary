@@ -30,7 +30,7 @@ confirmation stage transition. Under this retired predecessor, ordinary
 confirmations had no mandatory transferable checkpoint; the current successor
 requires checkpoint coverage before a confirmation advances state.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Retiring the per-chunk checkpoint scope prevents `confirmationStage` from forcing one control record for every successful attachment chunk.
 
@@ -79,7 +79,7 @@ Attachment Receive State reports routine attachment success.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - Web Push
   distinguishes service delivery acknowledgement from application behavior.
@@ -91,15 +91,15 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
 
 ## Decision history
 
-The original review separated three semantic stages but left their
+The original decision separated three semantic stages but left their
 representation open. The Canonical Field Registry completed that decision:
 Station operation outcome stays outside endpoint evidence, while one protected
 two-value `confirmationStage` field distinguishes Endpoint acceptance from
 effect completion. Candidate work still owns transition, duplicate, replay,
 and terminal-state rules.
 
-LicoArc review on 2026-08-03 first added an attachment checkpoint
-interpretation. The later compact-control review retired that scope without
+The decision first added an attachment checkpoint
+interpretation. The later compact-control decision retired that scope without
 adding a third stage and assigned current grouped semantics to
 `FLD-confirmation-stage-compact`.
 

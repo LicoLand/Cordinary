@@ -11,7 +11,7 @@
 | Candidate spellings | `previousUserAuthorityStateDigest`, parent ID, or prior version |
 | Candidate layer | Successor User Authority State |
 | Observer set | Endpoints validating authority succession |
-| Existing authority | Explicit initial V1 user direction |
+| Existing authority | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md) |
 | Authority targets | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md), [identity schema](../../../spec/v1/identity/identity.schema.json), [labels](../../../spec/v1/identity/labels.json), [runtime grammar](../../../spec/v1/identity/runtime.cddl), [identity policy](../../../spec/v1/identity/identity.policy.json), and [identity corpus](../../../conformance/v1/identity/cases.json) |
 | Predecessor or successor | No predecessor. |
 | Current conclusion | Every non-genesis state names the exact canonical predecessor hash; genesis omits it. |
@@ -26,7 +26,7 @@ The successor producer commits the exact predecessor; validators require the
 accepted parent. Authority signatures are excluded from the hashed state to
 give one unambiguous content identity.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Makes authority replacement and recovery fork-explicit without central ordering.
 
@@ -61,8 +61,7 @@ digest substitution is a terminal validation failure.
 
 ## Decision history
 
-The implementation selected this field on 2026-09-08 to realize the
-authorized Endpoint confirmation outcome.
+The decision admitted this field into the initial V1 definition.
 
 ## Definition evidence
 

@@ -12,7 +12,7 @@
 | Candidate layer | Rejected independent Discovery, Transport Profile, or carrier header field |
 | Observer set | Inviter Endpoint, initiating Endpoint, Station, possibly directory |
 | Existing authority | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md); this record explains the rejection decision and is not a second field specification. |
-| Authority targets | The HTTPS Transport v1 and stable-core Pairwise Protection authorities specify first-contact Delivery Handle scope and protected invitation validation without adding this field. |
+| Authority targets | The Mailbox Transport v1 and stable-core Pairwise Protection authorities specify first-contact Delivery Handle scope and protected invitation validation without adding this field. |
 | Predecessor or successor | The visible routing role is already owned by [`FLD-delivery-handle`](delivery-handle.md); any future independent token proposal requires a new successor record. |
 | Current conclusion | Reject an independent first-contact token field. A short-lived, non-enumerable, purpose-scoped, single-use Delivery Handle supplies the visible routing capability; Endpoint-protected handshake data supplies identity and invitation validation. |
 
@@ -29,7 +29,7 @@ initiator presents it. A Station may route on it, but the receiving Endpoint
 must validate scope, audience, expiry, single-use state, and the resulting
 protected handshake.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Rejecting an independent first-contact token prevents duplicate routing
 authority; one purpose-bound Delivery Handle and protected invitation binding
@@ -61,11 +61,12 @@ remain sufficient.
 
 There is no independent value model. First contact specializes the admitted
 32-octet Delivery Handle rather than adding an invitation, capability, or
-anonymous route field. HTTPS Transport v1 fixes its 43-character unpadded
-base64url request-target encoding, Station scope, single accepted submission,
-retry behavior, and fail-closed parsing. Stable-core Pairwise Protection binds
-the protected invitation context and peer authentication. Neither meaning can
-be derived from Station routing success.
+anonymous route field. Mailbox Transport v1 carries it as the ordinary
+label-2 `bstr` field of SEND with no distinguishing wire marking; the
+receiving Endpoint enforces single-use redemption, audience, purpose, and
+scope bounds from the protected first-contact record. Stable-core Pairwise
+Protection binds the protected invitation context and peer authentication.
+Neither meaning can be derived from Station routing success.
 
 ## Alternatives
 
@@ -83,7 +84,7 @@ be derived from Station routing success.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - Web Push capability URLs
   use unguessable bearer URLs for bounded resource access, while warning that
@@ -96,17 +97,17 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
 
 ## Decision history
 
-Repository review rejected the independent first-contact token field on
-2026-08-02. The admitted Delivery Handle already supplies the only
+The decision rejected the independent first-contact token field. The admitted Delivery Handle already supplies the only
 Station-visible value required to route one bounded first-contact attempt.
 Adding another token would duplicate route authority, create disagreement and
 substitution cases, and expose an additional correlation value without
 enabling a new interoperable action. This duplicate scope is an objective
 admission failure, so the record moves directly from `OPEN` to `REJECTED`.
 
-This rejection does not remove first contact. HTTPS Transport v1 closes the
-specialized Delivery Handle's representation, Station scope, one accepted
-submission, idempotent retry, and conflict behavior. The stable-core Profile
+This rejection does not remove first contact. Mailbox Transport v1 closes the
+specialized Delivery Handle's representation and carriage; the Identity
+first-contact record closes its single-use redemption, conflict, and replay
+behavior at the receiving Endpoint. The stable-core Profile
 independently authenticates the peer, invitation context, and handshake
 transcript. Neither authority reintroduces this independent Station-visible
 field.

@@ -25,9 +25,9 @@ It has no conformant role. Endpoint implementations own plaintext before
 protection and after successful protected processing. A Station transports
 opaque data only.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
-Rejects outer plaintext to preserve the central LicoArc promise that Stations
+Rejects outer plaintext to preserve the central Cordinary promise that Stations
 carry only Endpoint-protected content.
 
 ## Field model and trade-offs
@@ -69,7 +69,7 @@ bounded non-content reason classes rather than copying payloads.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - MLS requires
   application messages to use `PrivateMessage`.
@@ -84,7 +84,7 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
 The field is excluded by the closed Transport and Pairwise Protection
 grammars. Unknown outer members and any application plaintext outside the
 protected packet fail closed. No further design vote is required unless the
-LicoArc trust model itself is explicitly replaced.
+Cordinary trust model itself is explicitly replaced.
 
 ## Definition evidence
 
