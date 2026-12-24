@@ -25,7 +25,7 @@ key material or turning the key reference into an entity identity?
 verifier resolves the identifier only in the containing authenticated key set
 or Endpoint identity context.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Selects one exact verification key within its authenticated context so bounded
 rotation does not require repeating keys or create a global identity alias.
@@ -45,7 +45,7 @@ verification, lifecycle, and local policy still decide acceptance.
 
 ## Decision history
 
-Closure review found that `Signature` otherwise depended on an unnamed key
+The closure decision found that `Signature` otherwise depended on an unnamed key
 selection rule. A shared scoped `keyId` was admitted for `SigningKey` and
 `Signature`, while global identity semantics and Provider names were rejected.
 

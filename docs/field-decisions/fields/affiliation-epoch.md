@@ -31,7 +31,7 @@ The stable Endpoint identity produces `affiliationEpoch`; every peer consumes
 the same logical value and snapshot. A Station never chooses, advances, or
 resets it.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Gives every peer one rollback-resistant order for an Endpoint's global
 Station-affiliation state while the Endpoint identity remains stable.
@@ -82,7 +82,7 @@ affiliation fact.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 The applicable pinned evidence is TUF,
 MLS, and Matrix; no
@@ -101,7 +101,7 @@ wire object or trust root is inherited from them.
 
 ## Decision history
 
-LicoArc review rejected a relationship-scoped “current primary Station”
+The decision rejected a relationship-scoped “current primary Station”
 because the same Endpoint could otherwise claim A to one peer and B to another
 without a protocol fork. The Endpoint-wide epoch was selected as the smallest
 global ordering value and paired with an exact predecessor digest.

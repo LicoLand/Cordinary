@@ -8,8 +8,8 @@
 | Decision ID | `ALG-group-state-evolution` |
 | Decision status | `DECIDED` |
 | Definition status | `SPECIFIED` |
-| Existing authority | [Group collaboration](../../PRODUCT.md#group-collaboration) and [Group Collaboration architecture](../../ARCHITECTURE.md#5-group-collaboration) |
-| Authority targets | `PRODUCT.md`, `ARCHITECTURE.md`, `spec/v1/group/`, `conformance/v1/group/`, Group field decisions, and the Protocol Line manifest |
+| Existing authority | [Group Collaboration sources](../../spec/v1/group/) and [Group architecture](../../ARCHITECTURE.md#messaging-reliability-and-groups) |
+| Authority targets | `ARCHITECTURE.md`, `spec/v1/group/`, `conformance/v1/group/`, Group field decisions, and the Protocol Line manifest |
 | Predecessor or successor | None |
 
 ## Question and scope
@@ -24,13 +24,13 @@ introduce a fourth entity, merge Endpoint identities, or select a Provider.
 
 ## Primary lineage and Algorithm Prototype
 
-This is a LicoArc-originated procedure.  Its primary lineage is the first
+This is a Cordinary-originated procedure.  Its primary lineage is the first
 complete implementation-neutral definition in this record, identified by
 `ALG-group-state-evolution` and its source-derived conformance map. RFC 9420
 and RFC 8949 are comparative evidence for epoch/transcript and deterministic
-encoding hazards only; neither defines LicoArc membership or roles.
+encoding hazards only; neither defines Cordinary membership or roles.
 
-The closed LicoArc Algorithm Prototype is:
+The closed Cordinary Algorithm Prototype is:
 
 1. **State identity.**  A state is the canonical tuple
    `(groupId, epoch, predecessorDigest, members, roles, transitionDigest)`.
@@ -87,8 +87,9 @@ The closed LicoArc Algorithm Prototype is:
 
 ## Necessity and alternatives
 
-Bounded Group collaboration is part of the approved final vision while Group
-remains a protected protocol object and every key holder remains an Endpoint.
+Bounded Group collaboration is part of the line's mandatory capability set
+while Group remains a protected protocol object and every key holder remains
+an Endpoint.
 Omission leaves no deterministic membership or recipient convergence rule.
 Pairwise-only messaging, unbounded broadcast, Station-authoritative
 membership, arrival-order conflict resolution, a fourth Group entity, and a
@@ -101,7 +102,7 @@ construction requires a successor decision and independent field decisions.
 | Dimension | Assessment |
 | --- | --- |
 | Correctness and security claims | Canonical state, exact predecessor, epoch succession, authorization, fork, and projection behavior are closed at the Prototype level. |
-| Known attacks and limitations | The named attacks, misuse conditions, and residual assumptions constrain downstream implementations without becoming LicoArc delivery gates. |
+| Known attacks and limitations | The named attacks, misuse conditions, and residual assumptions constrain downstream implementations without becoming Cordinary delivery gates. |
 | Misuse and failure behavior | Gaps, forks, duplicate members, unknown roles, unauthorized operations, and over-bounds fail closed without state advance. |
 | Side channels and secret handling | Downstream implementations own provider behavior, secret erasure, runtime memory, and side-channel controls. |
 | Interoperability | One exact implementation-neutral Prototype and source-derived vector map are closed. |
@@ -118,7 +119,7 @@ construction requires a successor decision and independent field decisions.
 
 The official RFC 9420 and RFC 8949 material supplies comparative epoch,
 transcript, canonical-order, duplicate, and indefinite-length cases.  The
-LicoArc Prototype derives positive, negative, boundary, and adversarial cases:
+Cordinary Prototype derives positive, negative, boundary, and adversarial cases:
 genesis; valid add/remove/role change; exact duplicate; stale epoch; missing
 predecessor; gap; fork; concurrent successor; removed-member replay; duplicate
 or unsorted member; maximum and over-maximum membership; unauthorized role;
@@ -130,9 +131,8 @@ Provider output.
 
 ## Decision outcome
 
-`OPEN → READY → DECIDED` was closed independently in this bounded change.  The
-explicit decision adopts the canonical Group state procedure, fork/duplicate
-rules, recipient projection, and resource contract as durable LicoArc intent.
+`DECIDED`: the outcome adopts the canonical Group state procedure,
+fork/duplicate rules, recipient projection, and resource contract.
 The seven Group Message Field Decisions remain independent and are linked from
 the machine field registry. The complete Candidate Group Profile, deterministic
 CBOR grammar, JSON schemas, bounds, labels, source manifest, and positive and
@@ -149,4 +149,4 @@ The definition status is `SPECIFIED`. The implementation-neutral Prototype, para
 ## Comparative evidence, never authority
 
 RFC 9420 and RFC 8949 are comparative lineage only; they cannot define
-LicoArc membership, roles, fields, trust, or state transitions.
+Cordinary membership, roles, fields, trust, or state transitions.

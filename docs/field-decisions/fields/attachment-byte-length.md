@@ -26,7 +26,7 @@ Protocol-Line attachment bound, then derives chunk count and final-chunk
 length, and finally compares it with durable reassembly. It is not an outer
 packet boundary, Station claim, or proof that storage succeeded.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Lets an Endpoint bound resources and derive exact attachment completeness
 before final digest verification while keeping transfer geometry Station-blind.
@@ -50,8 +50,7 @@ correlating metadata and must not be exposed unnecessarily to Stations.
 ## Decision history
 
 The field was admitted because descriptor-time resource bounds and later
-completeness cannot be derived from bounded per-Message carriage. LicoArc
-review on 2026-08-03 additionally closed its derived chunk-count and
+completeness cannot be derived from bounded per-Message carriage. The decision additionally closed its derived chunk-count and
 final-length role without adding count, offset, length, or final-marker fields.
 
 ## Definition evidence

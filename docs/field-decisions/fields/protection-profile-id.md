@@ -26,7 +26,7 @@ Endpoints use the identifier to select the exact handshake, algorithms, key
 schedule, ratchet, framing, bounds, metadata protection, failure behavior, and
 lifecycle. It is security-authoritative only after transcript validation.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Retiring per-record `protectionProfileId` repetition keeps the complete profile locked by the handshake while removing 32 repeated octets from established records.
 
@@ -73,7 +73,7 @@ profiles and their lifecycle; transport hints never become authoritative.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - TLS 1.3 authenticates
   negotiated parameters in the handshake transcript.
@@ -83,14 +83,14 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
   algorithm parameters to be authenticated when possible.
 - Matrix algorithm names select event layouts,
   but homeserver-visible event
-  metadata and Matrix identity cannot become LicoArc profile authority.
+  metadata and Matrix identity cannot become Cordinary profile authority.
 
 ## Decision history
 
 The inclusion, representation, visibility, and authority decision is complete
 in the Canonical Field Registry. The fixed V1 transcript binds the sole
 admitted Profile identity, exact suite, unknown-value failure, vectors, and
-Protocol Line identity together. LicoArc review on 2026-08-03 retired the
+Protocol Line identity together. The decision retired the
 broad placement and assigned handshake-only occurrence to
 `FLD-protection-profile-id-session-binding`.
 

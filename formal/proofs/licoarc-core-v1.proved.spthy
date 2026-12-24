@@ -43,67 +43,67 @@ rule (modulo E) InitiatorFirstPacket:
    ]
   --[
   InitiatorStarted( $I, R, pair,
-                    h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                       'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                    h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                       'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                        '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                        R, pair, prekey_pub, h(~classical_component), h(~pq_component)>),
                     ideal_hybrid(~classical_component, ~pq_component, $I, R,
-                                 h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                    'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                 h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                    'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                     '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                                     R, pair, prekey_pub, h(~classical_component), h(~pq_component)>))
   ),
   HybridEstablished( $I, R,
-                     h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                        'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                     h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                        'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                         '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                         R, pair, prekey_pub, h(~classical_component), h(~pq_component)>),
                      ideal_hybrid(~classical_component, ~pq_component, $I, R,
-                                  h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                     'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                  h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                     'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                      '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                                      R, pair, prekey_pub, h(~classical_component), h(~pq_component)>))
   ),
   SessionSecret( ideal_hybrid(~classical_component, ~pq_component, $I, R,
-                              h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                 'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                              h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                 'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                  '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                                  R, pair, prekey_pub, h(~classical_component), h(~pq_component)>))
   )
   ]->
    [
    HandshakeOffer( $I, R, pair,
-                   h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                      'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                   h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                      'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                       '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                       R, pair, prekey_pub, h(~classical_component), h(~pq_component)>),
                    ideal_hybrid(~classical_component, ~pq_component, $I, R,
-                                h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                   'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                   'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                    '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                                    R, pair, prekey_pub, h(~classical_component), h(~pq_component)>)),
                    ~coordinate
    ),
    InitiatorPending( $I, R, pair,
-                     h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                        'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                     h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                        'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                         '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                         R, pair, prekey_pub, h(~classical_component), h(~pq_component)>),
                      ideal_hybrid(~classical_component, ~pq_component, $I, R,
-                                  h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                     'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                  h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                     'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                      '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                                      R, pair, prekey_pub, h(~classical_component), h(~pq_component)>)),
                      ~coordinate
    ),
    !HybridComponents( $I, R,
-                      h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                         'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                      h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                         'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                          '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                          R, pair, prekey_pub, h(~classical_component), h(~pq_component)>),
                       ideal_hybrid(~classical_component, ~pq_component, $I, R,
-                                   h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                      'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                   h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                      'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                       '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                                       R, pair, prekey_pub, h(~classical_component), h(~pq_component)>)),
                       ~classical_component, ~pq_component
@@ -119,7 +119,7 @@ rule (modulo E) ResponderAccept:
    ]
   --[
   ResponderAccepted( $R, I, pair, transcript, root ),
-  LineAuthenticated( 'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08'
+  LineAuthenticated( 'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18'
   ),
   ProfileAuthenticated( '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17'
   ),
@@ -299,36 +299,36 @@ rule (modulo E) ProvisionUserAuthority:
    ]
   --[
   UserAuthorityGenesisCreated( h(<'user-authority-genesis',
-                                  'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                  '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                   pk(~management_secret), pk(~recovery_secret)>),
                                h(<'user-authority-state',
-                                  'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                  '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                   h(<'user-authority-genesis',
-                                     'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                     '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                      pk(~management_secret), pk(~recovery_secret)>),
                                   '0', pk(~management_secret), pk(~recovery_secret), $E,
                                   h(<'endpoint-state',
-                                     'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', $E,
+                                     '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', $E,
                                      pk(~endpoint_secret)>)
                                  >),
                                pk(~management_secret), pk(~recovery_secret)
   ),
   EndpointPossessionAuthorized( h(<'user-authority-genesis',
-                                   'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                   '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                    pk(~management_secret), pk(~recovery_secret)>),
                                 '0', $E,
                                 h(<'endpoint-state',
-                                   'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', $E,
+                                   '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', $E,
                                    pk(~endpoint_secret)>),
                                 pk(~endpoint_secret),
                                 sign(<'endpoint-possession',
-                                      'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                      '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                       h(<'user-authority-genesis',
-                                         'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                         '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                          pk(~management_secret), pk(~recovery_secret)>),
                                       '0', $E,
                                       h(<'endpoint-state',
-                                         'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                         '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                          $E, pk(~endpoint_secret)>)
                                      >,
                                      ~endpoint_secret)
@@ -336,110 +336,110 @@ rule (modulo E) ProvisionUserAuthority:
   ]->
    [
    !ManagementAuthority( h(<'user-authority-genesis',
-                            'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                            '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                             pk(~management_secret), pk(~recovery_secret)>),
                          h(<'user-authority-state',
-                            'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                            '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                             h(<'user-authority-genesis',
-                               'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                               '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                pk(~management_secret), pk(~recovery_secret)>),
                             '0', pk(~management_secret), pk(~recovery_secret), $E,
                             h(<'endpoint-state',
-                               'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', $E,
+                               '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', $E,
                                pk(~endpoint_secret)>)
                            >),
                          ~management_secret
    ),
    !RecoveryAuthority( h(<'user-authority-genesis',
-                          'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                          '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                           pk(~management_secret), pk(~recovery_secret)>),
                        h(<'user-authority-state',
-                          'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                          '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                           h(<'user-authority-genesis',
-                             'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                             '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                              pk(~management_secret), pk(~recovery_secret)>),
                           '0', pk(~management_secret), pk(~recovery_secret), $E,
                           h(<'endpoint-state',
-                             'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', $E,
+                             '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', $E,
                              pk(~endpoint_secret)>)
                          >),
                        ~recovery_secret
    ),
    !AuthorityGenesisVerification( h(<'user-authority-genesis',
-                                     'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                     '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                      pk(~management_secret), pk(~recovery_secret)>),
                                   h(<'user-authority-state',
-                                     'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                     '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                      h(<'user-authority-genesis',
-                                        'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                        '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                         pk(~management_secret), pk(~recovery_secret)>),
                                      '0', pk(~management_secret), pk(~recovery_secret), $E,
                                      h(<'endpoint-state',
-                                        'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                        '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                         $E, pk(~endpoint_secret)>)
                                     >),
                                   ~management_secret, ~recovery_secret
    ),
    !EndpointVerification( $E, ~endpoint_secret ),
    AuthorityGenesisEnvelope( h(<'user-authority-genesis',
-                                'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                 pk(~management_secret), pk(~recovery_secret)>),
                              h(<'user-authority-state',
-                                'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                 h(<'user-authority-genesis',
-                                   'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                   '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                    pk(~management_secret), pk(~recovery_secret)>),
                                 '0', pk(~management_secret), pk(~recovery_secret), $E,
                                 h(<'endpoint-state',
-                                   'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', $E,
+                                   '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', $E,
                                    pk(~endpoint_secret)>)
                                >),
                              pk(~management_secret), pk(~recovery_secret), $E,
                              h(<'endpoint-state',
-                                'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', $E,
+                                '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', $E,
                                 pk(~endpoint_secret)>),
                              pk(~endpoint_secret),
                              sign(<'endpoint-possession',
-                                   'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                   '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                    h(<'user-authority-genesis',
-                                      'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                      '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                       pk(~management_secret), pk(~recovery_secret)>),
                                    '0', $E,
                                    h(<'endpoint-state',
-                                      'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', $E,
+                                      '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', $E,
                                       pk(~endpoint_secret)>)
                                   >,
                                   ~endpoint_secret),
                              sign(<'user-authority-genesis-management',
-                                   'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                   '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                    h(<'user-authority-genesis',
-                                      'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                      '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                       pk(~management_secret), pk(~recovery_secret)>),
                                    h(<'user-authority-state',
-                                      'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                      '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                       h(<'user-authority-genesis',
-                                         'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                         '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                          pk(~management_secret), pk(~recovery_secret)>),
                                       '0', pk(~management_secret), pk(~recovery_secret), $E,
                                       h(<'endpoint-state',
-                                         'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                         '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                          $E, pk(~endpoint_secret)>)
                                      >)
                                   >,
                                   ~management_secret),
                              sign(<'user-authority-genesis-recovery',
-                                   'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                   '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                    h(<'user-authority-genesis',
-                                      'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                      '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                       pk(~management_secret), pk(~recovery_secret)>),
                                    h(<'user-authority-state',
-                                      'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                      '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                       h(<'user-authority-genesis',
-                                         'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                         '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                          pk(~management_secret), pk(~recovery_secret)>),
                                       '0', pk(~management_secret), pk(~recovery_secret), $E,
                                       h(<'endpoint-state',
-                                         'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                         '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                          $E, pk(~endpoint_secret)>)
                                      >)
                                   >,
@@ -459,15 +459,15 @@ rule (modulo E) AcceptUserAuthorityGenesis:
                              pk(management_secret), pk(recovery_secret), $E, endpoint_state,
                              pk(endpoint_secret),
                              sign(<'endpoint-possession',
-                                   'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                   '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                    user_ref, '0', $E, endpoint_state>,
                                   endpoint_secret),
                              sign(<'user-authority-genesis-management',
-                                   'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                   '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                    user_ref, authority_state>,
                                   management_secret),
                              sign(<'user-authority-genesis-recovery',
-                                   'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                   '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                    user_ref, authority_state>,
                                   recovery_secret)
    )
@@ -498,7 +498,7 @@ rule (modulo E) AuthorizeManagementTransition:
    ManagementTransitionEnvelope( user_ref, predecessor, ~successor,
                                  pk(management_secret),
                                  sign(<'user-authority-management-transition',
-                                       'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                       '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                        user_ref, predecessor, ~successor>,
                                       management_secret)
    )
@@ -512,7 +512,7 @@ rule (modulo E) AcceptManagementTransition:
    ManagementTransitionEnvelope( user_ref, predecessor, successor,
                                  pk(management_secret),
                                  sign(<'user-authority-management-transition',
-                                       'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                       '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                        user_ref, predecessor, successor>,
                                       management_secret)
    )
@@ -540,7 +540,7 @@ rule (modulo E) AuthorizeRecoveryTransition:
    RecoveryTransitionEnvelope( user_ref, predecessor, ~successor,
                                pk(recovery_secret),
                                sign(<'user-authority-recovery-transition',
-                                     'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                     '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                      user_ref, predecessor, ~successor>,
                                     recovery_secret)
    )
@@ -554,7 +554,7 @@ rule (modulo E) AcceptRecoveryTransition:
    RecoveryTransitionEnvelope( user_ref, predecessor, successor,
                                pk(recovery_secret),
                                sign(<'user-authority-recovery-transition',
-                                     'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                     '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                      user_ref, predecessor, successor>,
                                     recovery_secret)
    )
@@ -596,18 +596,18 @@ rule (modulo E) AuthorizeRouteMigration:
    [ !IdentityMaterial( $E, secret ), Fr( ~old_route ), Fr( ~new_route ) ]
   --[
   RouteMigrationAuthorized( $E, $P, pk(secret), ~old_route, ~new_route,
-                            h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                            h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                $E, $P, ~old_route, ~new_route>)
   )
   ]->
    [
    Out( <$E, $P, pk(secret), ~old_route, ~new_route,
-         h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+         h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
             $E, $P, ~old_route, ~new_route>),
          sign(<'route-migration',
-               'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', $E,
+               '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', $E,
                $P, ~old_route, ~new_route,
-               h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+               h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                   $E, $P, ~old_route, ~new_route>)
               >,
               secret)
@@ -622,7 +622,7 @@ rule (modulo E) AcceptRouteMigration:
    !IdentityVerification( $E, secret ),
    In( <$E, P, pk(secret), old_route, new_route, route_digest,
         sign(<'route-migration',
-              'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', $E,
+              '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', $E,
               P, old_route, new_route, route_digest>,
              secret)
        >
@@ -648,7 +648,7 @@ rule (modulo E) IssueAuthenticatedConfirmation:
   AuthenticatedConfirmationIssued( $E, S, transcript, ~confirmation_id,
                                    ~logical_message_ids, ~stage, message_digest, ~result_digest,
                                    sign(<'authenticated-confirmation',
-                                         'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                         '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                          $E, S, transcript, ~confirmation_id, ~logical_message_ids, ~stage,
                                          message_digest, ~result_digest>,
                                         secret),
@@ -659,7 +659,7 @@ rule (modulo E) IssueAuthenticatedConfirmation:
    ConfirmationEnvelope( $E, S, transcript, ~confirmation_id,
                          ~logical_message_ids, ~stage, message_digest, ~result_digest,
                          sign(<'authenticated-confirmation',
-                               'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', $E,
+                               '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', $E,
                                S, transcript, ~confirmation_id, ~logical_message_ids, ~stage,
                                message_digest, ~result_digest>,
                               secret)
@@ -674,7 +674,7 @@ rule (modulo E) AcceptAuthenticatedConfirmation:
    ConfirmationEnvelope( E, $S, transcript, confirmation_id,
                          logical_message_ids, stage, message_digest, result_digest,
                          sign(<'authenticated-confirmation',
-                               'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', E,
+                               '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', E,
                                $S, transcript, confirmation_id, logical_message_ids, stage,
                                message_digest, result_digest>,
                               secret)
@@ -684,7 +684,7 @@ rule (modulo E) AcceptAuthenticatedConfirmation:
   AuthenticatedConfirmationFinalized( $S, E, transcript, confirmation_id,
                                       logical_message_ids, stage, message_digest, result_digest,
                                       sign(<'authenticated-confirmation',
-                                            'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                            '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                             E, $S, transcript, confirmation_id, logical_message_ids, stage,
                                             message_digest, result_digest>,
                                            secret),
@@ -699,7 +699,7 @@ rule (modulo E) ClassifyWithinResourceBounds:
    [ Fr( ~input ) ]
   --[
   InputClassifiedWithinBounds( ~input,
-                               'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc'
+                               '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5'
   )
   ]->
    [ WithinResourceBounds( ~input ), Out( ~input ) ]
@@ -710,7 +710,7 @@ rule (modulo E) AcceptWithinResourceBounds:
    [ WithinResourceBounds( input ), In( input ) ]
   --[
   ResourceBoundsValidated( input,
-                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc'
+                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5'
   ),
   ParserAccepted( input ), ParserStateCommitted( input )
   ]->
@@ -722,7 +722,7 @@ rule (modulo E) ClassifyOverResourceBounds:
    [ Fr( ~input ) ]
   --[
   InputClassifiedOverBounds( ~input,
-                             'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc'
+                             '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5'
   )
   ]->
    [ OverResourceBounds( ~input ), Out( ~input ) ]
@@ -733,7 +733,7 @@ rule (modulo E) RejectOverResourceBounds:
    [ OverResourceBounds( input ), In( input ) ]
   --[
   ResourceLimitRejected( input,
-                         'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc'
+                         '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5'
   )
   ]->
    [ ]
@@ -757,14 +757,14 @@ solve( InitiatorReady( $I, $R, pair, prekey_pub ) ▶₀ #i )
   solve( ResponderReady( $R, $I, ~pair, prekey_pub ) ▶₀ #r )
     case ProvisionPair
     solve( HandshakeOffer( $I, $R, ~pair,
-                           h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                              'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                           h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                              'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                               '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                               $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                            ideal_hybrid(~classical_component, ~pq_component, $I, $R,
                                         h(<
-                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                           'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                           'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                            '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                            $I, $R, ~pair, h(~prekey), h(~classical_component),
                                            h(~pq_component)>)),
@@ -823,57 +823,57 @@ solve( !AuthorityGenesisVerification( user_ref, authority_state,
   solve( !EndpointVerification( $E.1, endpoint_secret.1 ) ▶₁ #authority )
     case ProvisionUserAuthority
     solve( AuthorityGenesisEnvelope( h(<'user-authority-genesis',
-                                        'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                        '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                         pk(~management_secret), pk(~recovery_secret)>),
                                      h(<'user-authority-state',
-                                        'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                        '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                         h(<'user-authority-genesis',
-                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                            pk(~management_secret), pk(~recovery_secret)>),
                                         '0', pk(~management_secret), pk(~recovery_secret), $E,
                                         h(<'endpoint-state',
-                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                            $E, pk(~endpoint_secret)>)
                                        >),
                                      pk(~management_secret), pk(~recovery_secret), $E.1, endpoint_state,
                                      pk(~endpoint_secret.1),
                                      sign(<'endpoint-possession',
-                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                            h(<'user-authority-genesis',
-                                              'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                              '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                               pk(~management_secret), pk(~recovery_secret)>),
                                            '0', $E.1, endpoint_state>,
                                           ~endpoint_secret.1),
                                      sign(<'user-authority-genesis-management',
-                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                            h(<'user-authority-genesis',
-                                              'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                              '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                               pk(~management_secret), pk(~recovery_secret)>),
                                            h(<'user-authority-state',
-                                              'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                              '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                               h(<'user-authority-genesis',
-                                                 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                 '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                  pk(~management_secret), pk(~recovery_secret)>),
                                               '0', pk(~management_secret), pk(~recovery_secret), $E,
                                               h(<'endpoint-state',
-                                                 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                 '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                  $E, pk(~endpoint_secret)>)
                                              >)
                                           >,
                                           ~management_secret),
                                      sign(<'user-authority-genesis-recovery',
-                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                            h(<'user-authority-genesis',
-                                              'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                              '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                               pk(~management_secret), pk(~recovery_secret)>),
                                            h(<'user-authority-state',
-                                              'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                              '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                               h(<'user-authority-genesis',
-                                                 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                 '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                  pk(~management_secret), pk(~recovery_secret)>),
                                               '0', pk(~management_secret), pk(~recovery_secret), $E,
                                               h(<'endpoint-state',
-                                                 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                 '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                  $E, pk(~endpoint_secret)>)
                                              >)
                                           >,
@@ -883,7 +883,7 @@ solve( !AuthorityGenesisVerification( user_ref, authority_state,
       solve( !IdentityVerification( $E.1, secret ) ▶₀ #route )
         case ProvisionPair_case_1
         solve( !KU( sign(<'route-migration',
-                          'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                          '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                           $E.1, P, old_route, new_route, route_digest>,
                          ~identity_secret_i)
                ) @ #vk.12 )
@@ -895,7 +895,7 @@ solve( !AuthorityGenesisVerification( user_ref, authority_state,
               solve( !KU( pk(~identity_secret_i) ) @ #vk.11 )
                 case AuthorizeRouteMigration
                 solve( !KU( h(<
-                               'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                               '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                $E.1, $P, ~old_route, ~new_route>)
                        ) @ #vk.12 )
                   case AuthorizeRouteMigration
@@ -947,57 +947,57 @@ solve( !AuthorityGenesisVerification( user_ref, authority_state,
   solve( !EndpointVerification( $E.1, endpoint_secret.1 ) ▶₁ #possession )
     case ProvisionUserAuthority
     solve( AuthorityGenesisEnvelope( h(<'user-authority-genesis',
-                                        'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                        '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                         pk(~management_secret), pk(~recovery_secret)>),
                                      h(<'user-authority-state',
-                                        'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                        '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                         h(<'user-authority-genesis',
-                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                            pk(~management_secret), pk(~recovery_secret)>),
                                         '0', pk(~management_secret), pk(~recovery_secret), $E,
                                         h(<'endpoint-state',
-                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                            $E, pk(~endpoint_secret)>)
                                        >),
                                      pk(~management_secret), pk(~recovery_secret), $E.1, endpoint_state,
                                      pk(~endpoint_secret.1),
                                      sign(<'endpoint-possession',
-                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                            h(<'user-authority-genesis',
-                                              'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                              '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                               pk(~management_secret), pk(~recovery_secret)>),
                                            '0', $E.1, endpoint_state>,
                                           ~endpoint_secret.1),
                                      sign(<'user-authority-genesis-management',
-                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                            h(<'user-authority-genesis',
-                                              'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                              '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                               pk(~management_secret), pk(~recovery_secret)>),
                                            h(<'user-authority-state',
-                                              'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                              '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                               h(<'user-authority-genesis',
-                                                 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                 '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                  pk(~management_secret), pk(~recovery_secret)>),
                                               '0', pk(~management_secret), pk(~recovery_secret), $E,
                                               h(<'endpoint-state',
-                                                 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                 '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                  $E, pk(~endpoint_secret)>)
                                              >)
                                           >,
                                           ~management_secret),
                                      sign(<'user-authority-genesis-recovery',
-                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                            h(<'user-authority-genesis',
-                                              'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                              '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                               pk(~management_secret), pk(~recovery_secret)>),
                                            h(<'user-authority-state',
-                                              'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                              '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                               h(<'user-authority-genesis',
-                                                 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                 '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                  pk(~management_secret), pk(~recovery_secret)>),
                                               '0', pk(~management_secret), pk(~recovery_secret), $E,
                                               h(<'endpoint-state',
-                                                 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                 '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                  $E, pk(~endpoint_secret)>)
                                              >)
                                           >,
@@ -1005,45 +1005,45 @@ solve( !AuthorityGenesisVerification( user_ref, authority_state,
            ) ▶₂ #possession )
       case ProvisionUserAuthority
       solve( AuthorityTransitionAccepted( h(<'user-authority-genesis',
-                                             'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                             '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                              pk(~management_secret), pk(~recovery_secret)>),
                                           predecessor, management_successor, 'management', management_public
              ) @ #management )
         case AcceptManagementTransition
         solve( !ManagementAuthority( h(<'user-authority-genesis',
-                                        'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                        '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                         pk(~management_secret), pk(~recovery_secret)>),
                                      predecessor, management_secret.1
                ) ▶₀ #management )
           case ProvisionUserAuthority
           solve( ManagementTransitionEnvelope( h(<'user-authority-genesis',
-                                                  'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                  '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                   pk(~management_secret), pk(~recovery_secret)>),
                                                h(<'user-authority-state',
-                                                  'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                  '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                   h(<'user-authority-genesis',
-                                                     'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                     '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                      pk(~management_secret), pk(~recovery_secret)>),
                                                   '0', pk(~management_secret), pk(~recovery_secret), $E,
                                                   h(<'endpoint-state',
-                                                     'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                     '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                      $E, pk(~endpoint_secret)>)
                                                  >),
                                                management_successor, pk(~management_secret),
                                                sign(<'user-authority-management-transition',
-                                                     'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                     '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                      h(<'user-authority-genesis',
-                                                        'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                        '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                         pk(~management_secret), pk(~recovery_secret)>),
                                                      h(<'user-authority-state',
-                                                        'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                        '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                         h(<'user-authority-genesis',
-                                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                            pk(~management_secret), pk(~recovery_secret)>),
                                                         '0', pk(~management_secret), pk(~recovery_secret),
                                                         $E,
                                                         h(<'endpoint-state',
-                                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                            $E, pk(~endpoint_secret)>)
                                                        >),
                                                      management_successor>,
@@ -1051,66 +1051,66 @@ solve( !AuthorityGenesisVerification( user_ref, authority_state,
                  ) ▶₁ #management )
             case AuthorizeManagementTransition
             solve( AuthorityTransitionAccepted( h(<'user-authority-genesis',
-                                                   'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                   '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                    pk(~management_secret), pk(~recovery_secret)>),
                                                 h(<'user-authority-state',
-                                                   'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                   '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                    h(<'user-authority-genesis',
-                                                      'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                      '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                       pk(~management_secret), pk(~recovery_secret)>),
                                                    '0', pk(~management_secret), pk(~recovery_secret), $E,
                                                    h(<'endpoint-state',
-                                                      'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                      '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                       $E, pk(~endpoint_secret)>)
                                                   >),
                                                 recovery_successor, 'recovery', recovery_public
                    ) @ #recovery )
               case AcceptRecoveryTransition
               solve( !RecoveryAuthority( h(<'user-authority-genesis',
-                                            'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                            '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                             pk(~management_secret), pk(~recovery_secret)>),
                                          h(<'user-authority-state',
-                                            'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                            '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                             h(<'user-authority-genesis',
-                                               'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                               '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                pk(~management_secret), pk(~recovery_secret)>),
                                             '0', pk(~management_secret), pk(~recovery_secret), $E,
                                             h(<'endpoint-state',
-                                               'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                               '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                $E, pk(~endpoint_secret)>)
                                            >),
                                          recovery_secret.1
                      ) ▶₀ #recovery )
                 case ProvisionUserAuthority
                 solve( RecoveryTransitionEnvelope( h(<'user-authority-genesis',
-                                                      'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                      '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                       pk(~management_secret), pk(~recovery_secret)>),
                                                    h(<'user-authority-state',
-                                                      'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                      '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                       h(<'user-authority-genesis',
-                                                         'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                         '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                          pk(~management_secret), pk(~recovery_secret)>),
                                                       '0', pk(~management_secret), pk(~recovery_secret), $E,
                                                       h(<'endpoint-state',
-                                                         'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                         '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                          $E, pk(~endpoint_secret)>)
                                                      >),
                                                    recovery_successor, pk(~recovery_secret),
                                                    sign(<'user-authority-recovery-transition',
-                                                         'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                         '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                          h(<'user-authority-genesis',
-                                                            'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                            '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                             pk(~management_secret), pk(~recovery_secret)>),
                                                          h(<'user-authority-state',
-                                                            'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                            '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                             h(<'user-authority-genesis',
-                                                               'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                               '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                                pk(~management_secret), pk(~recovery_secret)
                                                               >),
                                                             '0', pk(~management_secret),
                                                             pk(~recovery_secret), $E,
                                                             h(<'endpoint-state',
-                                                               'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                               '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                                $E, pk(~endpoint_secret)>)
                                                            >),
                                                          recovery_successor>,
@@ -1178,14 +1178,14 @@ simplify
 solve( ChainState( $S, $R, td, direction, n, chain ) ▶₀ #send )
   case InitiatorAccept
   solve( ChainState( $R, $S,
-                     h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                        'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                     h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                        'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                         '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $S,
                         $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                      'i2r', ~coordinate,
                      ideal_hybrid(~classical_component, ~pq_component, $S, $R,
-                                  h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                     'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                  h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                     'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                      '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $S,
                                      $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>))
          ) ▶₀ #accept )
@@ -1193,18 +1193,18 @@ solve( ChainState( $S, $R, td, direction, n, chain ) ▶₀ #send )
     solve( !IdentityVerification( $R, secret ) ▶₀ #finality )
       case ProvisionPair_case_1
       solve( ConfirmationEnvelope( $R, $S,
-                                   h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                      'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                   h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                      'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                       '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $S,
                                       $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                                    confirmation_id, logical_message_ids, stage, message_digest,
                                    result_digest,
                                    sign(<'authenticated-confirmation',
-                                         'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                         '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                          $R, $S,
                                          h(<
-                                            'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                            'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                            '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                            'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                             '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                             $S, $R, ~pair, h(~prekey), h(~classical_component),
                                             h(~pq_component)>),
@@ -1214,14 +1214,14 @@ solve( ChainState( $S, $R, td, direction, n, chain ) ▶₀ #send )
              ) ▶₁ #finality )
         case IssueAuthenticatedConfirmation
         solve( !KU( senc(<~message, ~sender_metadata,
-                          h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                             'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                          h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                             'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                              '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $S,
                              $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                           'i2r', ~coordinate>,
                          ideal_hybrid(~classical_component, ~pq_component, $S, $R,
-                                      h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                         'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                      h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                         'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                          '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                          $S, $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)
                                         >)))
@@ -1239,14 +1239,14 @@ lemma executable_resource_bounds:
   "∃ accepted rejected #accept #reject.
     (ParserAccepted( accepted ) @ #accept) ∧
     (ResourceLimitRejected( rejected,
-                            'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc'
+                            '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5'
      ) @ #reject)"
 /*
 guarded formula characterizing all satisfying traces:
 "∃ accepted rejected #accept #reject.
   (ParserAccepted( accepted ) @ #accept) ∧
   (ResourceLimitRejected( rejected,
-                          'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc'
+                          '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5'
    ) @ #reject)"
 */
 simplify
@@ -1297,15 +1297,15 @@ simplify
 solve( (∀ #c.
          (ClassicalComponentCompromise( $I, R,
                                         h(<
-                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                           'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                           'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                            '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                            $I, R, pair, prekey_pub, h(~classical_component), h(~pq_component)
                                           >),
                                         ideal_hybrid(~classical_component, ~pq_component, $I, R,
                                                      h(<
-                                                        'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                                        'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                                        '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                                        'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                                         '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                                         $I, R, pair, prekey_pub, h(~classical_component),
                                                         h(~pq_component)>))
@@ -1315,15 +1315,15 @@ solve( (∀ #c.
        (∀ #q.
          (PostQuantumComponentCompromise( $I, R,
                                           h(<
-                                             'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                             'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                             '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                             'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                              '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                              $I, R, pair, prekey_pub, h(~classical_component),
                                              h(~pq_component)>),
                                           ideal_hybrid(~classical_component, ~pq_component, $I, R,
                                                        h(<
-                                                          'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                                          'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                                          '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                                          'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                                           '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                                           $I, R, pair, prekey_pub, h(~classical_component),
                                                           h(~pq_component)>))
@@ -1334,8 +1334,8 @@ solve( (∀ #c.
   solve( InitiatorReady( $I, R, pair, prekey_pub ) ▶₀ #established )
     case ProvisionPair
     solve( !KU( ideal_hybrid(~classical_component, ~pq_component, $I, $R,
-                             h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                             h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                 '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                                 $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>))
            ) @ #vk )
@@ -1363,8 +1363,8 @@ next
   solve( InitiatorReady( $I, R, pair, prekey_pub ) ▶₀ #established )
     case ProvisionPair
     solve( !KU( ideal_hybrid(~classical_component, ~pq_component, $I, $R,
-                             h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                             h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                 '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                                 $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>))
            ) @ #vk )
@@ -1486,13 +1486,13 @@ simplify
 solve( InitiatorPending( $I, R, pair, td, root, coordinate ) ▶₀ #accept )
   case InitiatorFirstPacket
   solve( SessionAccept( $I, $R, ~pair,
-                        h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                           'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                        h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                           'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                            '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                            $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                         ideal_hybrid(~classical_component, ~pq_component, $I, $R,
-                                     h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                        'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                     h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                        'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                         '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                         $I, $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)
                                        >)),
@@ -1536,15 +1536,15 @@ simplify
 solve( (∀ #c.
          (ClassicalComponentCompromise( $I, R,
                                         h(<
-                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                           'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                           'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                            '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                            $I, R, pair, prekey_pub, h(~classical_component), h(~pq_component)
                                           >),
                                         ideal_hybrid(~classical_component, ~pq_component, $I, R,
                                                      h(<
-                                                        'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                                        'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                                        '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                                        'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                                         '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                                         $I, R, pair, prekey_pub, h(~classical_component),
                                                         h(~pq_component)>))
@@ -1554,15 +1554,15 @@ solve( (∀ #c.
        (∀ #q.
          (PostQuantumComponentCompromise( $I, R,
                                           h(<
-                                             'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                             'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                             '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                             'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                              '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                              $I, R, pair, prekey_pub, h(~classical_component),
                                              h(~pq_component)>),
                                           ideal_hybrid(~classical_component, ~pq_component, $I, R,
                                                        h(<
-                                                          'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                                          'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                                          '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                                          'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                                           '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                                           $I, R, pair, prekey_pub, h(~classical_component),
                                                           h(~pq_component)>))
@@ -1573,8 +1573,8 @@ solve( (∀ #c.
   solve( InitiatorReady( $I, R, pair, prekey_pub ) ▶₀ #established )
     case ProvisionPair
     solve( !KU( ideal_hybrid(~classical_component, ~pq_component, $I, $R,
-                             h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                             h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                 '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                                 $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>))
            ) @ #vk )
@@ -1602,8 +1602,8 @@ next
   solve( InitiatorReady( $I, R, pair, prekey_pub ) ▶₀ #established )
     case ProvisionPair
     solve( !KU( ideal_hybrid(~classical_component, ~pq_component, $I, $R,
-                             h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                             h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                 '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                                 $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>))
            ) @ #vk )
@@ -1636,14 +1636,14 @@ lemma SEC_006_protocol_line_content_binding:
   "∀ line #i.
     (LineAuthenticated( line ) @ #i) ⇒
     (line =
-     'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08')"
+     'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18')"
 /*
 guarded formula characterizing all counter-examples:
 "∃ line #i.
   (LineAuthenticated( line ) @ #i)
  ∧
   ¬(line =
-    'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08')"
+    'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18')"
 */
 simplify
 by contradiction /* from formulas */
@@ -1709,15 +1709,15 @@ simplify
 solve( (∀ #c.
          (ClassicalComponentCompromise( $I.1, R2,
                                         h(<
-                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                           'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                           'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                            '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                            $I.1, R2, pair.1, prekey_pub.1, h(~classical_component.1),
                                            h(~pq_component.1)>),
                                         ideal_hybrid(~classical_component.1, ~pq_component.1, $I.1, R2,
                                                      h(<
-                                                        'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                                        'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                                        '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                                        'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                                         '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                                         $I.1, R2, pair.1, prekey_pub.1,
                                                         h(~classical_component.1), h(~pq_component.1)>))
@@ -1727,15 +1727,15 @@ solve( (∀ #c.
        (∀ #q.
          (PostQuantumComponentCompromise( $I.1, R2,
                                           h(<
-                                             'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                             'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                             '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                             'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                              '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                              $I.1, R2, pair.1, prekey_pub.1, h(~classical_component.1),
                                              h(~pq_component.1)>),
                                           ideal_hybrid(~classical_component.1, ~pq_component.1, $I.1, R2,
                                                        h(<
-                                                          'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                                          'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                                          '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                                          'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                                           '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                                           $I.1, R2, pair.1, prekey_pub.1,
                                                           h(~classical_component.1), h(~pq_component.1)>))
@@ -1748,14 +1748,14 @@ solve( (∀ #c.
     solve( InitiatorReady( $I.1, R2, pair.1, prekey_pub ) ▶₀ #e2 )
       case ProvisionPair
       solve( !Established( $I, $R,
-                           h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                              'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                           h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                              'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                               '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                               $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                            ideal_hybrid(~classical_component, ~pq_component, $I, $R,
                                         h(<
-                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                           'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                           'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                            '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                            $I, $R, ~pair, h(~prekey), h(~classical_component),
                                            h(~pq_component)>))
@@ -1763,8 +1763,8 @@ solve( (∀ #c.
         case InitiatorAccept
         solve( !KU( ideal_hybrid(~classical_component.1, ~pq_component.1, $I.1,
                                  $R.1,
-                                 h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                    'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                 h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                    'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                     '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                     $I.1, $R.1, ~pair.1, h(~prekey.1), h(~classical_component.1),
                                     h(~pq_component.1)>))
@@ -1791,8 +1791,8 @@ solve( (∀ #c.
         case ResponderAccept
         solve( !KU( ideal_hybrid(~classical_component.1, ~pq_component.1, $I.1,
                                  $R,
-                                 h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                    'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                 h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                    'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                     '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                     $I.1, $R, ~pair.1, h(~prekey.1), h(~classical_component.1),
                                     h(~pq_component.1)>))
@@ -1825,14 +1825,14 @@ next
     solve( InitiatorReady( $I.1, R2, pair.1, prekey_pub ) ▶₀ #e2 )
       case ProvisionPair
       solve( !Established( $I, $R,
-                           h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                              'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                           h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                              'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                               '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                               $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                            ideal_hybrid(~classical_component, ~pq_component, $I, $R,
                                         h(<
-                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                           'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                           'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                            '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                            $I, $R, ~pair, h(~prekey), h(~classical_component),
                                            h(~pq_component)>))
@@ -1840,8 +1840,8 @@ next
         case InitiatorAccept
         solve( !KU( ideal_hybrid(~classical_component.1, ~pq_component.1, $I.1,
                                  $R.1,
-                                 h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                    'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                 h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                    'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                     '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                     $I.1, $R.1, ~pair.1, h(~prekey.1), h(~classical_component.1),
                                     h(~pq_component.1)>))
@@ -1871,8 +1871,8 @@ next
         case ResponderAccept
         solve( !KU( ideal_hybrid(~classical_component.1, ~pq_component.1, $I.1,
                                  $R,
-                                 h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                    'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                 h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                    'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                     '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                     $I.1, $R, ~pair.1, h(~prekey.1), h(~classical_component.1),
                                     h(~pq_component.1)>))
@@ -1949,8 +1949,8 @@ solve( (∀ #c.
     solve( HandshakeOffer( $I, $R, ~pair, td, root, coordinate ) ▶₁ #accept )
       case InitiatorFirstPacket
       solve( !KU( ideal_hybrid(~classical_component, ~pq_component, $I, $R,
-                               h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                  'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                               h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                  'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                   '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                                   $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>))
              ) @ #vk )
@@ -1981,8 +1981,8 @@ next
     solve( HandshakeOffer( $I, $R, ~pair, td, root, coordinate ) ▶₁ #accept )
       case InitiatorFirstPacket
       solve( !KU( ideal_hybrid(~classical_component, ~pq_component, $I, $R,
-                               h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                  'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                               h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                  'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                   '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                                   $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>))
              ) @ #vk )
@@ -2049,8 +2049,8 @@ solve( (∀ I R #c.
   solve( RatchetInitial( $E, P, td, old ) ▶₀ #advance )
     case InitiatorAccept
     solve( !KU( ideal_hybrid(~classical_component, ~pq_component, $E, $R,
-                             h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                             h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                 '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $E,
                                 $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>))
            ) @ #vk )
@@ -2072,8 +2072,8 @@ solve( (∀ I R #c.
   next
     case ResponderAccept
     solve( !KU( ideal_hybrid(~classical_component, ~pq_component, $I, $E,
-                             h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                             h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                 '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                                 $E, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>))
            ) @ #vk )
@@ -2098,8 +2098,8 @@ next
   solve( RatchetInitial( $E, P, td, old ) ▶₀ #advance )
     case InitiatorAccept
     solve( !KU( ideal_hybrid(~classical_component, ~pq_component, $E, $R,
-                             h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                             h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                 '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $E,
                                 $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>))
            ) @ #vk )
@@ -2124,8 +2124,8 @@ next
   next
     case ResponderAccept
     solve( !KU( ideal_hybrid(~classical_component, ~pq_component, $I, $E,
-                             h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                             h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                 '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                                 $E, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>))
            ) @ #vk )
@@ -2170,8 +2170,8 @@ solve( RatchetExposed( $E, P, td, old ) ▶₀ #recover )
   solve( !KU( ratchet_step(ideal_hybrid(~classical_component,
                                         ~pq_component, $I, $E,
                                         h(<
-                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                           'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                           'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                            '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                            $I, $E, ~pair, h(~prekey), h(~classical_component),
                                            h(~pq_component)>)),
@@ -2188,8 +2188,8 @@ next
   solve( !KU( ratchet_step(ideal_hybrid(~classical_component,
                                         ~pq_component, $E, $R,
                                         h(<
-                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                           'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                           'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                            '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                            $E, $R, ~pair, h(~prekey), h(~classical_component),
                                            h(~pq_component)>)),
@@ -2223,8 +2223,8 @@ solve( (#i < #j)  ∥ (#j < #i) )
   solve( ChainState( $R, S, td, direction, n, c1 ) ▶₀ #i )
     case InitiatorAccept
     solve( ChainState( $R, $R.1,
-                       h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                          'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                       h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                          'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                           '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $R,
                           $R.1, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                        'i2r', ~coordinate, c2
@@ -2234,14 +2234,14 @@ solve( (#i < #j)  ∥ (#j < #i) )
     next
       case ResponderAccept
       solve( !KU( senc(<m1, sender_metadata,
-                        h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                           'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                        h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                           'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                            '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $R,
                            $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                         'i2r', ~coordinate>,
                        ideal_hybrid(~classical_component, ~pq_component, $R, $R,
-                                    h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                       'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                    h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                       'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                        '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                        $R, $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)
                                       >)))
@@ -2253,22 +2253,22 @@ solve( (#i < #j)  ∥ (#j < #i) )
   next
     case ResponderAccept
     solve( ChainState( $R, $I,
-                       h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                          'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                       h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                          'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                           '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                           $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                        'i2r', ~coordinate, c2
            ) ▶₀ #j )
       case InitiatorAccept
       solve( !KU( senc(<m1, sender_metadata,
-                        h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                           'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                        h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                           'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                            '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                            $I, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                         'i2r', ~coordinate>,
                        ideal_hybrid(~classical_component, ~pq_component, $I, $I,
-                                    h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                       'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                    h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                       'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                        '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                        $I, $I, ~pair, h(~prekey), h(~classical_component), h(~pq_component)
                                       >)))
@@ -2286,8 +2286,8 @@ next
   solve( ChainState( $R, S, td, direction, n, c1 ) ▶₀ #i )
     case InitiatorAccept
     solve( ChainState( $R, $R.1,
-                       h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                          'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                       h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                          'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                           '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $R,
                           $R.1, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                        'i2r', ~coordinate, c2
@@ -2297,14 +2297,14 @@ next
     next
       case ResponderAccept
       solve( !KU( senc(<m1, sender_metadata,
-                        h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                           'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                        h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                           'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                            '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $R,
                            $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                         'i2r', ~coordinate>,
                        ideal_hybrid(~classical_component, ~pq_component, $R, $R,
-                                    h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                       'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                    h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                       'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                        '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                        $R, $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)
                                       >)))
@@ -2316,22 +2316,22 @@ next
   next
     case ResponderAccept
     solve( ChainState( $R, $I,
-                       h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                          'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                       h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                          'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                           '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                           $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                        'i2r', ~coordinate, c2
            ) ▶₀ #j )
       case InitiatorAccept
       solve( !KU( senc(<m1, sender_metadata,
-                        h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                           'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                        h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                           'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                            '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                            $I, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                         'i2r', ~coordinate>,
                        ideal_hybrid(~classical_component, ~pq_component, $I, $I,
-                                    h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                       'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                    h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                       'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                        '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                        $I, $I, ~pair, h(~prekey), h(~classical_component), h(~pq_component)
                                       >)))
@@ -2366,8 +2366,8 @@ solve( (#i < #j)  ∥ (#j < #i) )
   solve( ChainState( $R, S, td, direction, n, chain ) ▶₀ #i )
     case InitiatorAccept
     solve( ChainState( $R, S,
-                       h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                          'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                       h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                          'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                           '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $R,
                           $R.1, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                        'i2r', ~coordinate, chain
@@ -2377,14 +2377,14 @@ solve( (#i < #j)  ∥ (#j < #i) )
     next
       case ResponderAccept
       solve( !KU( senc(<message, sender_metadata,
-                        h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                           'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                        h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                           'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                            '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $R,
                            $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                         'i2r', ~coordinate>,
                        ideal_hybrid(~classical_component, ~pq_component, $R, $R,
-                                    h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                       'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                    h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                       'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                        '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                        $R, $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)
                                       >)))
@@ -2396,22 +2396,22 @@ solve( (#i < #j)  ∥ (#j < #i) )
   next
     case ResponderAccept
     solve( ChainState( $R, S,
-                       h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                          'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                       h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                          'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                           '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                           $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                        'i2r', ~coordinate, chain
            ) ▶₀ #j )
       case InitiatorAccept
       solve( !KU( senc(<message, sender_metadata,
-                        h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                           'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                        h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                           'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                            '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                            $I, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                         'i2r', ~coordinate>,
                        ideal_hybrid(~classical_component, ~pq_component, $I, $I,
-                                    h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                       'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                    h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                       'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                        '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                        $I, $I, ~pair, h(~prekey), h(~classical_component), h(~pq_component)
                                       >)))
@@ -2429,8 +2429,8 @@ next
   solve( ChainState( $R, S, td, direction, n, chain ) ▶₀ #i )
     case InitiatorAccept
     solve( ChainState( $R, S,
-                       h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                          'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                       h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                          'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                           '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $R,
                           $R.1, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                        'i2r', ~coordinate, chain
@@ -2440,14 +2440,14 @@ next
     next
       case ResponderAccept
       solve( !KU( senc(<message, sender_metadata,
-                        h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                           'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                        h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                           'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                            '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $R,
                            $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                         'i2r', ~coordinate>,
                        ideal_hybrid(~classical_component, ~pq_component, $R, $R,
-                                    h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                       'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                    h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                       'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                        '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                        $R, $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)
                                       >)))
@@ -2459,22 +2459,22 @@ next
   next
     case ResponderAccept
     solve( ChainState( $R, S,
-                       h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                          'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                       h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                          'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                           '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                           $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                        'i2r', ~coordinate, chain
            ) ▶₀ #j )
       case InitiatorAccept
       solve( !KU( senc(<message, sender_metadata,
-                        h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                           'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                        h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                           'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                            '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                            $I, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                         'i2r', ~coordinate>,
                        ideal_hybrid(~classical_component, ~pq_component, $I, $I,
-                                    h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                       'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                    h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                       'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                        '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17',
                                        $I, $I, ~pair, h(~prekey), h(~classical_component), h(~pq_component)
                                       >)))
@@ -2551,7 +2551,7 @@ simplify
 solve( !IdentityVerification( $E, secret ) ▶₀ #accept )
   case ProvisionPair_case_1
   solve( !KU( sign(<'route-migration',
-                    'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', $E,
+                    '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', $E,
                     P, old_route, new_route, route_digest>,
                    ~identity_secret_i)
          ) @ #vk.12 )
@@ -2567,7 +2567,7 @@ solve( !IdentityVerification( $E, secret ) ▶₀ #accept )
 next
   case ProvisionPair_case_2
   solve( !KU( sign(<'route-migration',
-                    'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', $E,
+                    '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', $E,
                     P, old_route, new_route, route_digest>,
                    ~identity_secret_r)
          ) @ #vk.12 )
@@ -2677,32 +2677,32 @@ solve( (¬(kind = 'management'))  ∥
              ) ▶₀ #accept )
         case ProvisionUserAuthority
         solve( RecoveryTransitionEnvelope( h(<'user-authority-genesis',
-                                              'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                              '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                               pk(~management_secret), pk(~recovery_secret)>),
                                            h(<'user-authority-state',
-                                              'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                              '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                               h(<'user-authority-genesis',
-                                                 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                 '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                  pk(~management_secret), pk(~recovery_secret)>),
                                               '0', pk(~management_secret), pk(~recovery_secret), $E,
                                               h(<'endpoint-state',
-                                                 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                 '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                  $E, pk(~endpoint_secret)>)
                                              >),
                                            successor, pk(~recovery_secret),
                                            sign(<'user-authority-recovery-transition',
-                                                 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                 '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                  h(<'user-authority-genesis',
-                                                    'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                    '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                     pk(~management_secret), pk(~recovery_secret)>),
                                                  h(<'user-authority-state',
-                                                    'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                    '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                     h(<'user-authority-genesis',
-                                                       'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                       '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                        pk(~management_secret), pk(~recovery_secret)>),
                                                     '0', pk(~management_secret), pk(~recovery_secret), $E,
                                                     h(<'endpoint-state',
-                                                       'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                       '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                        $E, pk(~endpoint_secret)>)
                                                    >),
                                                  successor>,
@@ -2735,32 +2735,32 @@ next
              ) ▶₀ #accept )
         case ProvisionUserAuthority
         solve( ManagementTransitionEnvelope( h(<'user-authority-genesis',
-                                                'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                 pk(~management_secret), pk(~recovery_secret)>),
                                              h(<'user-authority-state',
-                                                'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                 h(<'user-authority-genesis',
-                                                   'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                   '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                    pk(~management_secret), pk(~recovery_secret)>),
                                                 '0', pk(~management_secret), pk(~recovery_secret), $E,
                                                 h(<'endpoint-state',
-                                                   'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                   '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                    $E, pk(~endpoint_secret)>)
                                                >),
                                              successor, pk(~management_secret),
                                              sign(<'user-authority-management-transition',
-                                                   'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                   '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                    h(<'user-authority-genesis',
-                                                      'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                      '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                       pk(~management_secret), pk(~recovery_secret)>),
                                                    h(<'user-authority-state',
-                                                      'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                      '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                       h(<'user-authority-genesis',
-                                                         'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                         '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                          pk(~management_secret), pk(~recovery_secret)>),
                                                       '0', pk(~management_secret), pk(~recovery_secret), $E,
                                                       h(<'endpoint-state',
-                                                         'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                         '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                          $E, pk(~endpoint_secret)>)
                                                      >),
                                                    successor>,
@@ -2784,32 +2784,32 @@ next
              ) ▶₀ #accept )
         case ProvisionUserAuthority
         solve( ManagementTransitionEnvelope( h(<'user-authority-genesis',
-                                                'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                 pk(~management_secret), pk(~recovery_secret)>),
                                              h(<'user-authority-state',
-                                                'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                 h(<'user-authority-genesis',
-                                                   'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                   '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                    pk(~management_secret), pk(~recovery_secret)>),
                                                 '0', pk(~management_secret), pk(~recovery_secret), $E,
                                                 h(<'endpoint-state',
-                                                   'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                   '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                    $E, pk(~endpoint_secret)>)
                                                >),
                                              successor, pk(~management_secret),
                                              sign(<'user-authority-management-transition',
-                                                   'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                   '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                    h(<'user-authority-genesis',
-                                                      'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                      '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                       pk(~management_secret), pk(~recovery_secret)>),
                                                    h(<'user-authority-state',
-                                                      'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                      '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                       h(<'user-authority-genesis',
-                                                         'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                         '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                          pk(~management_secret), pk(~recovery_secret)>),
                                                       '0', pk(~management_secret), pk(~recovery_secret), $E,
                                                       h(<'endpoint-state',
-                                                         'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                         '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                          $E, pk(~endpoint_secret)>)
                                                      >),
                                                    successor>,
@@ -2825,32 +2825,32 @@ next
              ) ▶₀ #accept )
         case ProvisionUserAuthority
         solve( RecoveryTransitionEnvelope( h(<'user-authority-genesis',
-                                              'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                              '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                               pk(~management_secret), pk(~recovery_secret)>),
                                            h(<'user-authority-state',
-                                              'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                              '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                               h(<'user-authority-genesis',
-                                                 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                 '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                  pk(~management_secret), pk(~recovery_secret)>),
                                               '0', pk(~management_secret), pk(~recovery_secret), $E,
                                               h(<'endpoint-state',
-                                                 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                 '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                  $E, pk(~endpoint_secret)>)
                                              >),
                                            successor, pk(~recovery_secret),
                                            sign(<'user-authority-recovery-transition',
-                                                 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                 '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                  h(<'user-authority-genesis',
-                                                    'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                    '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                     pk(~management_secret), pk(~recovery_secret)>),
                                                  h(<'user-authority-state',
-                                                    'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                    '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                     h(<'user-authority-genesis',
-                                                       'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                       '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                        pk(~management_secret), pk(~recovery_secret)>),
                                                     '0', pk(~management_secret), pk(~recovery_secret), $E,
                                                     h(<'endpoint-state',
-                                                       'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                       '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                        $E, pk(~endpoint_secret)>)
                                                    >),
                                                  successor>,
@@ -2904,57 +2904,57 @@ solve( !AuthorityGenesisVerification( user_ref, authority_state,
   solve( !EndpointVerification( $E.1, endpoint_secret.1 ) ▶₁ #accept )
     case ProvisionUserAuthority
     solve( AuthorityGenesisEnvelope( h(<'user-authority-genesis',
-                                        'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                        '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                         pk(~management_secret), pk(~recovery_secret)>),
                                      h(<'user-authority-state',
-                                        'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                        '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                         h(<'user-authority-genesis',
-                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                            pk(~management_secret), pk(~recovery_secret)>),
                                         '0', pk(~management_secret), pk(~recovery_secret), $E,
                                         h(<'endpoint-state',
-                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                            $E, pk(~endpoint_secret)>)
                                        >),
                                      pk(~management_secret), pk(~recovery_secret), $E.1, endpoint_state,
                                      pk(~endpoint_secret.1),
                                      sign(<'endpoint-possession',
-                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                            h(<'user-authority-genesis',
-                                              'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                              '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                               pk(~management_secret), pk(~recovery_secret)>),
                                            '0', $E.1, endpoint_state>,
                                           ~endpoint_secret.1),
                                      sign(<'user-authority-genesis-management',
-                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                            h(<'user-authority-genesis',
-                                              'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                              '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                               pk(~management_secret), pk(~recovery_secret)>),
                                            h(<'user-authority-state',
-                                              'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                              '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                               h(<'user-authority-genesis',
-                                                 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                 '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                  pk(~management_secret), pk(~recovery_secret)>),
                                               '0', pk(~management_secret), pk(~recovery_secret), $E,
                                               h(<'endpoint-state',
-                                                 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                 '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                  $E, pk(~endpoint_secret)>)
                                              >)
                                           >,
                                           ~management_secret),
                                      sign(<'user-authority-genesis-recovery',
-                                           'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                           '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                            h(<'user-authority-genesis',
-                                              'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                              '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                               pk(~management_secret), pk(~recovery_secret)>),
                                            h(<'user-authority-state',
-                                              'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                              '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                               h(<'user-authority-genesis',
-                                                 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                 '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                  pk(~management_secret), pk(~recovery_secret)>),
                                               '0', pk(~management_secret), pk(~recovery_secret), $E,
                                               h(<'endpoint-state',
-                                                 'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
+                                                 '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
                                                  $E, pk(~endpoint_secret)>)
                                              >)
                                           >,
@@ -3030,7 +3030,7 @@ solve( !IdentityVerification( E, secret ) ▶₀ #finality )
   solve( ConfirmationEnvelope( $I, $S, td, confirmation_id,
                                logical_message_ids, stage, message_digest, result_digest,
                                sign(<'authenticated-confirmation',
-                                     'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', $I,
+                                     '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', $I,
                                      $S, td, confirmation_id, logical_message_ids, stage, message_digest,
                                      result_digest>,
                                     ~identity_secret_i)
@@ -3046,7 +3046,7 @@ next
   solve( ConfirmationEnvelope( $R, $S, td, confirmation_id,
                                logical_message_ids, stage, message_digest, result_digest,
                                sign(<'authenticated-confirmation',
-                                     'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc', $R,
+                                     '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5', $R,
                                      $S, td, confirmation_id, logical_message_ids, stage, message_digest,
                                      result_digest>,
                                     ~identity_secret_r)
@@ -3064,11 +3064,11 @@ lemma SEC_020_fail_closed_resource_bounds:
   "(∀ input #accept.
      (ParserAccepted( input ) @ #accept) ⇒
      (ResourceBoundsValidated( input,
-                               'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc'
+                               '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5'
       ) @ #accept)) ∧
    (∀ input #reject.
      (ResourceLimitRejected( input,
-                             'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc'
+                             '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5'
       ) @ #reject) ⇒
      (¬(∃ #commit. ParserStateCommitted( input ) @ #commit)))"
 /*
@@ -3077,11 +3077,11 @@ guarded formula characterizing all counter-examples:
     (ParserAccepted( input ) @ #accept)
    ∧
     ¬(ResourceBoundsValidated( input,
-                               'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc'
+                               '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5'
       ) @ #accept)) ∨
   (∃ input #reject.
     (ResourceLimitRejected( input,
-                            'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc'
+                            '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5'
      ) @ #reject)
    ∧
     ∃ #commit. (ParserStateCommitted( input ) @ #commit)))"
@@ -3095,11 +3095,11 @@ next
            (ParserAccepted( input ) @ #accept)
           ∧
            ¬(ResourceBoundsValidated( input,
-                                      'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc'
+                                      '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5'
              ) @ #accept))  ∥
          (∃ input #reject.
            (ResourceLimitRejected( input,
-                                   'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc'
+                                   '4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5'
             ) @ #reject)
           ∧
            ∃ #commit. (ParserStateCommitted( input ) @ #commit)) )
@@ -3178,14 +3178,14 @@ solve( (∀ I P #c.
   solve( ChainState( $R, S, td, direction, n, chain ) ▶₀ #receive )
     case InitiatorAccept
     solve( !KU( senc(<message, sender_metadata,
-                      h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                         'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                      h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                         'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                          '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $R,
                          $R.1, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                       'i2r', ~coordinate>,
                      ideal_hybrid(~classical_component, ~pq_component, $R, $R.1,
-                                  h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                     'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                  h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                     'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                      '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $R,
                                      $R.1, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>)))
            ) @ #vk )
@@ -3196,8 +3196,8 @@ solve( (∀ I P #c.
       solve( !KU( ~coordinate ) @ #vk.10 )
         case SendRecord
         solve( !KU( ideal_hybrid(~classical_component, ~pq_component, $R, $R.1,
-                                 h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                    'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                 h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                    'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                     '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $R,
                                     $R.1, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>))
                ) @ #vk.3 )
@@ -3224,14 +3224,14 @@ solve( (∀ I P #c.
   next
     case ResponderAccept
     solve( !KU( senc(<message, sender_metadata,
-                      h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                         'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                      h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                         'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                          '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                          $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                       'i2r', ~coordinate>,
                      ideal_hybrid(~classical_component, ~pq_component, $I, $R,
-                                  h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                     'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                  h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                     'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                      '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                                      $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>)))
            ) @ #vk )
@@ -3242,8 +3242,8 @@ solve( (∀ I P #c.
       solve( !KU( ~coordinate ) @ #vk.10 )
         case SendRecord
         solve( !KU( ideal_hybrid(~classical_component, ~pq_component, $I, $R,
-                                 h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                    'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                 h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                    'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                     '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                                     $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>))
                ) @ #vk.3 )
@@ -3273,14 +3273,14 @@ next
   solve( ChainState( $R, S, td, direction, n, chain ) ▶₀ #receive )
     case InitiatorAccept
     solve( !KU( senc(<message, sender_metadata,
-                      h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                         'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                      h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                         'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                          '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $R,
                          $R.1, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                       'i2r', ~coordinate>,
                      ideal_hybrid(~classical_component, ~pq_component, $R, $R.1,
-                                  h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                     'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                  h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                     'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                      '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $R,
                                      $R.1, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>)))
            ) @ #vk )
@@ -3291,8 +3291,8 @@ next
       solve( !KU( ~coordinate ) @ #vk.10 )
         case SendRecord
         solve( !KU( ideal_hybrid(~classical_component, ~pq_component, $R, $R.1,
-                                 h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                    'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                 h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                    'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                     '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $R,
                                     $R.1, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>))
                ) @ #vk.3 )
@@ -3322,14 +3322,14 @@ next
   next
     case ResponderAccept
     solve( !KU( senc(<message, sender_metadata,
-                      h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                         'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                      h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                         'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                          '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                          $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>),
                       'i2r', ~coordinate>,
                      ideal_hybrid(~classical_component, ~pq_component, $I, $R,
-                                  h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                     'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                  h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                     'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                      '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                                      $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>)))
            ) @ #vk )
@@ -3340,8 +3340,8 @@ next
       solve( !KU( ~coordinate ) @ #vk.10 )
         case SendRecord
         solve( !KU( ideal_hybrid(~classical_component, ~pq_component, $I, $R,
-                                 h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                    'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                                 h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                    'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                     '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                                     $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>))
                ) @ #vk.3 )
@@ -3416,8 +3416,8 @@ solve( (∀ I P #c.
     solve( !KU( ~message ) @ #vk )
       case SendRecord
       solve( !KU( ideal_hybrid(~classical_component, ~pq_component, $S, $R,
-                               h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                  'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                               h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                  'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                   '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $S,
                                   $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>))
              ) @ #vk.1 )
@@ -3445,8 +3445,8 @@ solve( (∀ I P #c.
     solve( !KU( ~message ) @ #vk )
       case SendRecord
       solve( !KU( ideal_hybrid(~classical_component, ~pq_component, $I, $S,
-                               h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                  'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                               h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                  'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                   '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                                   $S, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>))
              ) @ #vk.1 )
@@ -3477,8 +3477,8 @@ next
     solve( !KU( ~message ) @ #vk )
       case SendRecord
       solve( !KU( ideal_hybrid(~classical_component, ~pq_component, $S, $R,
-                               h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                  'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                               h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                  'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                   '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $S,
                                   $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>))
              ) @ #vk.1 )
@@ -3509,8 +3509,8 @@ next
     solve( !KU( ~message ) @ #vk )
       case SendRecord
       solve( !KU( ideal_hybrid(~classical_component, ~pq_component, $I, $S,
-                               h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                  'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                               h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                  'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                   '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                                   $S, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>))
              ) @ #vk.1 )
@@ -3584,8 +3584,8 @@ solve( (∀ I P #c.
     solve( !KU( ~sender_metadata ) @ #vk )
       case SendRecord
       solve( !KU( ideal_hybrid(~classical_component, ~pq_component, $S, $R,
-                               h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                  'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                               h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                  'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                   '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $S,
                                   $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>))
              ) @ #vk.1 )
@@ -3613,8 +3613,8 @@ solve( (∀ I P #c.
     solve( !KU( ~sender_metadata ) @ #vk )
       case SendRecord
       solve( !KU( ideal_hybrid(~classical_component, ~pq_component, $I, $S,
-                               h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                  'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                               h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                  'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                   '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                                   $S, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>))
              ) @ #vk.1 )
@@ -3645,8 +3645,8 @@ next
     solve( !KU( ~sender_metadata ) @ #vk )
       case SendRecord
       solve( !KU( ideal_hybrid(~classical_component, ~pq_component, $S, $R,
-                               h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                  'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                               h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                  'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                   '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $S,
                                   $R, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>))
              ) @ #vk.1 )
@@ -3677,8 +3677,8 @@ next
     solve( !KU( ~sender_metadata ) @ #vk )
       case SendRecord
       solve( !KU( ideal_hybrid(~classical_component, ~pq_component, $I, $S,
-                               h(<'de14dc7ceb33da6ae41283268684da78c3a5448d74058752050761ded6904adc',
-                                  'c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08',
+                               h(<'4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5',
+                                  'e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18',
                                   '4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17', $I,
                                   $S, ~pair, h(~prekey), h(~classical_component), h(~pq_component)>))
              ) @ #vk.1 )
@@ -3707,6 +3707,15 @@ next
   qed
 qed
 
-/* All wellformedness checks were successful. */
+/*
+WARNING: the following wellformedness checks failed!
+
+Derivation Checks
+=================
+
+  Derivation checks timed out.
+  Use --derivcheck-timeout=INT to configure timeout.
+  Set to 0 to deactivate for no timeout.
+*/
 
 end

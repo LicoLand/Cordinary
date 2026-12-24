@@ -14,7 +14,7 @@
     {
       "wireId": "licoarc.protocol-line.v1",
       "generation": 1,
-      "protocolLineId": "c0b64d71865ce972a944db3d31a18cb03395300f3ed006c21e64429178c23a08",
+      "protocolLineId": "e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18",
       "lifecycle": "Candidate",
       "definitionStatus": "COMPLETE",
       "sessionEligible": true,
@@ -23,8 +23,8 @@
         "licoarc.federation-governance.v1",
         "licoarc.generic-messaging.v1",
         "licoarc.group-collaboration.v1",
-        "licoarc.https-transport.v1",
         "licoarc.identity.v1",
+        "licoarc.mailbox-transport.v1",
         "licoarc.pairwise-protection.v1",
         "licoarc.protocol-foundation.v1",
         "licoarc.reliable-exchange.v1"
@@ -33,8 +33,8 @@
         "licoarc.federation-governance.v1",
         "licoarc.generic-messaging.v1",
         "licoarc.group-collaboration.v1",
-        "licoarc.https-transport.v1",
         "licoarc.identity.v1",
+        "licoarc.mailbox-transport.v1",
         "licoarc.pairwise-protection.v1",
         "licoarc.protocol-foundation.v1",
         "licoarc.reliable-exchange.v1"

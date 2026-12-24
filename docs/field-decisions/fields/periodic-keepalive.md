@@ -13,11 +13,11 @@ specification; normative disposition comes only from the Field Registry.
 | Definition status | `NOT-SPECIFIED` |
 | Existing authority | [Field Registry](../../../spec/FIELD-REGISTRY.md) |
 | Predecessor or successor | None. |
-| Current conclusion | Reject mandatory LicoArc `heartbeat`, `presence`, `pingInterval`, and idle acknowledgement fields; idle relationships emit no LicoArc record. |
+| Current conclusion | Reject mandatory Cordinary `heartbeat`, `presence`, `pingInterval`, and idle acknowledgement fields; idle relationships emit no Cordinary record. |
 
 ## Question
 
-Must LicoArc generate periodic traffic merely to keep a relationship alive?
+Must Cordinary generate periodic traffic merely to keep a relationship alive?
 
 ## Role in communication
 
@@ -25,13 +25,13 @@ Session validity comes from authenticated state and lifecycle, not recent
 traffic. A Transport Profile or implementation may manage a live connection
 locally, but that liveness hint is not an Endpoint receipt or a common record.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Keeping idle relationships silent avoids mandatory background traffic, radio wakeups, and a stable cadence that Stations could correlate.
 
 ## Field model and trade-offs
 
-There is no common field or periodic LicoArc Message. Required expiry, retry,
+There is no common field or periodic Cordinary Message. Required expiry, retry,
 and reconnect transitions remain explicit and bounded. Carrier-native liveness
 cannot advance Endpoint evidence.
 
@@ -56,12 +56,12 @@ offline status or availability.
 
 External material below is bounded comparison or risk evidence only.
 
-External evidence is unnecessary because the LicoArc-owned idle-state and
+External evidence is unnecessary because the Cordinary-owned idle-state and
 traffic question is self-contained.
 
 ## Decision history
 
-LicoArc review on 2026-08-03 rejected periodic common traffic after idle,
+The decision rejected periodic common traffic after idle,
 reconnect, liveness, metadata, and mobile-resource cases closed objectively.
 
 ## Definition evidence

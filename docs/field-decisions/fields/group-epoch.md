@@ -33,7 +33,7 @@ state succession, rejects rollback and gaps, and scopes Group Message
 authorization to one membership generation. A Station's arrival order, clock,
 receipt, or operation counter is never an epoch authority.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Gives every member Endpoint one deterministic, protected order for Group
 membership succession so stale or skipped state cannot authorize a message.
@@ -92,7 +92,7 @@ member set. The value is not freshness, delivery, or human-time evidence.
 
 External material below is bounded comparison or risk evidence only. It cannot
 establish this field's necessity, name, placement, semantics, trust, or
-lifecycle; the LicoArc-owned ordering question is self-contained.
+lifecycle; the Cordinary-owned ordering question is self-contained.
 
 ## Technical evaluation
 
@@ -107,7 +107,7 @@ lifecycle; the LicoArc-owned ordering question is self-contained.
 
 ## Decision history
 
-LicoArc review admitted `groupEpoch` because deterministic Group ordering and
+The decision admitted `groupEpoch` because deterministic Group ordering and
 rollback rejection cannot be derived from a predecessor digest or transport
 observation. This Message Field Decision is independent of
 `ALG-group-state-evolution`; the algorithm record neither admits nor specifies

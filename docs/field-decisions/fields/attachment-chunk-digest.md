@@ -27,7 +27,7 @@ relation, attachment identity, index, content type, and bytes. After all
 chunks exist, `contentDigest` verifies the exact raw-byte sequence committed
 by the descriptor.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Using Endpoint protection for each chunk and `contentDigest` for the complete
 attachment avoids redundant digest metadata without weakening integrity.
@@ -66,16 +66,16 @@ digest. Local corruption detection and storage repair remain Endpoint-local.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
-No external evidence is required because the LicoArc-owned integrity-layer
+No external evidence is required because the Cordinary-owned integrity-layer
 question is self-contained.
 
 ## Decision history
 
 Omission, common digest, and protection-owned alternatives were closed during
 `OPEN`. Existing integrity authorities made the field redundant and
-potentially conflicting, so LicoArc review on 2026-08-03 moved it directly to
+potentially conflicting, so the decision moved it directly to
 `REJECTED` and recorded the active owners in the Field Registry.
 
 ## Definition evidence

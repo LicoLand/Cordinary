@@ -23,7 +23,7 @@ new use after it under the protocol's clock and skew rules. The value limits
 route validity; it does not prove deletion, availability, delivery, or
 Endpoint freshness.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Lets an Endpoint bound use of its complete Route snapshot independently of
 Station-issued capability expiry and message freshness.
@@ -48,8 +48,8 @@ authority for the comparison.
 
 ## Decision history
 
-Repository review decided that epochs alone cannot bound indefinite use of a
-suppressed route declaration. The portable Station-affiliation review kept
+The decision is that epochs alone cannot bound indefinite use of a
+suppressed route declaration. The portable Station-affiliation decision kept
 this Endpoint-selected bound and added a separate Station-selected service
 bound rather than collapsing two authorities. This detail page is not a
 second protocol specification. The sole field semantics authority is

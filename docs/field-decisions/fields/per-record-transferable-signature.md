@@ -25,7 +25,7 @@ The proposed field would let a sender sign one record inline and a verifier
 inspect it later. The same action is supplied more compactly by one checkpoint
 covering a bounded canonical statement set.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Using bounded Evidence Checkpoints rather than repeated inline signatures preserves transferable Endpoint attribution without making every record pay a full public-key wire cost.
 
@@ -53,11 +53,11 @@ necessary but does not replace checkpoint signatures.
 External material below is bounded comparison or risk evidence only.
 
 No external evidence is required because the wire, CPU, battery, and mandatory
-coverage trade-off is wholly LicoArc-owned.
+coverage trade-off is wholly Cordinary-owned.
 
 ## Decision history
 
-LicoArc review on 2026-08-03 rejected repeated inline signatures while requiring
+The decision rejected repeated inline signatures while requiring
 checkpoint coverage before delivery or durable transition. This is a placement
 and batching decision, not permission to omit transferable attribution.
 

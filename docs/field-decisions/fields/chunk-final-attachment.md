@@ -28,7 +28,7 @@ sender marks termination and the receiver closes the stream only after all
 prior indexes exist. For an attachment, the receiver derives the final index
 and length before any chunk arrives and rejects an added marker.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Terminates protected streams whose length is otherwise unknown while keeping
 attachment completion derived from its authenticated descriptor and fixed
@@ -77,16 +77,16 @@ marker or descriptor.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
-No external evidence is required because the LicoArc-owned derivation and
+No external evidence is required because the Cordinary-owned derivation and
 duplicate-authority question is self-contained.
 
 ## Decision history
 
 The question advanced from `OPEN` to `READY` after both stream classes,
 omission, derivation, conflict, suppression, and completion cases were closed.
-LicoArc review on 2026-08-03 retained explicit termination only where it is
+The decision retained explicit termination only where it is
 not derivable, updated the Field Registry in the same bounded change, and
 moved this successor to `DECIDED`. `FLD-chunk-final` is retired.
 

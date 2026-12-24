@@ -25,7 +25,7 @@ Discovery participants pair the identifier with a listener location, and peer
 Endpoints bind it into protected route selection so both sides use the same
 outer carrier semantics.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Selects one exact Station-facing carrier contract without allowing transport
 choice to redefine Endpoint identity, protection, or receipt semantics.
@@ -44,8 +44,8 @@ carrier parser only and never selects Endpoint identity or protection trust.
 
 ## Decision history
 
-Repository review admitted one exact profile identity in both discovery and
-protected route binding on 2026-08-02. This page is explanation and history,
+The decision admitted one exact profile identity in both discovery and
+protected route binding. This page is explanation and history,
 not a second specification; normative semantics come only from
 `FIELD-REGISTRY.md`.
 

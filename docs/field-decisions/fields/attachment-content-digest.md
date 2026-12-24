@@ -26,7 +26,7 @@ The receiver verifies it only after every derived index and exact length is
 durably accepted and reassembled. It binds content to the descriptor but is
 not a retrieval locator, attachment identifier, per-chunk digest, or signature.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Lets an Endpoint verify that every resumed and reassembled attachment byte
 matches the immutable protected descriptor before completion.
@@ -47,8 +47,7 @@ supplied digest is never authoritative; mismatch fails closed.
 ## Decision history
 
 The field was admitted because per-Message protection does not prove that the
-complete reconstructed file matches its descriptor. LicoArc review on
-2026-08-03 closed its final recovery role and rejected a redundant per-chunk
+complete reconstructed file matches its descriptor. The decision closed its final recovery role and rejected a redundant per-chunk
 digest; this field still does not select an algorithm independently.
 
 ## Definition evidence

@@ -25,7 +25,7 @@ Which minimum failure meaning is interoperable without disclosing local diagnost
 The receiving Endpoint supplies the code; the sender applies only its fixed
 stage-specific retry or terminal meaning.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Makes Endpoint failure deterministic without borrowing Station authority.
 
@@ -58,8 +58,7 @@ Constant-size field and lookup; exact registry evolution requires a successor li
 
 ## Decision history
 
-The implementation selected this field on 2026-09-08 to realize the
-authorized Endpoint confirmation outcome.
+The decision admitted this field into the initial V1 definition.
 
 ## Definition evidence
 

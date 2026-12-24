@@ -24,7 +24,7 @@ placement, visibility, and trust boundary apply?
 Discovery consumers compare authenticated descriptor generations to reject
 rollback and conflicting reuse of a generation number.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Orders Station discovery state so Endpoints can reject rollback and
 conflicting reuse for one Station identity.
@@ -43,7 +43,7 @@ or Station-honesty signal.
 
 ## Decision history
 
-Repository review admitted the counter on 2026-08-02 as explicit rollback
+The decision admitted the counter as explicit rollback
 state. This explanatory history is not a second specification; only
 `FIELD-REGISTRY.md` defines normative meaning.
 

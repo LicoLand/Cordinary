@@ -9,7 +9,7 @@
 | Decision status | `OPEN`, `READY`, `DECIDED`, `REJECTED`, or `RETIRED` |
 | Definition status | `NOT-SPECIFIED`, `PARTIAL`, or `SPECIFIED` |
 | Existing authority | `<link or none>` |
-| Authority targets | `<PRODUCT / ARCHITECTURE / spec / conformance paths>` |
+| Authority targets | `<ARCHITECTURE / spec / conformance paths>` |
 | Predecessor or successor | `<decision ID or none>` |
 
 ## Question and scope
@@ -22,7 +22,7 @@ to an independent Message Field Decision.
 
 State the selected construction, normative edition, corrections, security or
 correctness assumptions, adversary model, exact algorithm steps, parameters,
-encodings, domain separation, failure behavior, and normalized LicoArc
+encodings, domain separation, failure behavior, and normalized Cordinary
 Algorithm Prototype. Local research may inform the review but is neither
 tracked nor normative.
 
@@ -55,7 +55,7 @@ bounds. Runtime measurements and device admission belong downstream.
 
 ## Source-derived conformance material
 
-List source-derived LicoArc positive, negative, boundary, adversarial vectors,
+List source-derived Cordinary positive, negative, boundary, adversarial vectors,
 or invariants. Expected results come from the Algorithm Prototype, never from
 a dependency output.
 

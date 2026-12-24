@@ -30,7 +30,7 @@ Non-empty recovery updates remain session-authenticated derivative traffic;
 the final empty verified state is a Transferable Statement and cannot advance
 attachment completion until its Evidence Checkpoint joins.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Uses bounded recovery batches and one verified completion state as the normal attachment feedback path, eliminating routine per-chunk success confirmations.
 
@@ -75,16 +75,15 @@ anonymity claims.
 
 External material below is bounded comparison or risk evidence only.
 
-External evidence is unnecessary because the LicoArc-owned recovery and
+External evidence is unnecessary because the Cordinary-owned recovery and
 control-budget question is self-contained.
 
 ## Decision history
 
 The predecessor selected bounded ranges while retaining routine per-chunk
-Endpoint Confirmation. LicoArc review on 2026-08-03 made receive state the sole
+Endpoint Confirmation. The decision made receive state the sole
 normal attachment feedback surface, added lifetime traffic bounds, updated the
-Field Registry, and retired the broader predecessor. The transferable-evidence
-review required one checkpoint for final empty verified state while retaining
+Field Registry, and retired the broader predecessor. The transferable-evidence decision required one checkpoint for final empty verified state while retaining
 unsigned bounded non-empty recovery updates and chunks.
 
 ## Definition evidence

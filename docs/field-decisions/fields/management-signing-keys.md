@@ -25,7 +25,7 @@ Which exact public keys may authorize routine authority changes?
 Genesis declares the keys; each management successor is verified under the
 predecessor collection and may install a replacement collection atomically.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Keeps routine device authority under user-controlled cryptographic keys.
 
@@ -62,8 +62,7 @@ line-fixed and replacement is atomic.
 
 ## Decision history
 
-The implementation selected this field on 2026-09-08 to realize the
-authorized Endpoint confirmation outcome.
+The decision admitted this field into the initial V1 definition.
 
 ## Definition evidence
 

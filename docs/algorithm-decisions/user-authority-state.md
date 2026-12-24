@@ -8,7 +8,7 @@
 | Decision ID | `ALG-user-authority-state` |
 | Decision status | `DECIDED` |
 | Definition status | `SPECIFIED` |
-| Existing authority | Explicit initial V1 user direction and LicoArc Endpoint authority boundary |
+| Existing authority | Cordinary Endpoint authority boundary in `spec/v1/identity/` |
 | Authority targets | [Canonical Field Registry](../../spec/FIELD-REGISTRY.md), [identity schema](../../spec/v1/identity/identity.schema.json), [identity labels](../../spec/v1/identity/labels.json), [identity runtime grammar](../../spec/v1/identity/runtime.cddl), [identity policy](../../spec/v1/identity/identity.policy.json), [handshake schema](../../spec/v1/protection/handshake.schema.json), [SessionAccept schema](../../spec/v1/protection/session-accept.schema.json), [formal bindings](../../spec/v1/security/formal-bindings.json), and [identity corpus](../../conformance/v1/identity/cases.json) |
 | Predecessor or successor | Replaces the incomplete single-Endpoint identity-continuity model; no legacy authority wire or imported account state survives. |
 
@@ -88,8 +88,8 @@ substitution, protected-payload mismatch, and trust remaining local.
 
 ## Decision outcome
 
-The implementation selected this construction on 2026-09-08 to realize the
-authorized initial V1 authority outcome. Residual risks are authorized-key compromise,
+`DECIDED`: the construction closes the initial V1 authority outcome. Residual
+risks are authorized-key compromise,
 denial by suppression, explicit unresolved forks, and loss of history that was
 never retained. These do not grant infrastructure authority or justify fallback.
 

@@ -25,7 +25,7 @@ Which exact user authority context authorizes the initiating Endpoint for this s
 Both Endpoints authenticate the value in the transcript and require a matching
 valid protected authority payload before application admission.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Prevents an authorized Endpoint state from being replayed under a different user authority.
 
@@ -60,8 +60,7 @@ Constant-size wire and digest comparison; role separation prevents swapping.
 
 ## Decision history
 
-The implementation selected this field on 2026-09-08 to realize the
-authorized Endpoint confirmation outcome.
+The decision admitted this field into the initial V1 definition.
 
 ## Definition evidence
 

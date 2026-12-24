@@ -13,29 +13,29 @@ specification; normative field semantics come only from the Field Registry.
 | Definition status | `SPECIFIED` |
 | Existing authority | [Field Registry](../../../spec/FIELD-REGISTRY.md) |
 | Predecessor or successor | Succeeds `FLD-content-type`; no successor. |
-| Current conclusion | `contentType` is a compact dispatch token; LicoArc validates only its own reserved control Payload grammars and leaves ordinary application Payload meaning outside the protocol. |
+| Current conclusion | `contentType` is a compact dispatch token; Cordinary validates only its own reserved control Payload grammars and leaves ordinary application Payload meaning outside the protocol. |
 
 ## Question
 
-How can an Endpoint dispatch protected bytes without turning LicoArc into the
+How can an Endpoint dispatch protected bytes without turning Cordinary into the
 authority for application Payload schemas?
 
 ## Role in communication
 
 The sender supplies a compact token and the receiving Endpoint routes the
 Payload to its application context. Reserved Protocol Line values select
-LicoArc-owned attachment control grammars; other values remain opaque to the
+Cordinary-owned attachment control grammars; other values remain opaque to the
 Protocol Layer.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
-Uses one compact dispatch token while leaving ordinary application Payload semantics outside LicoArc and reserving protocol validation for LicoArc-owned control payloads.
+Uses one compact dispatch token while leaving ordinary application Payload semantics outside Cordinary and reserving protocol validation for Cordinary-owned control payloads.
 
 ## Field model and trade-offs
 
 The field remains mandatory registered `uint32`. The exact Protocol Line
-reserves a closed bounded range for LicoArc control content and defines a
-separate application dispatch range. LicoArc validates the integer,
+reserves a closed bounded range for Cordinary control content and defines a
+separate application dispatch range. Cordinary validates the integer,
 placement, and reserved control grammars, but does not approve, parse, rewrite,
 or reject ordinary application Payload semantics.
 
@@ -55,20 +55,19 @@ sender, or grant a Station visibility into the Payload class.
 - No dispatch token: ambiguous when several application contexts share a
   session.
 - Text type names: rejected for repeated wire cost and canonicalization.
-- LicoArc-owned application schema registry: rejected as protocol overreach.
+- Cordinary-owned application schema registry: rejected as protocol overreach.
 - Compact token with reserved control values: selected.
 
 ## Comparative evidence, never authority
 
 External material below is bounded comparison or risk evidence only.
 
-External evidence is unnecessary because the LicoArc-owned dispatch and
+External evidence is unnecessary because the Cordinary-owned dispatch and
 Payload-authority question is self-contained.
 
 ## Decision history
 
-The predecessor selected a compact exact-schema discriminator. LicoArc review
-on 2026-08-03 narrowed protocol interpretation to LicoArc-owned control
+The predecessor selected a compact exact-schema discriminator. The decision narrowed protocol interpretation to Cordinary-owned control
 Payloads and retired the application-schema authority implicit in the broader
 record.
 

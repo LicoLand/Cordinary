@@ -30,7 +30,7 @@ primary and alternate Station service relationships; relationship-scoped
 Route Updates then bind private transport candidates to that exact state.
 Stations sign only opaque bounded commitments, not Endpoint identity.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Retiring per-record `endpointIdentityRef` repetition preserves portable Endpoint identity through session context while removing stable repeated metadata from established records.
 
@@ -81,32 +81,31 @@ Update replaces Station A with Station B.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - Noise patterns bind static keys in different
   visibility and authentication
   arrangements, demonstrating that identity exposure depends on the selected
   handshake.
 - MLS credentials bind members
-  to an Authentication Service model; LicoArc cannot inherit that trusted
+  to an Authentication Service model; Cordinary cannot inherit that trusted
   service assumption.
 - Matrix cross-signing and device verification
   provide useful implementation
   evidence, but Matrix user IDs, device lists, and homeserver key responses
-  are not LicoArc Endpoint identity.
+  are not Cordinary Endpoint identity.
 - Signal-style sealed sender informs
   metadata minimization but does not by
-  itself define LicoArc identity continuity.
+  itself define Cordinary identity continuity.
 
 ## Decision history
 
-The trust and placement decision is complete. The portable Station-affiliation
-review clarified that identity is the stable first segment, Endpoint-wide
+The trust and placement decision is complete. The portable Station-affiliation decision clarified that identity is the stable first segment, Endpoint-wide
 Station affiliation is the second, and private Route state is the third.
 Identity
 document grammar, pairwise pseudonymity, visible commitments, rotation,
 recovery, and transparency proofs remain separate Candidate decisions.
-LicoArc review on 2026-08-03 retired the broad placement and moved current
+The decision retired the broad placement and moved current
 semantics to `FLD-endpoint-identity-session-binding`.
 
 ## Definition evidence

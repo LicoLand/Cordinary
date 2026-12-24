@@ -24,7 +24,7 @@ placement, visibility, and trust boundary apply?
 Discovery consumers use the digest link to verify continuity between adjacent
 descriptors instead of accepting an unlinked higher sequence in isolation.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Binds every Station descriptor successor to its exact predecessor so
 replacement cannot silently fork or skip authenticated discovery history.
@@ -41,7 +41,7 @@ but does not make a directory or Station an Endpoint trust authority.
 
 ## Decision history
 
-Repository review admitted predecessor binding on 2026-08-02 to make lineage
+The decision admitted predecessor binding to make lineage
 replacement and rollback detectable. This page records explanation and
 history, not a second specification; normative semantics live only in
 `FIELD-REGISTRY.md`.

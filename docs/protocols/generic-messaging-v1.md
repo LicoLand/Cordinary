@@ -1,4 +1,4 @@
-# Lico Arc Generic Messaging and Resumable Attachments v1
+# Cordinary Generic Messaging and Resumable Attachments v1
 
 Status: Candidate. This document is the normative projection of the machine
 sources in [`spec/v1/messaging`](../../spec/v1/messaging/) and its
@@ -58,12 +58,12 @@ adding a seventh class requires a new Protocol Line.
 
 ## Payload and extensions
 
-An ordinary Payload is an exact byte string. Lico Arc carries the supplied
+An ordinary Payload is an exact byte string. Cordinary carries the supplied
 bytes without parsing, compression, normalization, transcoding, or rewrite.
 The complete protected packet is charged to Pairwise Protection, and each
 retransmitted packet is charged to the Reliable Exchange retransmission
 budget. Protected packet octets are never charged again as HTTPS carrier
-overhead. A reserved Lico Arc `contentType` switches
+overhead. A reserved Cordinary `contentType` switches
 the Payload to the one closed control grammar defined below.
 
 Extension labels are accepted only in the application namespace
@@ -79,7 +79,7 @@ accepts the record.
 Reserved `contentType` values occupy `4294901760..4294967295`. The only v1
 value is `4294901761` (`attachmentReceiveState`). Every other value in that
 range is an `unknown-reserved-meaning` terminal failure. Ordinary values are
-`0..2147483647` and never acquire Lico Arc semantics. Every allocated numeric
+`0..2147483647` and never acquire Cordinary semantics. Every allocated numeric
 value is permanent: it is never reused or semantically reassigned. A new
 meaning receives a new value, and neither application capability support nor
 Protocol Line/Profile selection is encoded through `contentType`.

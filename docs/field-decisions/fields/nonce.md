@@ -27,7 +27,7 @@ to its profile. The
 receiver must reproduce the exact nonce before authentication. A Station may
 carry visible nonce material but cannot choose accepted cryptographic state.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Keeping cryptographic nonce semantics inside the selected Protection Profile
 prevents a common field from being detached from its exact key and state
@@ -71,13 +71,13 @@ No profile-neutral nonce range or compatibility representation exists.
 - Fixed context prefix plus transmitted partial IV.
 - Ratchet-derived nonce and key, with no separate field.
 - Provider-generated opaque nonce, rejected unless the exact observable
-  behavior is fixed by the LicoArc profile.
+  behavior is fixed by the Cordinary profile.
 
 ## Comparative evidence, never authority
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - COSE supports IV
   and Partial IV values and allows context to supply another portion.
@@ -93,7 +93,7 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
 
 ## Decision history
 
-The original review remained open because nonce uniqueness is mandatory but
+The original decision remained open because nonce uniqueness is mandatory but
 transmission is construction-specific. The canonical registry resolved the
 common-layer question, and the stable-core Profile now closes its derived
 nonce construction, domain separation, counter bound, retry, rollback,

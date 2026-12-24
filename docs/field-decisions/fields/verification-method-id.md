@@ -24,7 +24,7 @@ and its peer dispatches only to that pinned method's validation rules. A
 Provider, application, Station, or user interface cannot mint or reinterpret
 the identifier.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Selects one exact verification procedure so peers interpret evidence
 consistently without letting the evidence set trust by itself.
@@ -45,7 +45,7 @@ must fail closed.
 
 ## Decision history
 
-Repository review decided that method semantics cannot be inferred from an
+The decision is that method semantics cannot be inferred from an
 evidence blob or implementation Provider. This detail page is not a second
 protocol specification. [`spec/FIELD-REGISTRY.md`](../../../spec/FIELD-REGISTRY.md)
 is the sole field semantics authority and wins over any conflicting

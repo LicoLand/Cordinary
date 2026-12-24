@@ -27,7 +27,7 @@ The Station may use the value to stop attempting delivery and reclaim
 resources. Endpoint acceptance must use protected freshness and replay state,
 not this value or the Station's clock.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Rejecting a sender-supplied absolute expiry prevents Station clocks and
 retention policy from becoming message freshness or delivery authority.
@@ -39,7 +39,7 @@ retention policy from becoming message freshness or delivery authority.
 | Security | A malicious Station can ignore, shorten, or extend retention by copying bytes; endpoints cannot treat the value as proof. |
 | Privacy and metadata | Exact absolute times improve cross-Station correlation; coarse relative values may leak less. |
 | Interoperability | Unit, range, overflow, zero, and response semantics must be identical across languages. |
-| Implementation complexity | A fixed profile window avoids absolute-time parsing and clock-synchronization branches. |
+| Implementation complexity | Permanent Station-owned storage avoids absolute-time parsing and clock-synchronization branches. |
 | CPU, memory, and wire cost | Wire cost is small; queue and storage cost is Station-local and potentially large. |
 | Evolution and downgrade | Retention semantics must not be confused with protected freshness during migration. |
 
@@ -75,7 +75,7 @@ separate `FLD-transport-retention` decision.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - Web Push TTL
   uses seconds, permits shorter retention, and separates service retention
@@ -88,18 +88,18 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
 
 ## Decision history
 
-After its admission evidence closed and the record reached `READY`, repository
-review approved exclusion on 2026-08-01: the target carrier has no
-structured transport container and no absolute `expiresAt` body field. Absolute Station
+After its admission evidence closed and the record reached `READY`, the decision approved exclusion: the target frame grammar
+has no absolute `expiresAt` field. Absolute Station
 retention time cannot prove Endpoint freshness, replay status, deletion, or
 delivery, and its precise timestamp adds clock dependence and correlation.
 
 The station-facing carrier has no sender-supplied absolute or relative expiry
-field. HTTPS Transport v1 owns one fixed storage window, while Endpoint
+field. Mailbox Transport v1 stores each accepted packet permanently until the
+recipient's ACK or mailbox revocation, while Endpoint
 freshness remains protected and purpose-specific.
 
 ## Definition evidence
 
 The definition status is `SPECIFIED`. The linked registry and closed Transport
-schemas reject `expiresAt`, TTL, retention-duration, and retention-class input
-in favor of fixed profile constants.
+sources reject `expiresAt`, TTL, retention-duration, and retention-class input
+in favor of permanent mailbox storage until ACK or revocation.

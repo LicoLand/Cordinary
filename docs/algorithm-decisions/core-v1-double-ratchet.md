@@ -8,7 +8,7 @@
 | Decision ID | `ALG-core-v1-double-ratchet` |
 | Decision status | `DECIDED` |
 | Definition status | `SPECIFIED` |
-| Existing authority | [Pairwise Protection architecture](../../ARCHITECTURE.md#3-pairwise-protection) and the Core v1 Hybrid AKE decision |
+| Existing authority | [Pairwise Protection architecture](../../ARCHITECTURE.md#user-authority-and-pairwise-state-architecture) and the Core v1 Hybrid AKE decision |
 | Authority targets | `spec/v1/protection/`, `spec/FIELD-REGISTRY.md`, `formal/`, `conformance/v1/protection/`, `spec/v1/manifest.json`, and `spec/protocol-lines.json` |
 | Predecessor or successor | Supersedes the counter-only ratchet scope of `ALG-baseline-pairwise-protection-suite`; a future PQ ratchet requires a new successor decision and Profile identity. |
 
@@ -25,10 +25,10 @@ select a Provider, or claim ongoing post-quantum recovery.
 
 The selected construction is the classic X25519 Double Ratchet initialized by
 the approved hybrid AKE. Double Ratchet lineage and HKDF/AEAD standards are
-comparative evidence; this record is the LicoArc authority for the exact
+comparative evidence; this record is the Cordinary authority for the exact
 composition, state boundary, and failure semantics.
 
-The closed LicoArc Algorithm Prototype is:
+The closed Cordinary Algorithm Prototype is:
 
 1. **Initialization.** The initiator ephemeral X25519 public key and the
    responder's redeemed X25519 one-time prekey are transferred into committed
@@ -120,8 +120,7 @@ no-mutation-on-failure. Expected values derive from this Prototype in
 
 ## Decision outcome
 
-`OPEN → READY → DECIDED` is closed in this bounded authority change. The
-explicit outcome adopts the classic X25519 Double Ratchet, canonical
+`DECIDED`: the outcome adopts the classic X25519 Double Ratchet, canonical
 authenticated plaintext `DH/PN/N` header, ChaCha20-Poly1305 record framing,
 bounded tuple-indexed skipped-key state, atomic persistence, and the explicit
 nonclaim boundary. The joined Profile, formal, conformance, registry, and
@@ -136,5 +135,5 @@ line admission close the selected construction.
 ## Comparative evidence, never authority
 
 RFC-7748, RFC-5869, RFC-8439, and published Double Ratchet lineage inform
-primitive behavior and known risks only. They cannot define LicoArc fields,
+primitive behavior and known risks only. They cannot define Cordinary fields,
 state, trust, or Protocol Line meaning.

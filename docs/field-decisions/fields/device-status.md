@@ -11,7 +11,7 @@
 | Candidate spellings | `deviceStatus`, deletion, omission, or local enablement |
 | Candidate layer | Authorized Device entry |
 | Observer set | Endpoints validating user authority |
-| Existing authority | Explicit initial V1 user direction |
+| Existing authority | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md) |
 | Authority targets | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md), [identity schema](../../../spec/v1/identity/identity.schema.json), [labels](../../../spec/v1/identity/labels.json), [runtime grammar](../../../spec/v1/identity/runtime.cddl), [identity policy](../../../spec/v1/identity/identity.policy.json), and [identity corpus](../../../conformance/v1/identity/cases.json) |
 | Predecessor or successor | No predecessor. |
 | Current conclusion | A mandatory closed enum records `active` or `revoked` authorization without erasing rejected history. |
@@ -26,7 +26,7 @@ revocation without relying on omission or local UI state?
 Authority-state authors set the status; validators require it to agree with
 admission/revocation epochs and the authorized transition.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Makes Endpoint revocation explicit while keeping distinct device identities.
 
@@ -61,8 +61,7 @@ snapshot but do not impose a lifetime event limit.
 
 ## Decision history
 
-The implementation selected this field on 2026-09-08 to realize the
-authorized Endpoint confirmation outcome.
+The decision admitted this field into the initial V1 definition.
 
 ## Definition evidence
 

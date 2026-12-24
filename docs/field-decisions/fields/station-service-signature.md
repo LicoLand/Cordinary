@@ -14,9 +14,9 @@ specification. Normative field semantics come only from the
 | Definition status | `SPECIFIED` |
 | Candidate spellings | Route service signature, route certificate, handle proof |
 | Candidate layer | Transport Profile and protected Route |
-| Observer set | Reserving Endpoint and Station; peer Endpoints after protected projection |
+| Observer set | Issued Endpoint and Station; peer Endpoints after protected projection |
 | Existing authority | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md) |
-| Authority targets | Canonical Field Registry, HTTPS Transport v1, the Identity Route schema, signature profiles, and conformance corpora |
+| Authority targets | Canonical Field Registry, Mailbox Transport v1, the Identity Route schema, signature profiles, and conformance corpora |
 | Predecessor or successor | None |
 | Current conclusion | Every asynchronous Route under a current Endpoint-wide affiliation requires a Station-authenticated, identity-bound, time-bounded route commitment; it never becomes identity, trust, availability, or delivery evidence. |
 
@@ -27,14 +27,15 @@ under a valid B affiliation when B never issued that private capability?
 
 ## Role in communication
 
-On an accepted asynchronous `RESERVE`, Station B signs the exact descriptor
+When it issues the route service statement offline at admission-credential
+minting, Station B signs the exact descriptor
 digest, `affiliationCommitment`, Transport Profile, Delivery Handle, and
 service upper bound. The Endpoint authenticates the Route Update and binds it
 to the global affiliation state. The peer verifies that B accepted the global
 commitment and issued this private Route. Neither signature delegates Endpoint
 authority to B.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Proves that a Station issued one exact finite Route capability under a current
 affiliation without authenticating the Endpoint or guaranteeing delivery.
@@ -57,7 +58,7 @@ replay, censor, or misreport traffic.
 | Property | Finding |
 | --- | --- |
 | Semantic type | `Signature` containing admitted `keyId` and `signatureValue` fields |
-| Presence | Mandatory in an accepted asynchronous `RESERVE` result and every Route; forbidden for `firstContact` Handles |
+| Presence | Mandatory in the issued route service statement and every Route; forbidden for `firstContact` Handles |
 | Values or range | One signature verifiable by a signing key in the exact descriptor named by `stationDescriptorDigest` |
 | Canonical representation | Domain-separated deterministic encoding of `stationDescriptorDigest`, `affiliationCommitment`, `transportProfileId`, `deliveryHandle`, and `serviceUntil`; the signature field itself is excluded |
 | Invalid input | Missing field, unknown key/profile, wrong descriptor, altered covered value, invalid signature, or expired service commitment fails closed |
@@ -71,14 +72,14 @@ replay, censor, or misreport traffic.
 | Removal consequence | An Endpoint can combine a valid affiliation with an unissued or stolen Handle/profile/expiry tuple. |
 | Existing-field evidence | Descriptor signatures authenticate generic Station discovery; they are not specific to one reserved route capability. |
 | Derivation | A peer cannot derive a Station signature from a descriptor, handle, transport response, or Endpoint authentication. |
-| Lower-layer carrier | The accepted reservation result transports the signature to the reserving Endpoint, but only the protected Route transports it to the remote peer. |
+| Lower-layer carrier | Credential minting transports the signature to the issued Endpoint, but only the protected Route transports it to the remote peer. |
 | Existing carrier | Station Signals, operation outcomes, and descriptor signatures have different scope and cannot be reinterpreted as this commitment. |
 | Protected placement | The peer copy remains protected so other Stations do not learn the relationship or handle. |
 | Duplicate-authority risk | The signature covers exactly the Route commitment; any outer or Station-mutable duplicate is forbidden. |
 
 ## Visibility and trust
 
-The issuing Station and reserving Endpoint observe the reservation tuple. A
+The issuing Station and issued Endpoint observe the service tuple. A
 peer observes it only under Endpoint protection; unrelated Stations see
 neither the signed tuple nor the complete affiliation set. The issuing Station
 signature is transferable evidence only of its own issuance of that bounded
@@ -94,9 +95,9 @@ replace the Endpoint-authenticated route snapshot.
   Route issuance because neither covers a private Delivery Handle.
 - Descriptor signature reuse was rejected because the descriptor is generic
   discovery state and contains no Delivery Handle or service expiry.
-- A Station receipt or successful `RESERVE` outcome without a portable
+- A Station-visible operation outcome or receipt without a portable
   signature was rejected because a peer cannot verify it and it remains a
-  mutable operation signal.
+  mutable transport signal.
 - Station signature over `endpointIdentityRef` was rejected because it would
   expose stable Endpoint identity to the Station and tempt identity-authority
   inference.
@@ -109,10 +110,10 @@ replace the Endpoint-authenticated route snapshot.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - Matrix shows the operational cost of coupling
-  account and device identity to a homeserver namespace; LicoArc keeps the
+  account and device identity to a homeserver namespace; Cordinary keeps the
   Station signature outside Endpoint identity and local peer acceptance.
 - TUF supplies evidence for exact signed scope,
   key resolution, versioning, expiry, and rollback checks without donating its
@@ -126,7 +127,7 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
 | Dimension | Assessment |
 | --- | --- |
 | Security | Prevents an Endpoint from fabricating a Station-acknowledged route tuple; cannot guarantee service behavior. |
-| Privacy and metadata | Protected peer projection avoids public relationship graphs; the issuing Station still knows its opaque handle and reservation. |
+| Privacy and metadata | Protected peer projection avoids public relationship graphs; the issuing Station still knows its opaque handle and issued bound. |
 | Interoperability | Requires one exact signature profile, domain separator, covered tuple, key-purpose rule, and failure behavior. |
 | Implementation complexity | Adds Station signing, Endpoint persistence, peer verification, key rotation, expiry, and negative cases. |
 | CPU, memory, and wire cost | One bounded signature per Route and one verification before route admission; route count remains bounded. |
@@ -134,8 +135,8 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
 
 ## Decision history
 
-LicoArc review first admitted a signature over the minimum Route tuple.
-Threat review then separated global affiliation into
+The decision first admitted a signature over the minimum Route tuple.
+Threat analysis then separated global affiliation into
 `stationAffiliationSignature` and added `affiliationCommitment` to this Route
 signature. The two signatures now have disjoint authorities: affiliation
 acceptance versus private capability issuance. The Identity and Transport

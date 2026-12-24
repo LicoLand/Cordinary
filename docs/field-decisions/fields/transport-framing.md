@@ -12,7 +12,7 @@
 | Candidate layer | Transport Profile selector and endpoint-authenticated protection context |
 | Observer set | Endpoint, Station, carrier |
 | Existing authority | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md); this record explains the replacement decision and is not a second field specification. |
-| Authority targets | `spec/v1/transport/registry.json`, the HTTPS Transport schemas and grammar, and the stable-core Pairwise Protection transcript |
+| Authority targets | `spec/v1/transport/registry.json`, the Mailbox Transport frame schemas and grammar, and the stable-core Pairwise Protection transcript |
 | Predecessor or successor | None |
 | Current conclusion | The Transport Profile selects the carrier parser without a structured-body `contractVersion`; the authoritative Protocol Line and Protection Profile remain endpoint-authenticated. |
 
@@ -28,7 +28,7 @@ unit. Endpoint security also needs an exact Protocol Line and Protection
 Profile, but that selection must be authenticated and cannot inherit authority
 from a Station-visible transport token.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Separates carrier parser dispatch from Endpoint-authenticated protocol selection
 so a Station-visible carrier choice cannot downgrade protected meaning.
@@ -50,26 +50,28 @@ so a Station-visible carrier choice cannot downgrade protected meaning.
 | --- | --- |
 | Required action | Select one exact carrier framing/parser and reject unknown input. |
 | Removal consequence | Ambiguous framing if the Transport Profile supplies no equivalent discriminator. |
-| Derivation | Possible when a dedicated endpoint, media type, or negotiated channel pins one format. |
-| Lower-layer carrier | A Transport Profile media type, path, negotiated selector, or framed carrier can carry it. |
+| Derivation | Possible when a dedicated endpoint, subprotocol, or negotiated channel pins one format. |
+| Lower-layer carrier | A Transport Profile media type, negotiated subprotocol, or framed carrier can carry it. |
 | Protected placement | The Protocol Line and Protection Profile must also be endpoint-authenticated inside the handshake or protected packet. |
 | Duplicate-authority risk | High: a carrier-visible version and protected version can disagree or enable downgrade. |
 
 ## Value model
 
-The authenticated Station descriptor's `transportProfileId` selects HTTPS
-Transport v1. That Profile fixes HTTP/2 over TLS 1.3, operation-specific
-methods and request targets, exact request and response media types, canonical
-control-body CBOR, and raw protected-packet framing. No body-level
-`contractVersion`, media-type parameter, negotiated selector, or fallback is
-admitted. The authoritative Protocol Line and stable-core Protection Profile
-are separately bound by Endpoint-authenticated establishment; unknown,
-retired, downgrade-selected, or mismatched values fail closed.
+The authenticated Station descriptor's `transportProfileId` selects Mailbox
+Transport v1. That Profile fixes `wss` over TLS 1.3 with the RFC 6455
+Upgrade, the pinned `licoarc.mailbox.v1` subprotocol echoed on `101`, one
+deterministic-CBOR map per binary frame, and the label-typed closed frame
+grammar. No `contractVersion`, media-type parameter, negotiated selector, or
+fallback is admitted. The authoritative Protocol Line and stable-core
+Protection Profile are separately bound by Endpoint-authenticated
+establishment; unknown, retired, downgrade-selected, or mismatched values
+fail closed.
 
 ## Alternatives
 
 - No field: pin the parser through the selected Transport Profile.
-- Media type or request target: visible but outside the protected packet.
+- Media type or negotiated subprotocol: visible but outside the protected
+  packet.
 - Self-describing binary tag: compact, but still transport-visible.
 - A protected Protocol Line identifier only: authoritative to endpoints, but
   insufficient if the carrier cannot find the initial parser.
@@ -78,7 +80,7 @@ retired, downgrade-selected, or mismatched values fail closed.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - MCP transports
   preserve one JSON-RPC message format while transport selection remains
@@ -91,17 +93,16 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
   carrier hint.
 - Matrix room versions select event rules, but
   its room and homeserver model
-  is not a LicoArc trust authority.
+  is not a Cordinary trust authority.
 
 ## Decision history
 
-After its admission evidence closed and the record reached `READY`, repository
-review approved the bounded placement decision on 2026-08-01: the
+After its admission evidence closed and the record reached `READY`, the bounded placement decision was approved: the
 carrier parser is selected by the Transport Profile, `contractVersion` is not a
 structured-body field, and transport-visible dispatch never overrides the
 Endpoint-authenticated Protocol Line or Protection Profile.
 
-HTTPS Transport v1 and the stable-core Pairwise Protection contract now close
+Mailbox Transport v1 and the stable-core Pairwise Protection contract now close
 the external parser selection, authenticated identities, precedence,
 mismatch, downgrade, and retirement rules.
 

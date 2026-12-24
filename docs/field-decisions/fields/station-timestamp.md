@@ -26,7 +26,7 @@ scheduling, or a transport response. Those operational uses are outside
 endpoint security. An Endpoint may display or log a suitably privacy-safe
 transport observation but cannot use it to accept protected content.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Keeping Station time local prevents an untrusted carrier clock from becoming
 freshness, replay, ordering, or Endpoint evidence.
@@ -55,9 +55,9 @@ freshness, replay, ordering, or Endpoint evidence.
 
 ## Value model
 
-There is no LicoArc endpoint-security or HTTPS Transport v1 timestamp field.
-Station-local clocks may drive local queue cleanup or diagnostics, but no such
-value enters the closed request, response, protection, evidence, or freshness
+There is no Cordinary endpoint-security or Mailbox Transport v1 timestamp field.
+Station-local clocks may drive local queue operations or diagnostics, but no such
+value enters the closed frame, protection, evidence, or freshness
 grammars. Any successor Transport Profile that proposes a visible timestamp
 requires a new field decision and a distinct profile identity.
 
@@ -74,11 +74,11 @@ requires a new field decision and a distinct profile identity.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 - Matrix federation transactions include
   `origin_server_ts`, reflecting a
-  homeserver-authored event and federation model that LicoArc does not trust.
+  homeserver-authored event and federation model that Cordinary does not trust.
 - Web Push uses a
   relative TTL for service retention rather than making service time
   application freshness evidence.
@@ -90,7 +90,7 @@ or lifecycle; every resulting decision remains wholly LicoArc-owned.
 ## Decision history
 
 The authority and representation decisions are complete for the active line:
-Station time is never Endpoint security evidence and HTTPS Transport v1
+Station time is never Endpoint security evidence and Mailbox Transport v1
 transmits no Station timestamp. Any successor carrier timestamp requires its
 own review and must preserve that invariant.
 

@@ -29,7 +29,7 @@ range-count bound, and covered-chunk bound before retransmitting only the
 requested immutable chunks. Scheduling, quota, and storage layout remain
 local.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Retiring recovery state that coexisted with routine per-chunk success confirmations makes bounded ranges and verified completion the sole normal attachment feedback path.
 
@@ -88,18 +88,18 @@ still reject or schedule it.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
-No external evidence is required because the LicoArc-owned recovery-state,
+No external evidence is required because the Cordinary-owned recovery-state,
 resource-bound, and canonical-representation questions are self-contained.
 
 ## Decision history
 
 The question advanced from `OPEN` to `READY` after complete replay, cursor,
 bitmap, bounded range, empty completion, overflow, replay, and amplification
-cases were closed. LicoArc review on 2026-08-03 selected doubly bounded
+cases were closed. The decision selected doubly bounded
 canonical ranges, updated the Field Registry in the same bounded change, and
-moved the record to `DECIDED`. The later compact-control review retired its
+moved the record to `DECIDED`. The later compact-control decision retired its
 coexistence with routine per-chunk success confirmation and assigned current
 semantics to `FLD-requested-chunk-ranges-compact`.
 

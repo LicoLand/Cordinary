@@ -26,7 +26,7 @@ The proposed field would report a clock reading. Neither Endpoint nor Station
 clock supplies an independent time authority, so the value could only prove
 that the signer signed the reported number.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Rejecting a time value reported by an Endpoint or Station prevents an untrusted clock value from masquerading as proof of when an Endpoint signed.
 
@@ -53,12 +53,12 @@ created after later key compromise without separate external proof.
 
 External material below is bounded comparison or risk evidence only.
 
-No external evidence is required because LicoArc currently defines no trusted
+No external evidence is required because Cordinary currently defines no trusted
 time role and cannot infer one from a clock field.
 
 ## Decision history
 
-LicoArc review on 2026-08-03 rejected evidence timestamps and documented the
+The decision rejected evidence timestamps and documented the
 key compromise limitation instead of hiding it behind a signed clock value.
 
 ## Definition evidence

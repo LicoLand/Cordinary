@@ -22,7 +22,7 @@ specification. Normative field semantics come only from the
 
 ## Question
 
-Does LicoArc require a protected field that one Endpoint associates itself
+Does Cordinary require a protected field that one Endpoint associates itself
 with one or more other Endpoints without asserting shared identity or control?
 
 ## Role in communication
@@ -33,7 +33,7 @@ the existing protected `message.payload`; recipients apply local policy and
 may ignore, reject, or retain it. No field may merge Endpoint identities or
 set Group membership, trust, consent, account control, or product permission.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Rejecting a dedicated association field preserves independent Endpoint
 identity and keeps relationship assertions non-authoritative, while ordinary
@@ -42,7 +42,7 @@ protected Payload remains available for application scoped collaboration.
 ## Field model and trade-offs
 
 No common field value model is admitted. `message.payload` already carries
-exact opaque User Payload bytes under Endpoint protection and has no LicoArc
+exact opaque User Payload bytes under Endpoint protection and has no Cordinary
 authority over ordinary application namespaces. A dedicated claim would need
 subjects, issuer, scope, expiry, revocation, disclosure, and consent semantics;
 without one exact protocol action those additions would create an identity and
@@ -52,9 +52,9 @@ authority surface that the three-entity model deliberately excludes.
 
 | Property | Finding |
 | --- | --- |
-| Semantic type | Not a LicoArc field; ordinary namespaced opaque `message.payload` remains available |
+| Semantic type | Not a Cordinary field; ordinary namespaced opaque `message.payload` remains available |
 | Presence | No dedicated presence or required field |
-| Values or range | Application namespace and bounds remain the existing Payload contract; LicoArc does not define claim values |
+| Values or range | Application namespace and bounds remain the existing Payload contract; Cordinary does not define claim values |
 | Canonical representation | The existing Payload bytes and Generic Message encoding; no claim grammar or alias |
 | Invalid input | Invalid or unwanted application Payload is handled by recipient local policy; it cannot alter protocol state or identity |
 
@@ -63,7 +63,7 @@ authority surface that the three-entity model deliberately excludes.
 | Test | Finding |
 | --- | --- |
 | Required action | No interoperable protocol action beyond carrying an application assertion and letting each recipient apply local policy was identified. |
-| Field-level necessity | Opaque protected Payload already carries that assertion without making LicoArc interpret or authorize it. |
+| Field-level necessity | Opaque protected Payload already carries that assertion without making Cordinary interpret or authorize it. |
 | Removal consequence | Removing a dedicated field does not prevent protected application exchange; it prevents only an unjustified common authority. |
 | Existing-field evidence | `message.payload` is the admitted exact-byte carrier and already supports namespaced product or relationship data. |
 | Derivation | Local policy, not protocol derivation, decides whether an assertion has meaning or effect. |
@@ -95,7 +95,7 @@ state, grant trust, establish consent, or prove shared human identity.
 
 External material below is bounded comparison or risk evidence only. It cannot
 establish this field's necessity, name, placement, semantics, trust, or
-lifecycle; the LicoArc-owned association question is self-contained.
+lifecycle; the Cordinary-owned association question is self-contained.
 
 ## Technical evaluation
 
@@ -110,9 +110,9 @@ lifecycle; the LicoArc-owned association question is self-contained.
 
 ## Decision history
 
-LicoArc review rejected the dedicated field because opaque protected Payload
+The decision rejected the dedicated field because opaque protected Payload
 already carries any application assertion and no protocol-level action requires
-LicoArc to interpret or authorize association. The rejection preserves the
+Cordinary to interpret or authorize association. The rejection preserves the
 three-entity model and does not prevent local application policy. The
 Canonical Field Registry records `message.payload` as the sole owner in this
 bounded change; no association claim schema or field is admitted.

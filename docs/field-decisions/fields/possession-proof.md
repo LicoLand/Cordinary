@@ -26,7 +26,7 @@ key material rather than merely copying public state?
 The admitted Endpoint signs the fixed domain-separated tuple; authority
 validators verify it in addition to predecessor authorization.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Prevents device admission and recovery from installing keys without Endpoint possession.
 
@@ -62,8 +62,7 @@ for unchanged entries and no lifetime admission cap.
 
 ## Decision history
 
-The implementation selected this field on 2026-09-08 to realize the
-authorized Endpoint confirmation outcome.
+The decision admitted this field into the initial V1 definition.
 
 ## Definition evidence
 

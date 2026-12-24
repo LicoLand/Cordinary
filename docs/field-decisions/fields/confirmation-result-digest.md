@@ -25,7 +25,7 @@ Which value prevents a success for one effect result from completing another exp
 The receiving Endpoint hashes the Protocol-Line-defined result projection; the
 sender compares it with the expected digest before advancing effect completion.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Binds Endpoint effect finality to the exact result without disclosing result bytes to Stations.
 
@@ -60,8 +60,7 @@ Constant-size wire and one bounded hash; domain separation prevents cross-use.
 
 ## Decision history
 
-The implementation selected this field on 2026-09-08 to realize the
-authorized Endpoint confirmation outcome.
+The decision admitted this field into the initial V1 definition.
 
 ## Definition evidence
 

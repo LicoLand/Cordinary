@@ -34,7 +34,7 @@ member under that state, and derives the same recipient projection. A Station
 may carry separate per-member packets but cannot interpret, alter, or authorize
 the Group context.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Binds one protected logical message to the exact Group state that authorizes its
 sender and recipients while avoiding repeated membership metadata and Station
@@ -96,7 +96,7 @@ create membership, receipt, product permission, or human identity authority.
 
 External material below is bounded comparison or risk evidence only. It cannot
 establish this field's necessity, name, placement, semantics, trust, or
-lifecycle; the LicoArc-owned Group Message binding question is self-contained.
+lifecycle; the Cordinary-owned Group Message binding question is self-contained.
 
 ## Technical evaluation
 
@@ -111,7 +111,7 @@ lifecycle; the LicoArc-owned Group Message binding question is self-contained.
 
 ## Decision history
 
-LicoArc review selected one protected `groupStateDigest` as the smallest Group
+The decision selected one protected `groupStateDigest` as the smallest Group
 Message context that prevents state substitution without repeating the Group
 snapshot. The decision is independent of `ALG-group-state-evolution`: the
 algorithm record describes state behavior but cannot admit a Message field.

@@ -15,7 +15,7 @@ comes only from the [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md).
 | Candidate layer | Pairwise Protection |
 | Observer set | Endpoint, Station, carrier, and outside observer |
 | Existing authority | [Field Registry](../../../spec/FIELD-REGISTRY.md) |
-| Authority targets | `PRODUCT.md`, `ARCHITECTURE.md`, Canonical Field Registry, the stable-core Protection Profile, and conformance material |
+| Authority targets | `ARCHITECTURE.md`, Canonical Field Registry, the stable-core Protection Profile, and conformance material |
 | Predecessor or successor | Succeeds `FLD-padding-length`. |
 | Current conclusion | The mandatory profile contains no discretionary traffic-shaping padding field, grammar, budget, or negotiation surface. |
 
@@ -30,7 +30,7 @@ No producer emits such a value and no consumer performs an interoperable
 action from it. Endpoints parse only the deterministic framing and intrinsic
 cryptographic overhead required by their exact Protection Profile.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 The absence of traffic-shaping padding preserves a minimal deterministic wire while making residual length and timing leakage explicit.
 
@@ -74,7 +74,7 @@ new decision records and a distinct profile identity.
 
 External material below is bounded comparison or risk evidence only.
 
-No external evidence is required because the LicoArc-owned performance and
+No external evidence is required because the Cordinary-owned performance and
 metadata-boundary question is self-contained.
 
 ## Technical evaluation
@@ -91,8 +91,8 @@ metadata-boundary question is self-contained.
 ## Decision history
 
 The earlier `FLD-padding-length` rejection kept a profile-owned padding
-grammar. The approved performance first review selected complete omission and
-updated the durable product, architecture, and registry authorities in the
+grammar. The performance first decision selected complete omission and
+updated the architecture and registry authorities in the
 same bounded migration. This successor does not reinterpret the predecessor.
 
 ## Definition evidence

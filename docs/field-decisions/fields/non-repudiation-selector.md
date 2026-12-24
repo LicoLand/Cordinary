@@ -26,7 +26,7 @@ The proposed selector would change whether a receiver waits for a checkpoint.
 That changes security and finality semantics, so it cannot be sender policy or
 application preference.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Making evidence mandatory in the Protocol Line prevents a sender from downgrading attribution or adding negotiation traffic through a per-record switch.
 
@@ -53,13 +53,12 @@ the selector because that would create two finality contracts under one line.
 
 External material below is bounded comparison or risk evidence only.
 
-No external evidence is required because LicoArc owns its security and
+No external evidence is required because Cordinary owns its security and
 compatibility boundary.
 
 ## Decision history
 
-The earlier design treated transferable evidence as explicit opt-in. LicoArc
-review on 2026-08-03 retired that current semantics and rejected a selector so
+The earlier design treated transferable evidence as explicit opt-in. The decision retired that current semantics and rejected a selector so
 uncovered tail records can never become deliverable or advance durable state.
 
 ## Definition evidence

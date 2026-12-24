@@ -28,7 +28,7 @@ them byte-for-byte. Only a successor signed by the currently admitted recovery
 composition and carrying possession by every replacement key may rotate or
 remove them.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Makes loss recovery user-held and infrastructure-independent.
 
@@ -65,8 +65,7 @@ substitution cannot strand the user behind an attacker-selected key set.
 
 ## Decision history
 
-The implementation selected this field on 2026-09-08 to realize the
-authorized Endpoint confirmation outcome.
+The decision admitted this field into the initial V1 definition.
 
 ## Definition evidence
 

@@ -25,7 +25,7 @@ The sender declares the type and the receiver validates it before handing the
 descriptor to application policy. The value describes attachment content; it
 does not guarantee that content is safe or truthful.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Selects the exact Endpoint-side interpretation of protected attachment content
 without exposing that classification to a Station.

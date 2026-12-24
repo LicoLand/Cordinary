@@ -30,7 +30,7 @@ The Endpoint generates the nonce, computes `affiliationCommitment`, sends only
 the commitment to the Station, and later reveals the nonce to peer Endpoints
 inside protection. Peers recompute it; the Station never uses the nonce.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Prevents affiliation commitments from becoming predictable cross-Station
 correlation identifiers while allowing peers to verify their identity binding.
@@ -80,7 +80,7 @@ separate algorithm and field decisions.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
 Matrix supplies privacy rejection evidence;
 TUF and MLS inform only

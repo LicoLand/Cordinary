@@ -26,7 +26,7 @@ The signing Endpoint supplies its stable identity reference. The peer checks it
 against the authenticated relationship, and a disclosed verifier resolves it
 together with the exact signing identity state and signature key.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Attributes one bounded statement set to a portable Endpoint identity so verification survives session, Route, and Station migration.
 
@@ -58,13 +58,13 @@ External material below is bounded comparison or risk evidence only.
 
 Matrix supplies risk evidence for binding signer
 inputs and handling key changes, while its user, device, server, and key-query
-authorities are rejected. LicoArc owns the Endpoint identity and verification
+authorities are rejected. Cordinary owns the Endpoint identity and verification
 rules used here.
 
 ## Decision history
 
 Portable Endpoint identity already survived Station migration in relationship
-state. LicoArc review on 2026-08-03 required the same stable identity to be
+state. The decision required the same stable identity to be
 explicit in each transferable checkpoint so proof verification never falls
 back to a session, Route, or Station directory.
 

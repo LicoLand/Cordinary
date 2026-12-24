@@ -23,7 +23,7 @@ Endpoints produce and validate evidence under the identified method and bind
 the accepted result to the authenticated relationship and verification epoch.
 Endpoint products remain responsible for local approval and operation policy.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Carries bounded protected verification input while preserving the Endpoint's
 exclusive authority to decide local peer trust.
@@ -45,7 +45,7 @@ purpose. Receiving evidence does not compel local trust.
 
 ## Decision history
 
-Repository review decided that verification transitions need exact,
+The decision is that verification transitions need exact,
 method-bound interoperable evidence while local decisions stay outside the
 wire. This detail page is not a second protocol specification.
 [`spec/FIELD-REGISTRY.md`](../../../spec/FIELD-REGISTRY.md) is the sole field

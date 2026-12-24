@@ -28,7 +28,7 @@ each `StationAffiliation` descriptor; relationship Routes independently use
 the same identity path. A-to-B migration therefore names both Stations without
 a duplicate Station field.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Provides stable Station identity across host, listener, and operator changes
 without coupling Endpoint identity to a location or Provider.
@@ -48,9 +48,8 @@ federation membership, or local admission.
 
 ## Decision history
 
-Repository review admitted a location-independent Station identifier on
-2026-08-02 to prevent discovery retargeting through URI or Provider changes.
-The portable Station-affiliation review retained this descriptor-owned field
+The decision admitted a location-independent Station identifier to prevent discovery retargeting through URI or Provider changes.
+The portable Station-affiliation decision retained this descriptor-owned field
 and rejected duplicate Affiliation- or Route-level `stationId` values that
 could disagree with it.
 This record explains that decision and its history; it is not a second

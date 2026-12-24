@@ -169,16 +169,22 @@
   },
   "stationBoundary": {
     "identityVisibility": "never",
-    "affiliationOperationInput": [
+    "signatureIssuance": "offline-at-station-admission-credential-minting-no-online-operation",
+    "affiliationIssuanceInput": [
       "stationDescriptorDigest",
-      "affiliationCommitment",
-      "operationId"
+      "affiliationCommitment"
     ],
     "affiliationStatementScope": [
       "stationDescriptorDigest",
       "affiliationCommitment",
       "affiliationNotAfter",
       "stationAffiliationSignature"
+    ],
+    "routeIssuanceInput": [
+      "stationDescriptorDigest",
+      "affiliationCommitment",
+      "transportProfileId",
+      "deliveryHandle"
     ],
     "routeStatementScope": [
       "stationDescriptorDigest",

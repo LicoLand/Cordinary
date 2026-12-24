@@ -24,7 +24,7 @@ its predecessor digest. The scope is one stable
 Endpoint identity and peer relationship so relationship-specific Delivery
 Handles do not create false cross-peer equivocation.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Orders relationship-specific Route snapshots so stale or conflicting private
 routing state cannot become current after migration or reconnect.
@@ -48,11 +48,11 @@ last-accepted state and expiry.
 
 ## Decision history
 
-Repository review decided that rollback-resistant route replacement cannot be
+The decision is that rollback-resistant route replacement cannot be
 derived from Station timestamps or delivery order. The later portable
-Station-affiliation review fixed the initial value, exact increment, peer
+Station-affiliation decision fixed the initial value, exact increment, peer
 relationship scope, and no-reset rule and paired this field with
-`previousRouteUpdateDigest`. Threat review then separated the global
+`previousRouteUpdateDigest`. Threat analysis then separated the global
 `affiliationEpoch` so personalized Handles cannot redefine the current primary
 Station. This detail page is not a second protocol
 specification.

@@ -26,7 +26,7 @@ ratchet state, derive bounded skipped keys, apply a DH transition, and reject
 replays or stale coordinates. Transport order and a generic epoch/counter
 cannot replace these coordinates.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Enables independent Endpoints to process asynchronous, reordered protected
 records under one classic ratchet while keeping state, work, and metadata
@@ -70,7 +70,7 @@ reset, or select Endpoint ratchet state.
 
 ## Decision history
 
-Repository review on 2026-08-31 adopted the classic X25519 DH/PN/N header,
+The decision adopted the classic X25519 DH/PN/N header,
 canonical authenticated framing, tuple-indexed bounded skipped-key state, and
 no-counter-only rule. Exact integer widths, labels, byte order, bounds, and
 vectors are closed by the linked machine authority.

@@ -17,16 +17,14 @@ test("status projects the manifest lifecycle without becoming another authority"
   assert.match(status, new RegExp(escapeRegExp(manifest.definitionStatus), "u"));
   assert.match(status, /tracked definition graph/i);
   assert.match(status, /docs\/references\/.*ignored local research/is);
-  assert.match(status, /cannot advance or block a LicoArc definition/i);
+  assert.match(status, /cannot advance or block a Cordinary definition/i);
 });
 
 test("public projections mirror current manifest state and keep the definition-only boundary", () => {
   const manifest = readJson("spec/v1/manifest.json");
   const english = read("README.md");
   const chinese = read("README.zh-CN.md");
-  const product = read("PRODUCT.md");
-  const lifecycle = read("docs/DECISION-LIFECYCLE.md");
-  for (const text of [english, product, lifecycle]) assert.match(text, /definition|protocol meaning/i);
+  assert.match(english, /definition|protocol meaning/i);
   for (const projection of [english, chinese]) {
     assert.match(projection, new RegExp(escapeRegExp(manifest.wireId), "u"));
     assert.match(projection, new RegExp(escapeRegExp(manifest.lifecycle), "u"));

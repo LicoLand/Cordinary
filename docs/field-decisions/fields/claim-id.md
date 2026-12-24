@@ -9,10 +9,11 @@ specification; normative field semantics come only from the Field Registry.
 | --- | --- |
 | Decision track | `MESSAGE-FIELD` |
 | Decision ID | `FLD-claim-id` |
-| Decision status | `DECIDED` |
-| Definition status | `SPECIFIED` |
+| Decision status | `RETIRED` |
+| Definition status | `NOT-SPECIFIED` |
 | Existing authority | [`FIELD-REGISTRY.md`](../../../spec/FIELD-REGISTRY.md) |
-| Current conclusion | `claimId` is a `TOKEN256`, conditionally present with items in a `CLAIM` result and mandatory in `SETTLE`, where it identifies exactly one bounded live claim. |
+| Predecessor or successor | Succeeded by Mailbox Transport `deliverySequence`/`ACK`; no active `claimId` exists. |
+| Current conclusion | Retired: the CLAIM/SETTLE claim capability was removed with the mailbox migration; each stored DELIVER row is acknowledged by `deliverySequence` in ACK, and mailbox revocation is Station-local. |
 
 ## Question
 
@@ -21,20 +22,22 @@ placement, visibility, and trust boundary apply?
 
 ## Role in communication
 
-The claiming Endpoint returns the Station-issued claim capability during
-settlement so the Station can bind the request to the bounded claim that
+The claiming Endpoint returned the Station-issued claim capability during
+settlement so the Station could bind the request to the bounded claim that
 yielded the items.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Scopes retrieval and settlement to one bounded Station claim so unrelated
 delivery work cannot be confused or combined.
 
 ## Field model and trade-offs
 
-The value is a 32-octet unpredictable capability token. A `CLAIM` result emits
-it only with returned items; every `SETTLE` request must return it. It has no
-meaning outside that one bounded delivery claim.
+The value was a 32-octet unpredictable capability token. A `CLAIM` result
+emitted it only with returned items; every `SETTLE` request returned it. It
+had no meaning outside that one bounded delivery claim. The mailbox transport
+replaced claim and settlement with per-row `deliverySequence` acknowledgement
+and permanent storage until ACK or revocation.
 
 ## Visibility and trust
 
@@ -44,11 +47,13 @@ Endpoint acceptance, or effect completion.
 
 ## Decision history
 
-Repository review admitted a claim-scoped capability on 2026-08-02 to bind
+The decision admitted a claim-scoped capability to bind
 settlement without exposing sender identity. This record is explanation and
 history, not a second specification; normative semantics come only from
 `FIELD-REGISTRY.md`.
 
 ## Definition evidence
 
-The definition status is `SPECIFIED`. The Canonical Field Registry and linked machine-readable authorities close this record’s exact active semantics.
+The definition status is `NOT-SPECIFIED`. This historical record supplies no
+active normative definition; the retired claim mechanism has no registry row
+and any successor owns its complete definition independently.

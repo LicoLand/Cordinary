@@ -23,7 +23,7 @@ inputs, Endpoint identity, Station affiliation, and route bindings each carry
 their own scoped meaning; a generic network label must not override or
 duplicate them.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Rejecting a mandatory Network identifier prevents membership, hosting, or
 deployment context from becoming Endpoint identity or a global federation
@@ -44,9 +44,9 @@ authority and downgrade surface.
 
 ## Decision history
 
-Repository review rejected the field because no unique interoperable action
+The decision rejected the field because no unique interoperable action
 requires it and existing scoped authorities must not be collapsed into a
-generic network concept. The portable Station-affiliation review confirmed
+generic network concept. The portable Station-affiliation decision confirmed
 that the current service relationship is expressed by an authenticated
 Station descriptor and signed Route, not by membership in a named Network.
 This detail page is rejection evidence, not a second protocol specification.

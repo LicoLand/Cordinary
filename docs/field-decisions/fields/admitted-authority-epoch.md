@@ -11,7 +11,7 @@
 | Candidate spellings | `admittedAuthorityEpoch`, creation time, or inferred first observation |
 | Candidate layer | Authorized Device entry |
 | Observer set | Endpoints validating user authority |
-| Existing authority | Explicit initial V1 user direction |
+| Existing authority | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md) |
 | Authority targets | [Canonical Field Registry](../../../spec/FIELD-REGISTRY.md), [identity schema](../../../spec/v1/identity/identity.schema.json), [labels](../../../spec/v1/identity/labels.json), [runtime grammar](../../../spec/v1/identity/runtime.cddl), [identity policy](../../../spec/v1/identity/identity.policy.json), and [identity corpus](../../../conformance/v1/identity/cases.json) |
 | Predecessor or successor | No predecessor. |
 | Current conclusion | Each device entry names the authority epoch at which its exact Endpoint state was admitted. |
@@ -25,7 +25,7 @@ Which state-owned value binds device admission to one authority transition?
 The admitting successor writes the epoch; validators require it to equal the
 first state containing the exact Endpoint reference/state digest.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Makes device authority history deterministic without trusting clocks or arrival order.
 
@@ -59,8 +59,7 @@ Constant-size comparison with no timeout or lifetime rotation count.
 
 ## Decision history
 
-The implementation selected this field on 2026-09-08 to realize the
-authorized Endpoint confirmation outcome.
+The decision admitted this field into the initial V1 definition.
 
 ## Definition evidence
 

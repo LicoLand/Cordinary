@@ -13,7 +13,7 @@ specification; normative field semantics come only from the Field Registry.
 | Definition status | `SPECIFIED` |
 | Existing authority | [Field Registry](../../../spec/FIELD-REGISTRY.md) |
 | Predecessor or successor | Succeeds `FLD-correlation-id`; no successor. |
-| Current conclusion | `relatesTo` remains the only protected correlation field and is additionally mandatory on a LicoArc Attachment Receive State `event`, where it names the Message containing the attachment descriptor. |
+| Current conclusion | `relatesTo` remains the only protected correlation field and is additionally mandatory on a Cordinary Attachment Receive State `event`, where it names the Message containing the attachment descriptor. |
 
 ## Question
 
@@ -27,7 +27,7 @@ The producing Endpoint places the declaring Message's `messageId` in
 descriptor before accepting chunks, requested ranges, or completion. The
 field never refers to a Station operation, connection, Route, or local file.
 
-## Contribution to LicoArc's final vision
+## Contribution to the Protocol Line goal
 
 Binds responses, failures, cancellation, streams, and attachment receive state
 to exact protected Messages so recovery survives asynchronous delivery without
@@ -36,7 +36,7 @@ a transport correlation namespace.
 ## Field model and trade-offs
 
 The field remains one conditional `ID128`. It is required for `response`,
-`error`, `cancel`, `streamChunk`, and a LicoArc Attachment Receive State
+`error`, `cancel`, `streamChunk`, and a Cordinary Attachment Receive State
 `event`. Attachment uses must reference the Message that contains the matching
 descriptor. An unknown target, a target without the named attachment, a cycle,
 or a cross-Protocol-Line reference fails closed.
@@ -74,16 +74,16 @@ deduplication; relation validity never proves attachment completion.
 
 External material below is bounded comparison or risk evidence only. It
 cannot establish this field's necessity, name, placement, semantics, trust,
-or lifecycle; every resulting decision remains wholly LicoArc-owned.
+or lifecycle; every resulting decision remains wholly Cordinary-owned.
 
-No external evidence is required because the LicoArc-owned identity and
+No external evidence is required because the Cordinary-owned identity and
 asynchronous-correlation question is self-contained.
 
 ## Decision history
 
 The question advanced from `OPEN` to `READY` after omission, duplicate
 identity, protected placement, replay, resource, and migration cases were
-closed. LicoArc review on 2026-08-03 selected direct reuse of `relatesTo`,
+closed. The decision selected direct reuse of `relatesTo`,
 updated the Field Registry in the same bounded change, and moved this successor
 to `DECIDED`. `FLD-correlation-id` is retained as retired history.
 
