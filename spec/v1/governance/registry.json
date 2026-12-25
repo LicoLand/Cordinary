@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/governance/registry.json",
-  "registryVersion": "licoarc.federation-governance.v1",
-  "wireId": "licoarc.federation-governance.v1",
+  "$id": "https://cordinary.org/spec/v1/governance/registry.json",
+  "registryVersion": "cordinary.federation-governance.v1",
+  "wireId": "cordinary.federation-governance.v1",
   "protocolLineIdType": "DIGEST256-line-content-identity",
   "lifecycle": "Candidate",
   "scope": "protocol-governance-input-only",
@@ -15,7 +15,7 @@
   "unknownRolePolicy": "reject-record",
   "retiredRootPolicy": "reject-signature",
   "compromisedRootPolicy": "reject-signature-unless-recovery",
-  "signatureScope": "licoarc.federation-governance.v1|role|bundleDigest",
+  "signatureScope": "cordinary.federation-governance.v1|role|bundleDigest",
   "closedRecordTypes": [
     "governanceBundle"
   ],

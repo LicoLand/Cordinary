@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/transport/registry.json",
-  "registryVersion": "licoarc.mailbox-transport.v1",
-  "wireId": "licoarc.mailbox-transport.v1",
+  "$id": "https://cordinary.org/spec/v1/transport/registry.json",
+  "registryVersion": "cordinary.mailbox-transport.v1",
+  "wireId": "cordinary.mailbox-transport.v1",
   "lifecycle": "Candidate",
   "scope": "wss-tls13-mailbox-store-and-forward-v1",
   "sourcePaths": {
@@ -61,10 +61,10 @@
         "sec-websocket-protocol",
         "authorization"
       ],
-      "subprotocol": "licoarc.mailbox.v1",
+      "subprotocol": "cordinary.mailbox.v1",
       "subprotocolEcho": "required-on-101",
       "authorization": "Bearer station-defined-opaque-admission-credential",
-      "credentialFormat": "station-defined-and-opaque-to-LicoArc"
+      "credentialFormat": "station-defined-and-opaque-to-Cordinary"
     },
     "messageFraming": {
       "payload": "one-binary-frame-per-CBOR-map",
@@ -85,7 +85,7 @@
           "1": "deviceKey-bstr32",
           "2": "signature-bstr64"
         },
-        "signatureContext": "\"licoarc-mailbox-hello-v1\" || challengeNonce",
+        "signatureContext": "\"cordinary-mailbox-hello-v1\" || challengeNonce",
         "presence": "exactly-first-frame-after-upgrade"
       },
       "SEND": {

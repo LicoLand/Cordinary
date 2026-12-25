@@ -1,6 +1,6 @@
-# Lico Arc Protocol Specifications
+# Cordinary Protocol Specifications
 
-This directory is the canonical source of Lico Arc Protocol field semantics,
+This directory is the canonical source of Cordinary Protocol field semantics,
 versioned contracts, and deterministic governance rules.
 
 ## Canonical field authority
@@ -33,7 +33,7 @@ uses these states:
 The repository currently contains the Candidate `v1` Protocol Line. Its
 explicit source manifest is [`v1/manifest.json`](v1/manifest.json). The
 manifest and generated bundle both declare exact wire ID
-`licoarc.protocol-line.v1` and lifecycle `Candidate`; the bundle digest binds
+`cordinary.protocol-line.v1` and lifecycle `Candidate`; the bundle digest binds
 those fields and all embedded sources. Its definition status is `COMPLETE`, it
 is eligible for sessions under the fixed definition, and publication remains
 separately unauthorized. This content addressing pins one exact Candidate

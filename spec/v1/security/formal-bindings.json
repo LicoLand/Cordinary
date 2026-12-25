@@ -1,7 +1,7 @@
 {
-  "$schema": "https://licoarc.com/spec/schemas/security-formal-bindings.schema.json",
-  "$id": "https://licoarc.com/spec/v1/security/formal-bindings.json",
-  "registryVersion": "licoarc.formal-bindings.v1",
+  "$schema": "https://cordinary.org/spec/schemas/security-formal-bindings.schema.json",
+  "$id": "https://cordinary.org/spec/v1/security/formal-bindings.json",
+  "registryVersion": "cordinary.formal-bindings.v1",
   "lifecycle": "Candidate",
   "status": "complete",
   "requiredKinds": [
@@ -13,7 +13,7 @@
     "bound",
     "failure-enum"
   ],
-  "semanticSourceDigest": "4a73b5f273a10fc44da2c8e25ad8d73736ace1541a597b5c56234f589bc22bb5",
+  "semanticSourceDigest": "d8747635dfde26ea16b5ef9b084dbcc0e50e6652e284b94a70107a1fac056f38",
   "semanticSources": [
     "spec/protection-profiles.json",
     "spec/protocol-lines.json",
@@ -60,9 +60,9 @@
       "kind": "algorithm-id",
       "authorityPath": "spec/v1/protection/algorithms.json",
       "authorityPointer": "/primitives",
-      "authorityDigest": "a7e3bc97fa63b7038768270d9d9aea111cd60953c98096a41c8aa84c731a267c",
+      "authorityDigest": "e240b310f1faa53e709e3cb7ea19facbc49037c6f36b797eb635fac1f356a324",
       "authorityValueDigest": "523edc153cf6c10e9f06bcfcad96792d394f09636f4b62511babb44e3a580d24",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_001_hybrid_ake_key_secrecy"
     },
     {
@@ -71,9 +71,9 @@
       "kind": "bound",
       "authorityPath": "spec/v1/protection/bounds.json",
       "authorityPointer": "/bounds",
-      "authorityDigest": "ce4d8fef20815ab6731a79d2c011c4f294768a1e1fd959474aa91928bb81ad27",
-      "authorityValueDigest": "7e7d2a50a6bbbf6ed347e64af8922333868acc03a89369cc9a844a7d400b049f",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "b90686384a86587a17644a110c09ccf98086a0e5918e7acb03c35d7ac2ae9dd7",
+      "authorityValueDigest": "28944d6251e70fa55e0ae6c77dde4f718f491d82437f1e72ee76ac5f37bebd6c",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_001_hybrid_ake_key_secrecy"
     },
     {
@@ -82,9 +82,9 @@
       "kind": "domain-separator",
       "authorityPath": "spec/v1/protection/domains.json",
       "authorityPointer": "/domains",
-      "authorityDigest": "6cf2329a18f571e3f00aaf62e01e8980e7700ff1e5e8403a674293fc21cb26b3",
-      "authorityValueDigest": "23b8e522d4221c0165f0fb82033d203a75aa89e0b855f5a6ffd3029afecd9cdc",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "ea7e4a676fd554d18fb4c001d73d7e0f06a1ede16adefadfa9387aacd3b54a50",
+      "authorityValueDigest": "0f044ef9a501390238baa05633a79f38fb6d4b26c0c2b4d16034cc735f741f60",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_001_hybrid_ake_key_secrecy"
     },
     {
@@ -93,9 +93,9 @@
       "kind": "failure-enum",
       "authorityPath": "spec/v1/protection/failures.json",
       "authorityPointer": "/failures",
-      "authorityDigest": "b1b28c20f007f0e25be7f23c635dfef39ca4ce6e50a0d210c58290c038b9bbf9",
+      "authorityDigest": "b9096f7e5cba8f3a8a67d9e2429113ace633d6e00f2d386dfa2fc32908a73c10",
       "authorityValueDigest": "99aac31635d1fd604449e59e38116e237f39d776a4a28a94cb1bad4355f258ff",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_001_hybrid_ake_key_secrecy"
     },
     {
@@ -104,9 +104,9 @@
       "kind": "field-label",
       "authorityPath": "spec/v1/protection/labels.json",
       "authorityPointer": "/ratchetHeader",
-      "authorityDigest": "1ff9f42d5e63b6720bc7a40af7812957d56d7dda0ec413ff17e5e53cc3595857",
+      "authorityDigest": "5f9dd2253cffd46f4cde5d4f543c381a7c3806dd9db9066abe3e9d6579a62c0d",
       "authorityValueDigest": "db3101c2d04d732a1ef99666d74f08a9eb6ad9c2dfb04b44487dda319158078d",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_001_hybrid_ake_key_secrecy"
     },
     {
@@ -115,9 +115,9 @@
       "kind": "profile-id",
       "authorityPath": "spec/protection-profiles.json",
       "authorityPointer": "/profiles/0/profileId",
-      "authorityDigest": "77a01bd7f8d1399b1bd59626842e297db83f250fe8d50e4fc90b3b079db56f7e",
-      "authorityValueDigest": "b0a8800a73cf45f1c97d8eb714ee501ecb602126b47e184ae39f7e1e40360873",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "9196627146d359dc9c0238a5e96816309ab2a6763c4fed58d4f8401021e00fc3",
+      "authorityValueDigest": "b77b744d499fbae7fb32c08fc9505eb6042a91243413aea5832455f617a4dc34",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_001_hybrid_ake_key_secrecy"
     },
     {
@@ -126,9 +126,9 @@
       "kind": "protocol-line-id",
       "authorityPath": "spec/protocol-lines.json",
       "authorityPointer": "/lines/0/protocolLineId",
-      "authorityDigest": "752388c15145c3efb6f6949a3e3a4f37b7837379d527632c421ee0c34e38177a",
-      "authorityValueDigest": "ca7b885344b68264c23715ef76ad168e92bfb568d8d1a1bd18b54dea9ecd0328",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "02f19df5896044896d9b70c5d864d3720284e4dafbd413da6d5a82c3e4f1fec4",
+      "authorityValueDigest": "4bb00485f38a44d83e4f6a041b9dde48561c208b5ebc08e463b388133d1a870e",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_001_hybrid_ake_key_secrecy"
     },
     {
@@ -137,9 +137,9 @@
       "kind": "algorithm-id",
       "authorityPath": "spec/v1/protection/algorithms.json",
       "authorityPointer": "/primitives",
-      "authorityDigest": "a7e3bc97fa63b7038768270d9d9aea111cd60953c98096a41c8aa84c731a267c",
+      "authorityDigest": "e240b310f1faa53e709e3cb7ea19facbc49037c6f36b797eb635fac1f356a324",
       "authorityValueDigest": "523edc153cf6c10e9f06bcfcad96792d394f09636f4b62511babb44e3a580d24",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_002_mutual_endpoint_authentication"
     },
     {
@@ -148,9 +148,9 @@
       "kind": "bound",
       "authorityPath": "spec/v1/protection/bounds.json",
       "authorityPointer": "/bounds",
-      "authorityDigest": "ce4d8fef20815ab6731a79d2c011c4f294768a1e1fd959474aa91928bb81ad27",
-      "authorityValueDigest": "7e7d2a50a6bbbf6ed347e64af8922333868acc03a89369cc9a844a7d400b049f",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "b90686384a86587a17644a110c09ccf98086a0e5918e7acb03c35d7ac2ae9dd7",
+      "authorityValueDigest": "28944d6251e70fa55e0ae6c77dde4f718f491d82437f1e72ee76ac5f37bebd6c",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_002_mutual_endpoint_authentication"
     },
     {
@@ -159,9 +159,9 @@
       "kind": "domain-separator",
       "authorityPath": "spec/v1/protection/domains.json",
       "authorityPointer": "/domains",
-      "authorityDigest": "6cf2329a18f571e3f00aaf62e01e8980e7700ff1e5e8403a674293fc21cb26b3",
-      "authorityValueDigest": "23b8e522d4221c0165f0fb82033d203a75aa89e0b855f5a6ffd3029afecd9cdc",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "ea7e4a676fd554d18fb4c001d73d7e0f06a1ede16adefadfa9387aacd3b54a50",
+      "authorityValueDigest": "0f044ef9a501390238baa05633a79f38fb6d4b26c0c2b4d16034cc735f741f60",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_002_mutual_endpoint_authentication"
     },
     {
@@ -170,9 +170,9 @@
       "kind": "failure-enum",
       "authorityPath": "spec/v1/protection/failures.json",
       "authorityPointer": "/failures",
-      "authorityDigest": "b1b28c20f007f0e25be7f23c635dfef39ca4ce6e50a0d210c58290c038b9bbf9",
+      "authorityDigest": "b9096f7e5cba8f3a8a67d9e2429113ace633d6e00f2d386dfa2fc32908a73c10",
       "authorityValueDigest": "99aac31635d1fd604449e59e38116e237f39d776a4a28a94cb1bad4355f258ff",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_002_mutual_endpoint_authentication"
     },
     {
@@ -181,9 +181,9 @@
       "kind": "field-label",
       "authorityPath": "spec/v1/protection/labels.json",
       "authorityPointer": "/ratchetHeader",
-      "authorityDigest": "1ff9f42d5e63b6720bc7a40af7812957d56d7dda0ec413ff17e5e53cc3595857",
+      "authorityDigest": "5f9dd2253cffd46f4cde5d4f543c381a7c3806dd9db9066abe3e9d6579a62c0d",
       "authorityValueDigest": "db3101c2d04d732a1ef99666d74f08a9eb6ad9c2dfb04b44487dda319158078d",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_002_mutual_endpoint_authentication"
     },
     {
@@ -192,9 +192,9 @@
       "kind": "profile-id",
       "authorityPath": "spec/protection-profiles.json",
       "authorityPointer": "/profiles/0/profileId",
-      "authorityDigest": "77a01bd7f8d1399b1bd59626842e297db83f250fe8d50e4fc90b3b079db56f7e",
-      "authorityValueDigest": "b0a8800a73cf45f1c97d8eb714ee501ecb602126b47e184ae39f7e1e40360873",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "9196627146d359dc9c0238a5e96816309ab2a6763c4fed58d4f8401021e00fc3",
+      "authorityValueDigest": "b77b744d499fbae7fb32c08fc9505eb6042a91243413aea5832455f617a4dc34",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_002_mutual_endpoint_authentication"
     },
     {
@@ -203,9 +203,9 @@
       "kind": "protocol-line-id",
       "authorityPath": "spec/protocol-lines.json",
       "authorityPointer": "/lines/0/protocolLineId",
-      "authorityDigest": "752388c15145c3efb6f6949a3e3a4f37b7837379d527632c421ee0c34e38177a",
-      "authorityValueDigest": "ca7b885344b68264c23715ef76ad168e92bfb568d8d1a1bd18b54dea9ecd0328",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "02f19df5896044896d9b70c5d864d3720284e4dafbd413da6d5a82c3e4f1fec4",
+      "authorityValueDigest": "4bb00485f38a44d83e4f6a041b9dde48561c208b5ebc08e463b388133d1a870e",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_002_mutual_endpoint_authentication"
     },
     {
@@ -214,9 +214,9 @@
       "kind": "algorithm-id",
       "authorityPath": "spec/v1/protection/algorithms.json",
       "authorityPointer": "/primitives",
-      "authorityDigest": "a7e3bc97fa63b7038768270d9d9aea111cd60953c98096a41c8aa84c731a267c",
+      "authorityDigest": "e240b310f1faa53e709e3cb7ea19facbc49037c6f36b797eb635fac1f356a324",
       "authorityValueDigest": "523edc153cf6c10e9f06bcfcad96792d394f09636f4b62511babb44e3a580d24",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_003_classical_pq_hybrid_robustness"
     },
     {
@@ -225,9 +225,9 @@
       "kind": "bound",
       "authorityPath": "spec/v1/protection/bounds.json",
       "authorityPointer": "/bounds",
-      "authorityDigest": "ce4d8fef20815ab6731a79d2c011c4f294768a1e1fd959474aa91928bb81ad27",
-      "authorityValueDigest": "7e7d2a50a6bbbf6ed347e64af8922333868acc03a89369cc9a844a7d400b049f",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "b90686384a86587a17644a110c09ccf98086a0e5918e7acb03c35d7ac2ae9dd7",
+      "authorityValueDigest": "28944d6251e70fa55e0ae6c77dde4f718f491d82437f1e72ee76ac5f37bebd6c",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_003_classical_pq_hybrid_robustness"
     },
     {
@@ -236,9 +236,9 @@
       "kind": "domain-separator",
       "authorityPath": "spec/v1/protection/domains.json",
       "authorityPointer": "/domains",
-      "authorityDigest": "6cf2329a18f571e3f00aaf62e01e8980e7700ff1e5e8403a674293fc21cb26b3",
-      "authorityValueDigest": "23b8e522d4221c0165f0fb82033d203a75aa89e0b855f5a6ffd3029afecd9cdc",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "ea7e4a676fd554d18fb4c001d73d7e0f06a1ede16adefadfa9387aacd3b54a50",
+      "authorityValueDigest": "0f044ef9a501390238baa05633a79f38fb6d4b26c0c2b4d16034cc735f741f60",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_003_classical_pq_hybrid_robustness"
     },
     {
@@ -247,9 +247,9 @@
       "kind": "failure-enum",
       "authorityPath": "spec/v1/protection/failures.json",
       "authorityPointer": "/failures",
-      "authorityDigest": "b1b28c20f007f0e25be7f23c635dfef39ca4ce6e50a0d210c58290c038b9bbf9",
+      "authorityDigest": "b9096f7e5cba8f3a8a67d9e2429113ace633d6e00f2d386dfa2fc32908a73c10",
       "authorityValueDigest": "99aac31635d1fd604449e59e38116e237f39d776a4a28a94cb1bad4355f258ff",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_003_classical_pq_hybrid_robustness"
     },
     {
@@ -258,9 +258,9 @@
       "kind": "field-label",
       "authorityPath": "spec/v1/protection/labels.json",
       "authorityPointer": "/ratchetHeader",
-      "authorityDigest": "1ff9f42d5e63b6720bc7a40af7812957d56d7dda0ec413ff17e5e53cc3595857",
+      "authorityDigest": "5f9dd2253cffd46f4cde5d4f543c381a7c3806dd9db9066abe3e9d6579a62c0d",
       "authorityValueDigest": "db3101c2d04d732a1ef99666d74f08a9eb6ad9c2dfb04b44487dda319158078d",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_003_classical_pq_hybrid_robustness"
     },
     {
@@ -269,9 +269,9 @@
       "kind": "profile-id",
       "authorityPath": "spec/protection-profiles.json",
       "authorityPointer": "/profiles/0/profileId",
-      "authorityDigest": "77a01bd7f8d1399b1bd59626842e297db83f250fe8d50e4fc90b3b079db56f7e",
-      "authorityValueDigest": "b0a8800a73cf45f1c97d8eb714ee501ecb602126b47e184ae39f7e1e40360873",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "9196627146d359dc9c0238a5e96816309ab2a6763c4fed58d4f8401021e00fc3",
+      "authorityValueDigest": "b77b744d499fbae7fb32c08fc9505eb6042a91243413aea5832455f617a4dc34",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_003_classical_pq_hybrid_robustness"
     },
     {
@@ -280,9 +280,9 @@
       "kind": "protocol-line-id",
       "authorityPath": "spec/protocol-lines.json",
       "authorityPointer": "/lines/0/protocolLineId",
-      "authorityDigest": "752388c15145c3efb6f6949a3e3a4f37b7837379d527632c421ee0c34e38177a",
-      "authorityValueDigest": "ca7b885344b68264c23715ef76ad168e92bfb568d8d1a1bd18b54dea9ecd0328",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "02f19df5896044896d9b70c5d864d3720284e4dafbd413da6d5a82c3e4f1fec4",
+      "authorityValueDigest": "4bb00485f38a44d83e4f6a041b9dde48561c208b5ebc08e463b388133d1a870e",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_003_classical_pq_hybrid_robustness"
     },
     {
@@ -291,9 +291,9 @@
       "kind": "algorithm-id",
       "authorityPath": "spec/v1/protection/algorithms.json",
       "authorityPointer": "/primitives",
-      "authorityDigest": "a7e3bc97fa63b7038768270d9d9aea111cd60953c98096a41c8aa84c731a267c",
+      "authorityDigest": "e240b310f1faa53e709e3cb7ea19facbc49037c6f36b797eb635fac1f356a324",
       "authorityValueDigest": "523edc153cf6c10e9f06bcfcad96792d394f09636f4b62511babb44e3a580d24",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_004_unknown_key_share_resistance"
     },
     {
@@ -302,9 +302,9 @@
       "kind": "bound",
       "authorityPath": "spec/v1/protection/bounds.json",
       "authorityPointer": "/bounds",
-      "authorityDigest": "ce4d8fef20815ab6731a79d2c011c4f294768a1e1fd959474aa91928bb81ad27",
-      "authorityValueDigest": "7e7d2a50a6bbbf6ed347e64af8922333868acc03a89369cc9a844a7d400b049f",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "b90686384a86587a17644a110c09ccf98086a0e5918e7acb03c35d7ac2ae9dd7",
+      "authorityValueDigest": "28944d6251e70fa55e0ae6c77dde4f718f491d82437f1e72ee76ac5f37bebd6c",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_004_unknown_key_share_resistance"
     },
     {
@@ -313,9 +313,9 @@
       "kind": "domain-separator",
       "authorityPath": "spec/v1/protection/domains.json",
       "authorityPointer": "/domains",
-      "authorityDigest": "6cf2329a18f571e3f00aaf62e01e8980e7700ff1e5e8403a674293fc21cb26b3",
-      "authorityValueDigest": "23b8e522d4221c0165f0fb82033d203a75aa89e0b855f5a6ffd3029afecd9cdc",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "ea7e4a676fd554d18fb4c001d73d7e0f06a1ede16adefadfa9387aacd3b54a50",
+      "authorityValueDigest": "0f044ef9a501390238baa05633a79f38fb6d4b26c0c2b4d16034cc735f741f60",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_004_unknown_key_share_resistance"
     },
     {
@@ -324,9 +324,9 @@
       "kind": "failure-enum",
       "authorityPath": "spec/v1/protection/failures.json",
       "authorityPointer": "/failures",
-      "authorityDigest": "b1b28c20f007f0e25be7f23c635dfef39ca4ce6e50a0d210c58290c038b9bbf9",
+      "authorityDigest": "b9096f7e5cba8f3a8a67d9e2429113ace633d6e00f2d386dfa2fc32908a73c10",
       "authorityValueDigest": "99aac31635d1fd604449e59e38116e237f39d776a4a28a94cb1bad4355f258ff",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_004_unknown_key_share_resistance"
     },
     {
@@ -335,9 +335,9 @@
       "kind": "field-label",
       "authorityPath": "spec/v1/protection/labels.json",
       "authorityPointer": "/ratchetHeader",
-      "authorityDigest": "1ff9f42d5e63b6720bc7a40af7812957d56d7dda0ec413ff17e5e53cc3595857",
+      "authorityDigest": "5f9dd2253cffd46f4cde5d4f543c381a7c3806dd9db9066abe3e9d6579a62c0d",
       "authorityValueDigest": "db3101c2d04d732a1ef99666d74f08a9eb6ad9c2dfb04b44487dda319158078d",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_004_unknown_key_share_resistance"
     },
     {
@@ -346,9 +346,9 @@
       "kind": "profile-id",
       "authorityPath": "spec/protection-profiles.json",
       "authorityPointer": "/profiles/0/profileId",
-      "authorityDigest": "77a01bd7f8d1399b1bd59626842e297db83f250fe8d50e4fc90b3b079db56f7e",
-      "authorityValueDigest": "b0a8800a73cf45f1c97d8eb714ee501ecb602126b47e184ae39f7e1e40360873",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "9196627146d359dc9c0238a5e96816309ab2a6763c4fed58d4f8401021e00fc3",
+      "authorityValueDigest": "b77b744d499fbae7fb32c08fc9505eb6042a91243413aea5832455f617a4dc34",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_004_unknown_key_share_resistance"
     },
     {
@@ -357,9 +357,9 @@
       "kind": "protocol-line-id",
       "authorityPath": "spec/protocol-lines.json",
       "authorityPointer": "/lines/0/protocolLineId",
-      "authorityDigest": "752388c15145c3efb6f6949a3e3a4f37b7837379d527632c421ee0c34e38177a",
-      "authorityValueDigest": "ca7b885344b68264c23715ef76ad168e92bfb568d8d1a1bd18b54dea9ecd0328",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "02f19df5896044896d9b70c5d864d3720284e4dafbd413da6d5a82c3e4f1fec4",
+      "authorityValueDigest": "4bb00485f38a44d83e4f6a041b9dde48561c208b5ebc08e463b388133d1a870e",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_004_unknown_key_share_resistance"
     },
     {
@@ -368,9 +368,9 @@
       "kind": "algorithm-id",
       "authorityPath": "spec/v1/protection/algorithms.json",
       "authorityPointer": "/primitives",
-      "authorityDigest": "a7e3bc97fa63b7038768270d9d9aea111cd60953c98096a41c8aa84c731a267c",
+      "authorityDigest": "e240b310f1faa53e709e3cb7ea19facbc49037c6f36b797eb635fac1f356a324",
       "authorityValueDigest": "523edc153cf6c10e9f06bcfcad96792d394f09636f4b62511babb44e3a580d24",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_005_key_compromise_impersonation_boundary"
     },
     {
@@ -379,9 +379,9 @@
       "kind": "bound",
       "authorityPath": "spec/v1/protection/bounds.json",
       "authorityPointer": "/bounds",
-      "authorityDigest": "ce4d8fef20815ab6731a79d2c011c4f294768a1e1fd959474aa91928bb81ad27",
-      "authorityValueDigest": "7e7d2a50a6bbbf6ed347e64af8922333868acc03a89369cc9a844a7d400b049f",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "b90686384a86587a17644a110c09ccf98086a0e5918e7acb03c35d7ac2ae9dd7",
+      "authorityValueDigest": "28944d6251e70fa55e0ae6c77dde4f718f491d82437f1e72ee76ac5f37bebd6c",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_005_key_compromise_impersonation_boundary"
     },
     {
@@ -390,9 +390,9 @@
       "kind": "domain-separator",
       "authorityPath": "spec/v1/protection/domains.json",
       "authorityPointer": "/domains",
-      "authorityDigest": "6cf2329a18f571e3f00aaf62e01e8980e7700ff1e5e8403a674293fc21cb26b3",
-      "authorityValueDigest": "23b8e522d4221c0165f0fb82033d203a75aa89e0b855f5a6ffd3029afecd9cdc",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "ea7e4a676fd554d18fb4c001d73d7e0f06a1ede16adefadfa9387aacd3b54a50",
+      "authorityValueDigest": "0f044ef9a501390238baa05633a79f38fb6d4b26c0c2b4d16034cc735f741f60",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_005_key_compromise_impersonation_boundary"
     },
     {
@@ -401,9 +401,9 @@
       "kind": "failure-enum",
       "authorityPath": "spec/v1/protection/failures.json",
       "authorityPointer": "/failures",
-      "authorityDigest": "b1b28c20f007f0e25be7f23c635dfef39ca4ce6e50a0d210c58290c038b9bbf9",
+      "authorityDigest": "b9096f7e5cba8f3a8a67d9e2429113ace633d6e00f2d386dfa2fc32908a73c10",
       "authorityValueDigest": "99aac31635d1fd604449e59e38116e237f39d776a4a28a94cb1bad4355f258ff",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_005_key_compromise_impersonation_boundary"
     },
     {
@@ -412,9 +412,9 @@
       "kind": "field-label",
       "authorityPath": "spec/v1/protection/labels.json",
       "authorityPointer": "/ratchetHeader",
-      "authorityDigest": "1ff9f42d5e63b6720bc7a40af7812957d56d7dda0ec413ff17e5e53cc3595857",
+      "authorityDigest": "5f9dd2253cffd46f4cde5d4f543c381a7c3806dd9db9066abe3e9d6579a62c0d",
       "authorityValueDigest": "db3101c2d04d732a1ef99666d74f08a9eb6ad9c2dfb04b44487dda319158078d",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_005_key_compromise_impersonation_boundary"
     },
     {
@@ -423,9 +423,9 @@
       "kind": "profile-id",
       "authorityPath": "spec/protection-profiles.json",
       "authorityPointer": "/profiles/0/profileId",
-      "authorityDigest": "77a01bd7f8d1399b1bd59626842e297db83f250fe8d50e4fc90b3b079db56f7e",
-      "authorityValueDigest": "b0a8800a73cf45f1c97d8eb714ee501ecb602126b47e184ae39f7e1e40360873",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "9196627146d359dc9c0238a5e96816309ab2a6763c4fed58d4f8401021e00fc3",
+      "authorityValueDigest": "b77b744d499fbae7fb32c08fc9505eb6042a91243413aea5832455f617a4dc34",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_005_key_compromise_impersonation_boundary"
     },
     {
@@ -434,9 +434,9 @@
       "kind": "protocol-line-id",
       "authorityPath": "spec/protocol-lines.json",
       "authorityPointer": "/lines/0/protocolLineId",
-      "authorityDigest": "752388c15145c3efb6f6949a3e3a4f37b7837379d527632c421ee0c34e38177a",
-      "authorityValueDigest": "ca7b885344b68264c23715ef76ad168e92bfb568d8d1a1bd18b54dea9ecd0328",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "02f19df5896044896d9b70c5d864d3720284e4dafbd413da6d5a82c3e4f1fec4",
+      "authorityValueDigest": "4bb00485f38a44d83e4f6a041b9dde48561c208b5ebc08e463b388133d1a870e",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_005_key_compromise_impersonation_boundary"
     },
     {
@@ -445,9 +445,9 @@
       "kind": "algorithm-id",
       "authorityPath": "spec/v1/protection/algorithms.json",
       "authorityPointer": "/primitives",
-      "authorityDigest": "a7e3bc97fa63b7038768270d9d9aea111cd60953c98096a41c8aa84c731a267c",
+      "authorityDigest": "e240b310f1faa53e709e3cb7ea19facbc49037c6f36b797eb635fac1f356a324",
       "authorityValueDigest": "523edc153cf6c10e9f06bcfcad96792d394f09636f4b62511babb44e3a580d24",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_006_protocol_line_content_binding"
     },
     {
@@ -456,9 +456,9 @@
       "kind": "bound",
       "authorityPath": "spec/v1/protection/bounds.json",
       "authorityPointer": "/bounds",
-      "authorityDigest": "ce4d8fef20815ab6731a79d2c011c4f294768a1e1fd959474aa91928bb81ad27",
-      "authorityValueDigest": "7e7d2a50a6bbbf6ed347e64af8922333868acc03a89369cc9a844a7d400b049f",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "b90686384a86587a17644a110c09ccf98086a0e5918e7acb03c35d7ac2ae9dd7",
+      "authorityValueDigest": "28944d6251e70fa55e0ae6c77dde4f718f491d82437f1e72ee76ac5f37bebd6c",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_006_protocol_line_content_binding"
     },
     {
@@ -467,9 +467,9 @@
       "kind": "domain-separator",
       "authorityPath": "spec/v1/protection/domains.json",
       "authorityPointer": "/domains",
-      "authorityDigest": "6cf2329a18f571e3f00aaf62e01e8980e7700ff1e5e8403a674293fc21cb26b3",
-      "authorityValueDigest": "23b8e522d4221c0165f0fb82033d203a75aa89e0b855f5a6ffd3029afecd9cdc",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "ea7e4a676fd554d18fb4c001d73d7e0f06a1ede16adefadfa9387aacd3b54a50",
+      "authorityValueDigest": "0f044ef9a501390238baa05633a79f38fb6d4b26c0c2b4d16034cc735f741f60",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_006_protocol_line_content_binding"
     },
     {
@@ -478,9 +478,9 @@
       "kind": "failure-enum",
       "authorityPath": "spec/v1/protection/failures.json",
       "authorityPointer": "/failures",
-      "authorityDigest": "b1b28c20f007f0e25be7f23c635dfef39ca4ce6e50a0d210c58290c038b9bbf9",
+      "authorityDigest": "b9096f7e5cba8f3a8a67d9e2429113ace633d6e00f2d386dfa2fc32908a73c10",
       "authorityValueDigest": "99aac31635d1fd604449e59e38116e237f39d776a4a28a94cb1bad4355f258ff",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_006_protocol_line_content_binding"
     },
     {
@@ -489,9 +489,9 @@
       "kind": "field-label",
       "authorityPath": "spec/v1/protection/labels.json",
       "authorityPointer": "/ratchetHeader",
-      "authorityDigest": "1ff9f42d5e63b6720bc7a40af7812957d56d7dda0ec413ff17e5e53cc3595857",
+      "authorityDigest": "5f9dd2253cffd46f4cde5d4f543c381a7c3806dd9db9066abe3e9d6579a62c0d",
       "authorityValueDigest": "db3101c2d04d732a1ef99666d74f08a9eb6ad9c2dfb04b44487dda319158078d",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_006_protocol_line_content_binding"
     },
     {
@@ -500,9 +500,9 @@
       "kind": "profile-id",
       "authorityPath": "spec/protection-profiles.json",
       "authorityPointer": "/profiles/0/profileId",
-      "authorityDigest": "77a01bd7f8d1399b1bd59626842e297db83f250fe8d50e4fc90b3b079db56f7e",
-      "authorityValueDigest": "b0a8800a73cf45f1c97d8eb714ee501ecb602126b47e184ae39f7e1e40360873",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "9196627146d359dc9c0238a5e96816309ab2a6763c4fed58d4f8401021e00fc3",
+      "authorityValueDigest": "b77b744d499fbae7fb32c08fc9505eb6042a91243413aea5832455f617a4dc34",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_006_protocol_line_content_binding"
     },
     {
@@ -511,9 +511,9 @@
       "kind": "protocol-line-id",
       "authorityPath": "spec/protocol-lines.json",
       "authorityPointer": "/lines/0/protocolLineId",
-      "authorityDigest": "752388c15145c3efb6f6949a3e3a4f37b7837379d527632c421ee0c34e38177a",
-      "authorityValueDigest": "ca7b885344b68264c23715ef76ad168e92bfb568d8d1a1bd18b54dea9ecd0328",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "02f19df5896044896d9b70c5d864d3720284e4dafbd413da6d5a82c3e4f1fec4",
+      "authorityValueDigest": "4bb00485f38a44d83e4f6a041b9dde48561c208b5ebc08e463b388133d1a870e",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_006_protocol_line_content_binding"
     },
     {
@@ -522,9 +522,9 @@
       "kind": "algorithm-id",
       "authorityPath": "spec/v1/protection/algorithms.json",
       "authorityPointer": "/primitives",
-      "authorityDigest": "a7e3bc97fa63b7038768270d9d9aea111cd60953c98096a41c8aa84c731a267c",
+      "authorityDigest": "e240b310f1faa53e709e3cb7ea19facbc49037c6f36b797eb635fac1f356a324",
       "authorityValueDigest": "523edc153cf6c10e9f06bcfcad96792d394f09636f4b62511babb44e3a580d24",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_007_protection_profile_content_binding"
     },
     {
@@ -533,9 +533,9 @@
       "kind": "bound",
       "authorityPath": "spec/v1/protection/bounds.json",
       "authorityPointer": "/bounds",
-      "authorityDigest": "ce4d8fef20815ab6731a79d2c011c4f294768a1e1fd959474aa91928bb81ad27",
-      "authorityValueDigest": "7e7d2a50a6bbbf6ed347e64af8922333868acc03a89369cc9a844a7d400b049f",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "b90686384a86587a17644a110c09ccf98086a0e5918e7acb03c35d7ac2ae9dd7",
+      "authorityValueDigest": "28944d6251e70fa55e0ae6c77dde4f718f491d82437f1e72ee76ac5f37bebd6c",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_007_protection_profile_content_binding"
     },
     {
@@ -544,9 +544,9 @@
       "kind": "domain-separator",
       "authorityPath": "spec/v1/protection/domains.json",
       "authorityPointer": "/domains",
-      "authorityDigest": "6cf2329a18f571e3f00aaf62e01e8980e7700ff1e5e8403a674293fc21cb26b3",
-      "authorityValueDigest": "23b8e522d4221c0165f0fb82033d203a75aa89e0b855f5a6ffd3029afecd9cdc",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "ea7e4a676fd554d18fb4c001d73d7e0f06a1ede16adefadfa9387aacd3b54a50",
+      "authorityValueDigest": "0f044ef9a501390238baa05633a79f38fb6d4b26c0c2b4d16034cc735f741f60",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_007_protection_profile_content_binding"
     },
     {
@@ -555,9 +555,9 @@
       "kind": "failure-enum",
       "authorityPath": "spec/v1/protection/failures.json",
       "authorityPointer": "/failures",
-      "authorityDigest": "b1b28c20f007f0e25be7f23c635dfef39ca4ce6e50a0d210c58290c038b9bbf9",
+      "authorityDigest": "b9096f7e5cba8f3a8a67d9e2429113ace633d6e00f2d386dfa2fc32908a73c10",
       "authorityValueDigest": "99aac31635d1fd604449e59e38116e237f39d776a4a28a94cb1bad4355f258ff",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_007_protection_profile_content_binding"
     },
     {
@@ -566,9 +566,9 @@
       "kind": "field-label",
       "authorityPath": "spec/v1/protection/labels.json",
       "authorityPointer": "/ratchetHeader",
-      "authorityDigest": "1ff9f42d5e63b6720bc7a40af7812957d56d7dda0ec413ff17e5e53cc3595857",
+      "authorityDigest": "5f9dd2253cffd46f4cde5d4f543c381a7c3806dd9db9066abe3e9d6579a62c0d",
       "authorityValueDigest": "db3101c2d04d732a1ef99666d74f08a9eb6ad9c2dfb04b44487dda319158078d",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_007_protection_profile_content_binding"
     },
     {
@@ -577,9 +577,9 @@
       "kind": "profile-id",
       "authorityPath": "spec/protection-profiles.json",
       "authorityPointer": "/profiles/0/profileId",
-      "authorityDigest": "77a01bd7f8d1399b1bd59626842e297db83f250fe8d50e4fc90b3b079db56f7e",
-      "authorityValueDigest": "b0a8800a73cf45f1c97d8eb714ee501ecb602126b47e184ae39f7e1e40360873",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "9196627146d359dc9c0238a5e96816309ab2a6763c4fed58d4f8401021e00fc3",
+      "authorityValueDigest": "b77b744d499fbae7fb32c08fc9505eb6042a91243413aea5832455f617a4dc34",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_007_protection_profile_content_binding"
     },
     {
@@ -588,9 +588,9 @@
       "kind": "protocol-line-id",
       "authorityPath": "spec/protocol-lines.json",
       "authorityPointer": "/lines/0/protocolLineId",
-      "authorityDigest": "752388c15145c3efb6f6949a3e3a4f37b7837379d527632c421ee0c34e38177a",
-      "authorityValueDigest": "ca7b885344b68264c23715ef76ad168e92bfb568d8d1a1bd18b54dea9ecd0328",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "02f19df5896044896d9b70c5d864d3720284e4dafbd413da6d5a82c3e4f1fec4",
+      "authorityValueDigest": "4bb00485f38a44d83e4f6a041b9dde48561c208b5ebc08e463b388133d1a870e",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_007_protection_profile_content_binding"
     },
     {
@@ -599,9 +599,9 @@
       "kind": "algorithm-id",
       "authorityPath": "spec/v1/protection/algorithms.json",
       "authorityPointer": "/primitives",
-      "authorityDigest": "a7e3bc97fa63b7038768270d9d9aea111cd60953c98096a41c8aa84c731a267c",
+      "authorityDigest": "e240b310f1faa53e709e3cb7ea19facbc49037c6f36b797eb635fac1f356a324",
       "authorityValueDigest": "523edc153cf6c10e9f06bcfcad96792d394f09636f4b62511babb44e3a580d24",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_008_session_independence"
     },
     {
@@ -610,9 +610,9 @@
       "kind": "bound",
       "authorityPath": "spec/v1/protection/bounds.json",
       "authorityPointer": "/bounds",
-      "authorityDigest": "ce4d8fef20815ab6731a79d2c011c4f294768a1e1fd959474aa91928bb81ad27",
-      "authorityValueDigest": "7e7d2a50a6bbbf6ed347e64af8922333868acc03a89369cc9a844a7d400b049f",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "b90686384a86587a17644a110c09ccf98086a0e5918e7acb03c35d7ac2ae9dd7",
+      "authorityValueDigest": "28944d6251e70fa55e0ae6c77dde4f718f491d82437f1e72ee76ac5f37bebd6c",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_008_session_independence"
     },
     {
@@ -621,9 +621,9 @@
       "kind": "domain-separator",
       "authorityPath": "spec/v1/protection/domains.json",
       "authorityPointer": "/domains",
-      "authorityDigest": "6cf2329a18f571e3f00aaf62e01e8980e7700ff1e5e8403a674293fc21cb26b3",
-      "authorityValueDigest": "23b8e522d4221c0165f0fb82033d203a75aa89e0b855f5a6ffd3029afecd9cdc",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "ea7e4a676fd554d18fb4c001d73d7e0f06a1ede16adefadfa9387aacd3b54a50",
+      "authorityValueDigest": "0f044ef9a501390238baa05633a79f38fb6d4b26c0c2b4d16034cc735f741f60",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_008_session_independence"
     },
     {
@@ -632,9 +632,9 @@
       "kind": "failure-enum",
       "authorityPath": "spec/v1/protection/failures.json",
       "authorityPointer": "/failures",
-      "authorityDigest": "b1b28c20f007f0e25be7f23c635dfef39ca4ce6e50a0d210c58290c038b9bbf9",
+      "authorityDigest": "b9096f7e5cba8f3a8a67d9e2429113ace633d6e00f2d386dfa2fc32908a73c10",
       "authorityValueDigest": "99aac31635d1fd604449e59e38116e237f39d776a4a28a94cb1bad4355f258ff",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_008_session_independence"
     },
     {
@@ -643,9 +643,9 @@
       "kind": "field-label",
       "authorityPath": "spec/v1/protection/labels.json",
       "authorityPointer": "/ratchetHeader",
-      "authorityDigest": "1ff9f42d5e63b6720bc7a40af7812957d56d7dda0ec413ff17e5e53cc3595857",
+      "authorityDigest": "5f9dd2253cffd46f4cde5d4f543c381a7c3806dd9db9066abe3e9d6579a62c0d",
       "authorityValueDigest": "db3101c2d04d732a1ef99666d74f08a9eb6ad9c2dfb04b44487dda319158078d",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_008_session_independence"
     },
     {
@@ -654,9 +654,9 @@
       "kind": "profile-id",
       "authorityPath": "spec/protection-profiles.json",
       "authorityPointer": "/profiles/0/profileId",
-      "authorityDigest": "77a01bd7f8d1399b1bd59626842e297db83f250fe8d50e4fc90b3b079db56f7e",
-      "authorityValueDigest": "b0a8800a73cf45f1c97d8eb714ee501ecb602126b47e184ae39f7e1e40360873",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "9196627146d359dc9c0238a5e96816309ab2a6763c4fed58d4f8401021e00fc3",
+      "authorityValueDigest": "b77b744d499fbae7fb32c08fc9505eb6042a91243413aea5832455f617a4dc34",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_008_session_independence"
     },
     {
@@ -665,9 +665,9 @@
       "kind": "protocol-line-id",
       "authorityPath": "spec/protocol-lines.json",
       "authorityPointer": "/lines/0/protocolLineId",
-      "authorityDigest": "752388c15145c3efb6f6949a3e3a4f37b7837379d527632c421ee0c34e38177a",
-      "authorityValueDigest": "ca7b885344b68264c23715ef76ad168e92bfb568d8d1a1bd18b54dea9ecd0328",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "02f19df5896044896d9b70c5d864d3720284e4dafbd413da6d5a82c3e4f1fec4",
+      "authorityValueDigest": "4bb00485f38a44d83e4f6a041b9dde48561c208b5ebc08e463b388133d1a870e",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_008_session_independence"
     },
     {
@@ -676,9 +676,9 @@
       "kind": "algorithm-id",
       "authorityPath": "spec/v1/protection/algorithms.json",
       "authorityPointer": "/primitives",
-      "authorityDigest": "a7e3bc97fa63b7038768270d9d9aea111cd60953c98096a41c8aa84c731a267c",
+      "authorityDigest": "e240b310f1faa53e709e3cb7ea19facbc49037c6f36b797eb635fac1f356a324",
       "authorityValueDigest": "523edc153cf6c10e9f06bcfcad96792d394f09636f4b62511babb44e3a580d24",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_009_initial_forward_secrecy"
     },
     {
@@ -687,9 +687,9 @@
       "kind": "bound",
       "authorityPath": "spec/v1/protection/bounds.json",
       "authorityPointer": "/bounds",
-      "authorityDigest": "ce4d8fef20815ab6731a79d2c011c4f294768a1e1fd959474aa91928bb81ad27",
-      "authorityValueDigest": "7e7d2a50a6bbbf6ed347e64af8922333868acc03a89369cc9a844a7d400b049f",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "b90686384a86587a17644a110c09ccf98086a0e5918e7acb03c35d7ac2ae9dd7",
+      "authorityValueDigest": "28944d6251e70fa55e0ae6c77dde4f718f491d82437f1e72ee76ac5f37bebd6c",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_009_initial_forward_secrecy"
     },
     {
@@ -698,9 +698,9 @@
       "kind": "domain-separator",
       "authorityPath": "spec/v1/protection/domains.json",
       "authorityPointer": "/domains",
-      "authorityDigest": "6cf2329a18f571e3f00aaf62e01e8980e7700ff1e5e8403a674293fc21cb26b3",
-      "authorityValueDigest": "23b8e522d4221c0165f0fb82033d203a75aa89e0b855f5a6ffd3029afecd9cdc",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "ea7e4a676fd554d18fb4c001d73d7e0f06a1ede16adefadfa9387aacd3b54a50",
+      "authorityValueDigest": "0f044ef9a501390238baa05633a79f38fb6d4b26c0c2b4d16034cc735f741f60",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_009_initial_forward_secrecy"
     },
     {
@@ -709,9 +709,9 @@
       "kind": "failure-enum",
       "authorityPath": "spec/v1/protection/failures.json",
       "authorityPointer": "/failures",
-      "authorityDigest": "b1b28c20f007f0e25be7f23c635dfef39ca4ce6e50a0d210c58290c038b9bbf9",
+      "authorityDigest": "b9096f7e5cba8f3a8a67d9e2429113ace633d6e00f2d386dfa2fc32908a73c10",
       "authorityValueDigest": "99aac31635d1fd604449e59e38116e237f39d776a4a28a94cb1bad4355f258ff",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_009_initial_forward_secrecy"
     },
     {
@@ -720,9 +720,9 @@
       "kind": "field-label",
       "authorityPath": "spec/v1/protection/labels.json",
       "authorityPointer": "/ratchetHeader",
-      "authorityDigest": "1ff9f42d5e63b6720bc7a40af7812957d56d7dda0ec413ff17e5e53cc3595857",
+      "authorityDigest": "5f9dd2253cffd46f4cde5d4f543c381a7c3806dd9db9066abe3e9d6579a62c0d",
       "authorityValueDigest": "db3101c2d04d732a1ef99666d74f08a9eb6ad9c2dfb04b44487dda319158078d",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_009_initial_forward_secrecy"
     },
     {
@@ -731,9 +731,9 @@
       "kind": "profile-id",
       "authorityPath": "spec/protection-profiles.json",
       "authorityPointer": "/profiles/0/profileId",
-      "authorityDigest": "77a01bd7f8d1399b1bd59626842e297db83f250fe8d50e4fc90b3b079db56f7e",
-      "authorityValueDigest": "b0a8800a73cf45f1c97d8eb714ee501ecb602126b47e184ae39f7e1e40360873",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "9196627146d359dc9c0238a5e96816309ab2a6763c4fed58d4f8401021e00fc3",
+      "authorityValueDigest": "b77b744d499fbae7fb32c08fc9505eb6042a91243413aea5832455f617a4dc34",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_009_initial_forward_secrecy"
     },
     {
@@ -742,9 +742,9 @@
       "kind": "protocol-line-id",
       "authorityPath": "spec/protocol-lines.json",
       "authorityPointer": "/lines/0/protocolLineId",
-      "authorityDigest": "752388c15145c3efb6f6949a3e3a4f37b7837379d527632c421ee0c34e38177a",
-      "authorityValueDigest": "ca7b885344b68264c23715ef76ad168e92bfb568d8d1a1bd18b54dea9ecd0328",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "02f19df5896044896d9b70c5d864d3720284e4dafbd413da6d5a82c3e4f1fec4",
+      "authorityValueDigest": "4bb00485f38a44d83e4f6a041b9dde48561c208b5ebc08e463b388133d1a870e",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_009_initial_forward_secrecy"
     },
     {
@@ -753,9 +753,9 @@
       "kind": "algorithm-id",
       "authorityPath": "spec/v1/protection/algorithms.json",
       "authorityPointer": "/primitives",
-      "authorityDigest": "a7e3bc97fa63b7038768270d9d9aea111cd60953c98096a41c8aa84c731a267c",
+      "authorityDigest": "e240b310f1faa53e709e3cb7ea19facbc49037c6f36b797eb635fac1f356a324",
       "authorityValueDigest": "523edc153cf6c10e9f06bcfcad96792d394f09636f4b62511babb44e3a580d24",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_010_double_ratchet_forward_secrecy"
     },
     {
@@ -764,9 +764,9 @@
       "kind": "bound",
       "authorityPath": "spec/v1/protection/bounds.json",
       "authorityPointer": "/bounds",
-      "authorityDigest": "ce4d8fef20815ab6731a79d2c011c4f294768a1e1fd959474aa91928bb81ad27",
-      "authorityValueDigest": "7e7d2a50a6bbbf6ed347e64af8922333868acc03a89369cc9a844a7d400b049f",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "b90686384a86587a17644a110c09ccf98086a0e5918e7acb03c35d7ac2ae9dd7",
+      "authorityValueDigest": "28944d6251e70fa55e0ae6c77dde4f718f491d82437f1e72ee76ac5f37bebd6c",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_010_double_ratchet_forward_secrecy"
     },
     {
@@ -775,9 +775,9 @@
       "kind": "domain-separator",
       "authorityPath": "spec/v1/protection/domains.json",
       "authorityPointer": "/domains",
-      "authorityDigest": "6cf2329a18f571e3f00aaf62e01e8980e7700ff1e5e8403a674293fc21cb26b3",
-      "authorityValueDigest": "23b8e522d4221c0165f0fb82033d203a75aa89e0b855f5a6ffd3029afecd9cdc",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "ea7e4a676fd554d18fb4c001d73d7e0f06a1ede16adefadfa9387aacd3b54a50",
+      "authorityValueDigest": "0f044ef9a501390238baa05633a79f38fb6d4b26c0c2b4d16034cc735f741f60",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_010_double_ratchet_forward_secrecy"
     },
     {
@@ -786,9 +786,9 @@
       "kind": "failure-enum",
       "authorityPath": "spec/v1/protection/failures.json",
       "authorityPointer": "/failures",
-      "authorityDigest": "b1b28c20f007f0e25be7f23c635dfef39ca4ce6e50a0d210c58290c038b9bbf9",
+      "authorityDigest": "b9096f7e5cba8f3a8a67d9e2429113ace633d6e00f2d386dfa2fc32908a73c10",
       "authorityValueDigest": "99aac31635d1fd604449e59e38116e237f39d776a4a28a94cb1bad4355f258ff",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_010_double_ratchet_forward_secrecy"
     },
     {
@@ -797,9 +797,9 @@
       "kind": "field-label",
       "authorityPath": "spec/v1/protection/labels.json",
       "authorityPointer": "/ratchetHeader",
-      "authorityDigest": "1ff9f42d5e63b6720bc7a40af7812957d56d7dda0ec413ff17e5e53cc3595857",
+      "authorityDigest": "5f9dd2253cffd46f4cde5d4f543c381a7c3806dd9db9066abe3e9d6579a62c0d",
       "authorityValueDigest": "db3101c2d04d732a1ef99666d74f08a9eb6ad9c2dfb04b44487dda319158078d",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_010_double_ratchet_forward_secrecy"
     },
     {
@@ -808,9 +808,9 @@
       "kind": "profile-id",
       "authorityPath": "spec/protection-profiles.json",
       "authorityPointer": "/profiles/0/profileId",
-      "authorityDigest": "77a01bd7f8d1399b1bd59626842e297db83f250fe8d50e4fc90b3b079db56f7e",
-      "authorityValueDigest": "b0a8800a73cf45f1c97d8eb714ee501ecb602126b47e184ae39f7e1e40360873",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "9196627146d359dc9c0238a5e96816309ab2a6763c4fed58d4f8401021e00fc3",
+      "authorityValueDigest": "b77b744d499fbae7fb32c08fc9505eb6042a91243413aea5832455f617a4dc34",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_010_double_ratchet_forward_secrecy"
     },
     {
@@ -819,9 +819,9 @@
       "kind": "protocol-line-id",
       "authorityPath": "spec/protocol-lines.json",
       "authorityPointer": "/lines/0/protocolLineId",
-      "authorityDigest": "752388c15145c3efb6f6949a3e3a4f37b7837379d527632c421ee0c34e38177a",
-      "authorityValueDigest": "ca7b885344b68264c23715ef76ad168e92bfb568d8d1a1bd18b54dea9ecd0328",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "02f19df5896044896d9b70c5d864d3720284e4dafbd413da6d5a82c3e4f1fec4",
+      "authorityValueDigest": "4bb00485f38a44d83e4f6a041b9dde48561c208b5ebc08e463b388133d1a870e",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_010_double_ratchet_forward_secrecy"
     },
     {
@@ -830,9 +830,9 @@
       "kind": "algorithm-id",
       "authorityPath": "spec/v1/protection/algorithms.json",
       "authorityPointer": "/primitives",
-      "authorityDigest": "a7e3bc97fa63b7038768270d9d9aea111cd60953c98096a41c8aa84c731a267c",
+      "authorityDigest": "e240b310f1faa53e709e3cb7ea19facbc49037c6f36b797eb635fac1f356a324",
       "authorityValueDigest": "523edc153cf6c10e9f06bcfcad96792d394f09636f4b62511babb44e3a580d24",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_011_double_ratchet_post_compromise_recovery"
     },
     {
@@ -841,9 +841,9 @@
       "kind": "bound",
       "authorityPath": "spec/v1/protection/bounds.json",
       "authorityPointer": "/bounds",
-      "authorityDigest": "ce4d8fef20815ab6731a79d2c011c4f294768a1e1fd959474aa91928bb81ad27",
-      "authorityValueDigest": "7e7d2a50a6bbbf6ed347e64af8922333868acc03a89369cc9a844a7d400b049f",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "b90686384a86587a17644a110c09ccf98086a0e5918e7acb03c35d7ac2ae9dd7",
+      "authorityValueDigest": "28944d6251e70fa55e0ae6c77dde4f718f491d82437f1e72ee76ac5f37bebd6c",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_011_double_ratchet_post_compromise_recovery"
     },
     {
@@ -852,9 +852,9 @@
       "kind": "domain-separator",
       "authorityPath": "spec/v1/protection/domains.json",
       "authorityPointer": "/domains",
-      "authorityDigest": "6cf2329a18f571e3f00aaf62e01e8980e7700ff1e5e8403a674293fc21cb26b3",
-      "authorityValueDigest": "23b8e522d4221c0165f0fb82033d203a75aa89e0b855f5a6ffd3029afecd9cdc",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "ea7e4a676fd554d18fb4c001d73d7e0f06a1ede16adefadfa9387aacd3b54a50",
+      "authorityValueDigest": "0f044ef9a501390238baa05633a79f38fb6d4b26c0c2b4d16034cc735f741f60",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_011_double_ratchet_post_compromise_recovery"
     },
     {
@@ -863,9 +863,9 @@
       "kind": "failure-enum",
       "authorityPath": "spec/v1/protection/failures.json",
       "authorityPointer": "/failures",
-      "authorityDigest": "b1b28c20f007f0e25be7f23c635dfef39ca4ce6e50a0d210c58290c038b9bbf9",
+      "authorityDigest": "b9096f7e5cba8f3a8a67d9e2429113ace633d6e00f2d386dfa2fc32908a73c10",
       "authorityValueDigest": "99aac31635d1fd604449e59e38116e237f39d776a4a28a94cb1bad4355f258ff",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_011_double_ratchet_post_compromise_recovery"
     },
     {
@@ -874,9 +874,9 @@
       "kind": "field-label",
       "authorityPath": "spec/v1/protection/labels.json",
       "authorityPointer": "/ratchetHeader",
-      "authorityDigest": "1ff9f42d5e63b6720bc7a40af7812957d56d7dda0ec413ff17e5e53cc3595857",
+      "authorityDigest": "5f9dd2253cffd46f4cde5d4f543c381a7c3806dd9db9066abe3e9d6579a62c0d",
       "authorityValueDigest": "db3101c2d04d732a1ef99666d74f08a9eb6ad9c2dfb04b44487dda319158078d",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_011_double_ratchet_post_compromise_recovery"
     },
     {
@@ -885,9 +885,9 @@
       "kind": "profile-id",
       "authorityPath": "spec/protection-profiles.json",
       "authorityPointer": "/profiles/0/profileId",
-      "authorityDigest": "77a01bd7f8d1399b1bd59626842e297db83f250fe8d50e4fc90b3b079db56f7e",
-      "authorityValueDigest": "b0a8800a73cf45f1c97d8eb714ee501ecb602126b47e184ae39f7e1e40360873",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "9196627146d359dc9c0238a5e96816309ab2a6763c4fed58d4f8401021e00fc3",
+      "authorityValueDigest": "b77b744d499fbae7fb32c08fc9505eb6042a91243413aea5832455f617a4dc34",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_011_double_ratchet_post_compromise_recovery"
     },
     {
@@ -896,9 +896,9 @@
       "kind": "protocol-line-id",
       "authorityPath": "spec/protocol-lines.json",
       "authorityPointer": "/lines/0/protocolLineId",
-      "authorityDigest": "752388c15145c3efb6f6949a3e3a4f37b7837379d527632c421ee0c34e38177a",
-      "authorityValueDigest": "ca7b885344b68264c23715ef76ad168e92bfb568d8d1a1bd18b54dea9ecd0328",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "02f19df5896044896d9b70c5d864d3720284e4dafbd413da6d5a82c3e4f1fec4",
+      "authorityValueDigest": "4bb00485f38a44d83e4f6a041b9dde48561c208b5ebc08e463b388133d1a870e",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_011_double_ratchet_post_compromise_recovery"
     },
     {
@@ -907,9 +907,9 @@
       "kind": "algorithm-id",
       "authorityPath": "spec/v1/protection/algorithms.json",
       "authorityPointer": "/primitives",
-      "authorityDigest": "a7e3bc97fa63b7038768270d9d9aea111cd60953c98096a41c8aa84c731a267c",
+      "authorityDigest": "e240b310f1faa53e709e3cb7ea19facbc49037c6f36b797eb635fac1f356a324",
       "authorityValueDigest": "523edc153cf6c10e9f06bcfcad96792d394f09636f4b62511babb44e3a580d24",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_012_replay_resistance"
     },
     {
@@ -918,9 +918,9 @@
       "kind": "bound",
       "authorityPath": "spec/v1/protection/bounds.json",
       "authorityPointer": "/bounds",
-      "authorityDigest": "ce4d8fef20815ab6731a79d2c011c4f294768a1e1fd959474aa91928bb81ad27",
-      "authorityValueDigest": "7e7d2a50a6bbbf6ed347e64af8922333868acc03a89369cc9a844a7d400b049f",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "b90686384a86587a17644a110c09ccf98086a0e5918e7acb03c35d7ac2ae9dd7",
+      "authorityValueDigest": "28944d6251e70fa55e0ae6c77dde4f718f491d82437f1e72ee76ac5f37bebd6c",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_012_replay_resistance"
     },
     {
@@ -929,9 +929,9 @@
       "kind": "domain-separator",
       "authorityPath": "spec/v1/protection/domains.json",
       "authorityPointer": "/domains",
-      "authorityDigest": "6cf2329a18f571e3f00aaf62e01e8980e7700ff1e5e8403a674293fc21cb26b3",
-      "authorityValueDigest": "23b8e522d4221c0165f0fb82033d203a75aa89e0b855f5a6ffd3029afecd9cdc",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "ea7e4a676fd554d18fb4c001d73d7e0f06a1ede16adefadfa9387aacd3b54a50",
+      "authorityValueDigest": "0f044ef9a501390238baa05633a79f38fb6d4b26c0c2b4d16034cc735f741f60",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_012_replay_resistance"
     },
     {
@@ -940,9 +940,9 @@
       "kind": "failure-enum",
       "authorityPath": "spec/v1/protection/failures.json",
       "authorityPointer": "/failures",
-      "authorityDigest": "b1b28c20f007f0e25be7f23c635dfef39ca4ce6e50a0d210c58290c038b9bbf9",
+      "authorityDigest": "b9096f7e5cba8f3a8a67d9e2429113ace633d6e00f2d386dfa2fc32908a73c10",
       "authorityValueDigest": "99aac31635d1fd604449e59e38116e237f39d776a4a28a94cb1bad4355f258ff",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_012_replay_resistance"
     },
     {
@@ -951,9 +951,9 @@
       "kind": "field-label",
       "authorityPath": "spec/v1/protection/labels.json",
       "authorityPointer": "/ratchetHeader",
-      "authorityDigest": "1ff9f42d5e63b6720bc7a40af7812957d56d7dda0ec413ff17e5e53cc3595857",
+      "authorityDigest": "5f9dd2253cffd46f4cde5d4f543c381a7c3806dd9db9066abe3e9d6579a62c0d",
       "authorityValueDigest": "db3101c2d04d732a1ef99666d74f08a9eb6ad9c2dfb04b44487dda319158078d",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_012_replay_resistance"
     },
     {
@@ -962,9 +962,9 @@
       "kind": "profile-id",
       "authorityPath": "spec/protection-profiles.json",
       "authorityPointer": "/profiles/0/profileId",
-      "authorityDigest": "77a01bd7f8d1399b1bd59626842e297db83f250fe8d50e4fc90b3b079db56f7e",
-      "authorityValueDigest": "b0a8800a73cf45f1c97d8eb714ee501ecb602126b47e184ae39f7e1e40360873",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "9196627146d359dc9c0238a5e96816309ab2a6763c4fed58d4f8401021e00fc3",
+      "authorityValueDigest": "b77b744d499fbae7fb32c08fc9505eb6042a91243413aea5832455f617a4dc34",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_012_replay_resistance"
     },
     {
@@ -973,9 +973,9 @@
       "kind": "protocol-line-id",
       "authorityPath": "spec/protocol-lines.json",
       "authorityPointer": "/lines/0/protocolLineId",
-      "authorityDigest": "752388c15145c3efb6f6949a3e3a4f37b7837379d527632c421ee0c34e38177a",
-      "authorityValueDigest": "ca7b885344b68264c23715ef76ad168e92bfb568d8d1a1bd18b54dea9ecd0328",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "02f19df5896044896d9b70c5d864d3720284e4dafbd413da6d5a82c3e4f1fec4",
+      "authorityValueDigest": "4bb00485f38a44d83e4f6a041b9dde48561c208b5ebc08e463b388133d1a870e",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_012_replay_resistance"
     },
     {
@@ -984,9 +984,9 @@
       "kind": "algorithm-id",
       "authorityPath": "spec/v1/protection/algorithms.json",
       "authorityPointer": "/primitives",
-      "authorityDigest": "a7e3bc97fa63b7038768270d9d9aea111cd60953c98096a41c8aa84c731a267c",
+      "authorityDigest": "e240b310f1faa53e709e3cb7ea19facbc49037c6f36b797eb635fac1f356a324",
       "authorityValueDigest": "523edc153cf6c10e9f06bcfcad96792d394f09636f4b62511babb44e3a580d24",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_013_state_rollback_resistance"
     },
     {
@@ -995,9 +995,9 @@
       "kind": "bound",
       "authorityPath": "spec/v1/protection/bounds.json",
       "authorityPointer": "/bounds",
-      "authorityDigest": "ce4d8fef20815ab6731a79d2c011c4f294768a1e1fd959474aa91928bb81ad27",
-      "authorityValueDigest": "7e7d2a50a6bbbf6ed347e64af8922333868acc03a89369cc9a844a7d400b049f",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "b90686384a86587a17644a110c09ccf98086a0e5918e7acb03c35d7ac2ae9dd7",
+      "authorityValueDigest": "28944d6251e70fa55e0ae6c77dde4f718f491d82437f1e72ee76ac5f37bebd6c",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_013_state_rollback_resistance"
     },
     {
@@ -1006,9 +1006,9 @@
       "kind": "domain-separator",
       "authorityPath": "spec/v1/protection/domains.json",
       "authorityPointer": "/domains",
-      "authorityDigest": "6cf2329a18f571e3f00aaf62e01e8980e7700ff1e5e8403a674293fc21cb26b3",
-      "authorityValueDigest": "23b8e522d4221c0165f0fb82033d203a75aa89e0b855f5a6ffd3029afecd9cdc",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "ea7e4a676fd554d18fb4c001d73d7e0f06a1ede16adefadfa9387aacd3b54a50",
+      "authorityValueDigest": "0f044ef9a501390238baa05633a79f38fb6d4b26c0c2b4d16034cc735f741f60",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_013_state_rollback_resistance"
     },
     {
@@ -1017,9 +1017,9 @@
       "kind": "failure-enum",
       "authorityPath": "spec/v1/protection/failures.json",
       "authorityPointer": "/failures",
-      "authorityDigest": "b1b28c20f007f0e25be7f23c635dfef39ca4ce6e50a0d210c58290c038b9bbf9",
+      "authorityDigest": "b9096f7e5cba8f3a8a67d9e2429113ace633d6e00f2d386dfa2fc32908a73c10",
       "authorityValueDigest": "99aac31635d1fd604449e59e38116e237f39d776a4a28a94cb1bad4355f258ff",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_013_state_rollback_resistance"
     },
     {
@@ -1028,9 +1028,9 @@
       "kind": "field-label",
       "authorityPath": "spec/v1/protection/labels.json",
       "authorityPointer": "/ratchetHeader",
-      "authorityDigest": "1ff9f42d5e63b6720bc7a40af7812957d56d7dda0ec413ff17e5e53cc3595857",
+      "authorityDigest": "5f9dd2253cffd46f4cde5d4f543c381a7c3806dd9db9066abe3e9d6579a62c0d",
       "authorityValueDigest": "db3101c2d04d732a1ef99666d74f08a9eb6ad9c2dfb04b44487dda319158078d",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_013_state_rollback_resistance"
     },
     {
@@ -1039,9 +1039,9 @@
       "kind": "profile-id",
       "authorityPath": "spec/protection-profiles.json",
       "authorityPointer": "/profiles/0/profileId",
-      "authorityDigest": "77a01bd7f8d1399b1bd59626842e297db83f250fe8d50e4fc90b3b079db56f7e",
-      "authorityValueDigest": "b0a8800a73cf45f1c97d8eb714ee501ecb602126b47e184ae39f7e1e40360873",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "9196627146d359dc9c0238a5e96816309ab2a6763c4fed58d4f8401021e00fc3",
+      "authorityValueDigest": "b77b744d499fbae7fb32c08fc9505eb6042a91243413aea5832455f617a4dc34",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_013_state_rollback_resistance"
     },
     {
@@ -1050,9 +1050,9 @@
       "kind": "protocol-line-id",
       "authorityPath": "spec/protocol-lines.json",
       "authorityPointer": "/lines/0/protocolLineId",
-      "authorityDigest": "752388c15145c3efb6f6949a3e3a4f37b7837379d527632c421ee0c34e38177a",
-      "authorityValueDigest": "ca7b885344b68264c23715ef76ad168e92bfb568d8d1a1bd18b54dea9ecd0328",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "02f19df5896044896d9b70c5d864d3720284e4dafbd413da6d5a82c3e4f1fec4",
+      "authorityValueDigest": "4bb00485f38a44d83e4f6a041b9dde48561c208b5ebc08e463b388133d1a870e",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_013_state_rollback_resistance"
     },
     {
@@ -1061,9 +1061,9 @@
       "kind": "algorithm-id",
       "authorityPath": "spec/v1/protection/algorithms.json",
       "authorityPointer": "/primitives",
-      "authorityDigest": "a7e3bc97fa63b7038768270d9d9aea111cd60953c98096a41c8aa84c731a267c",
+      "authorityDigest": "e240b310f1faa53e709e3cb7ea19facbc49037c6f36b797eb635fac1f356a324",
       "authorityValueDigest": "523edc153cf6c10e9f06bcfcad96792d394f09636f4b62511babb44e3a580d24",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_014_self_certifying_user_authority"
     },
     {
@@ -1072,9 +1072,9 @@
       "kind": "bound",
       "authorityPath": "spec/v1/identity/identity.policy.json",
       "authorityPointer": "/bounds",
-      "authorityDigest": "6677c214343e3d33de607f7dbb6daaa5a1df797459a06b6bf4cecd05d3dc055a",
+      "authorityDigest": "b34f9ce2f27c2430a62258290aed4e03b1d37868e5623fd1b8431ebf1d9701ac",
       "authorityValueDigest": "4742737eaac7f4bf25f3a58fbcd3ace5ebd38e508c6fe3551ec139af7a068c44",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_014_self_certifying_user_authority"
     },
     {
@@ -1083,9 +1083,9 @@
       "kind": "domain-separator",
       "authorityPath": "spec/v1/protection/domains.json",
       "authorityPointer": "/domains",
-      "authorityDigest": "6cf2329a18f571e3f00aaf62e01e8980e7700ff1e5e8403a674293fc21cb26b3",
-      "authorityValueDigest": "23b8e522d4221c0165f0fb82033d203a75aa89e0b855f5a6ffd3029afecd9cdc",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "ea7e4a676fd554d18fb4c001d73d7e0f06a1ede16adefadfa9387aacd3b54a50",
+      "authorityValueDigest": "0f044ef9a501390238baa05633a79f38fb6d4b26c0c2b4d16034cc735f741f60",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_014_self_certifying_user_authority"
     },
     {
@@ -1094,9 +1094,9 @@
       "kind": "failure-enum",
       "authorityPath": "spec/v1/identity/identity.policy.json",
       "authorityPointer": "/unknownPolicy",
-      "authorityDigest": "6677c214343e3d33de607f7dbb6daaa5a1df797459a06b6bf4cecd05d3dc055a",
+      "authorityDigest": "b34f9ce2f27c2430a62258290aed4e03b1d37868e5623fd1b8431ebf1d9701ac",
       "authorityValueDigest": "9d13b1bce40a105f17fefd9e747a8acda007392d70c2cdcb35e8227b1e9195a7",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_014_self_certifying_user_authority"
     },
     {
@@ -1105,9 +1105,9 @@
       "kind": "field-label",
       "authorityPath": "spec/v1/identity/labels.json",
       "authorityPointer": "/records/userAuthorityState",
-      "authorityDigest": "7821c0e9d865d88ab5d0a1793c09f1ea711b1fcb0798c917429a3c7e6a7c69ed",
+      "authorityDigest": "6382f74b88ce9bc11ce29a2d4efa19023790eccc653f8000bdda1554be9f08ab",
       "authorityValueDigest": "e8af67a66228c6c6a69f2ead17704518b3391fedbee7cf1bf5c744e3c01f8034",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_014_self_certifying_user_authority"
     },
     {
@@ -1116,9 +1116,9 @@
       "kind": "profile-id",
       "authorityPath": "spec/protection-profiles.json",
       "authorityPointer": "/profiles/0/profileId",
-      "authorityDigest": "77a01bd7f8d1399b1bd59626842e297db83f250fe8d50e4fc90b3b079db56f7e",
-      "authorityValueDigest": "b0a8800a73cf45f1c97d8eb714ee501ecb602126b47e184ae39f7e1e40360873",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "9196627146d359dc9c0238a5e96816309ab2a6763c4fed58d4f8401021e00fc3",
+      "authorityValueDigest": "b77b744d499fbae7fb32c08fc9505eb6042a91243413aea5832455f617a4dc34",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_014_self_certifying_user_authority"
     },
     {
@@ -1127,9 +1127,9 @@
       "kind": "protocol-line-id",
       "authorityPath": "spec/protocol-lines.json",
       "authorityPointer": "/lines/0/protocolLineId",
-      "authorityDigest": "752388c15145c3efb6f6949a3e3a4f37b7837379d527632c421ee0c34e38177a",
-      "authorityValueDigest": "ca7b885344b68264c23715ef76ad168e92bfb568d8d1a1bd18b54dea9ecd0328",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "02f19df5896044896d9b70c5d864d3720284e4dafbd413da6d5a82c3e4f1fec4",
+      "authorityValueDigest": "4bb00485f38a44d83e4f6a041b9dde48561c208b5ebc08e463b388133d1a870e",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_014_self_certifying_user_authority"
     },
     {
@@ -1138,9 +1138,9 @@
       "kind": "algorithm-id",
       "authorityPath": "spec/v1/protection/algorithms.json",
       "authorityPointer": "/primitives",
-      "authorityDigest": "a7e3bc97fa63b7038768270d9d9aea111cd60953c98096a41c8aa84c731a267c",
+      "authorityDigest": "e240b310f1faa53e709e3cb7ea19facbc49037c6f36b797eb635fac1f356a324",
       "authorityValueDigest": "523edc153cf6c10e9f06bcfcad96792d394f09636f4b62511babb44e3a580d24",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_015_route_migration_safety"
     },
     {
@@ -1149,9 +1149,9 @@
       "kind": "bound",
       "authorityPath": "spec/v1/protection/bounds.json",
       "authorityPointer": "/bounds",
-      "authorityDigest": "ce4d8fef20815ab6731a79d2c011c4f294768a1e1fd959474aa91928bb81ad27",
-      "authorityValueDigest": "7e7d2a50a6bbbf6ed347e64af8922333868acc03a89369cc9a844a7d400b049f",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "b90686384a86587a17644a110c09ccf98086a0e5918e7acb03c35d7ac2ae9dd7",
+      "authorityValueDigest": "28944d6251e70fa55e0ae6c77dde4f718f491d82437f1e72ee76ac5f37bebd6c",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_015_route_migration_safety"
     },
     {
@@ -1160,9 +1160,9 @@
       "kind": "domain-separator",
       "authorityPath": "spec/v1/protection/domains.json",
       "authorityPointer": "/domains",
-      "authorityDigest": "6cf2329a18f571e3f00aaf62e01e8980e7700ff1e5e8403a674293fc21cb26b3",
-      "authorityValueDigest": "23b8e522d4221c0165f0fb82033d203a75aa89e0b855f5a6ffd3029afecd9cdc",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "ea7e4a676fd554d18fb4c001d73d7e0f06a1ede16adefadfa9387aacd3b54a50",
+      "authorityValueDigest": "0f044ef9a501390238baa05633a79f38fb6d4b26c0c2b4d16034cc735f741f60",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_015_route_migration_safety"
     },
     {
@@ -1171,9 +1171,9 @@
       "kind": "failure-enum",
       "authorityPath": "spec/v1/protection/failures.json",
       "authorityPointer": "/failures",
-      "authorityDigest": "b1b28c20f007f0e25be7f23c635dfef39ca4ce6e50a0d210c58290c038b9bbf9",
+      "authorityDigest": "b9096f7e5cba8f3a8a67d9e2429113ace633d6e00f2d386dfa2fc32908a73c10",
       "authorityValueDigest": "99aac31635d1fd604449e59e38116e237f39d776a4a28a94cb1bad4355f258ff",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_015_route_migration_safety"
     },
     {
@@ -1182,9 +1182,9 @@
       "kind": "field-label",
       "authorityPath": "spec/v1/protection/labels.json",
       "authorityPointer": "/ratchetHeader",
-      "authorityDigest": "1ff9f42d5e63b6720bc7a40af7812957d56d7dda0ec413ff17e5e53cc3595857",
+      "authorityDigest": "5f9dd2253cffd46f4cde5d4f543c381a7c3806dd9db9066abe3e9d6579a62c0d",
       "authorityValueDigest": "db3101c2d04d732a1ef99666d74f08a9eb6ad9c2dfb04b44487dda319158078d",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_015_route_migration_safety"
     },
     {
@@ -1193,9 +1193,9 @@
       "kind": "profile-id",
       "authorityPath": "spec/protection-profiles.json",
       "authorityPointer": "/profiles/0/profileId",
-      "authorityDigest": "77a01bd7f8d1399b1bd59626842e297db83f250fe8d50e4fc90b3b079db56f7e",
-      "authorityValueDigest": "b0a8800a73cf45f1c97d8eb714ee501ecb602126b47e184ae39f7e1e40360873",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "9196627146d359dc9c0238a5e96816309ab2a6763c4fed58d4f8401021e00fc3",
+      "authorityValueDigest": "b77b744d499fbae7fb32c08fc9505eb6042a91243413aea5832455f617a4dc34",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_015_route_migration_safety"
     },
     {
@@ -1204,9 +1204,9 @@
       "kind": "protocol-line-id",
       "authorityPath": "spec/protocol-lines.json",
       "authorityPointer": "/lines/0/protocolLineId",
-      "authorityDigest": "752388c15145c3efb6f6949a3e3a4f37b7837379d527632c421ee0c34e38177a",
-      "authorityValueDigest": "ca7b885344b68264c23715ef76ad168e92bfb568d8d1a1bd18b54dea9ecd0328",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "02f19df5896044896d9b70c5d864d3720284e4dafbd413da6d5a82c3e4f1fec4",
+      "authorityValueDigest": "4bb00485f38a44d83e4f6a041b9dde48561c208b5ebc08e463b388133d1a870e",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_015_route_migration_safety"
     },
     {
@@ -1215,9 +1215,9 @@
       "kind": "algorithm-id",
       "authorityPath": "spec/v1/protection/algorithms.json",
       "authorityPointer": "/primitives",
-      "authorityDigest": "a7e3bc97fa63b7038768270d9d9aea111cd60953c98096a41c8aa84c731a267c",
+      "authorityDigest": "e240b310f1faa53e709e3cb7ea19facbc49037c6f36b797eb635fac1f356a324",
       "authorityValueDigest": "523edc153cf6c10e9f06bcfcad96792d394f09636f4b62511babb44e3a580d24",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_016_management_and_recovery_transition_authorization"
     },
     {
@@ -1226,9 +1226,9 @@
       "kind": "bound",
       "authorityPath": "spec/v1/identity/identity.policy.json",
       "authorityPointer": "/bounds",
-      "authorityDigest": "6677c214343e3d33de607f7dbb6daaa5a1df797459a06b6bf4cecd05d3dc055a",
+      "authorityDigest": "b34f9ce2f27c2430a62258290aed4e03b1d37868e5623fd1b8431ebf1d9701ac",
       "authorityValueDigest": "4742737eaac7f4bf25f3a58fbcd3ace5ebd38e508c6fe3551ec139af7a068c44",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_016_management_and_recovery_transition_authorization"
     },
     {
@@ -1237,9 +1237,9 @@
       "kind": "domain-separator",
       "authorityPath": "spec/v1/protection/domains.json",
       "authorityPointer": "/domains",
-      "authorityDigest": "6cf2329a18f571e3f00aaf62e01e8980e7700ff1e5e8403a674293fc21cb26b3",
-      "authorityValueDigest": "23b8e522d4221c0165f0fb82033d203a75aa89e0b855f5a6ffd3029afecd9cdc",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "ea7e4a676fd554d18fb4c001d73d7e0f06a1ede16adefadfa9387aacd3b54a50",
+      "authorityValueDigest": "0f044ef9a501390238baa05633a79f38fb6d4b26c0c2b4d16034cc735f741f60",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_016_management_and_recovery_transition_authorization"
     },
     {
@@ -1248,9 +1248,9 @@
       "kind": "failure-enum",
       "authorityPath": "spec/v1/identity/identity.policy.json",
       "authorityPointer": "/unknownPolicy",
-      "authorityDigest": "6677c214343e3d33de607f7dbb6daaa5a1df797459a06b6bf4cecd05d3dc055a",
+      "authorityDigest": "b34f9ce2f27c2430a62258290aed4e03b1d37868e5623fd1b8431ebf1d9701ac",
       "authorityValueDigest": "9d13b1bce40a105f17fefd9e747a8acda007392d70c2cdcb35e8227b1e9195a7",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_016_management_and_recovery_transition_authorization"
     },
     {
@@ -1259,9 +1259,9 @@
       "kind": "field-label",
       "authorityPath": "spec/v1/identity/labels.json",
       "authorityPointer": "/records/userAuthorityState",
-      "authorityDigest": "7821c0e9d865d88ab5d0a1793c09f1ea711b1fcb0798c917429a3c7e6a7c69ed",
+      "authorityDigest": "6382f74b88ce9bc11ce29a2d4efa19023790eccc653f8000bdda1554be9f08ab",
       "authorityValueDigest": "e8af67a66228c6c6a69f2ead17704518b3391fedbee7cf1bf5c744e3c01f8034",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_016_management_and_recovery_transition_authorization"
     },
     {
@@ -1270,9 +1270,9 @@
       "kind": "profile-id",
       "authorityPath": "spec/protection-profiles.json",
       "authorityPointer": "/profiles/0/profileId",
-      "authorityDigest": "77a01bd7f8d1399b1bd59626842e297db83f250fe8d50e4fc90b3b079db56f7e",
-      "authorityValueDigest": "b0a8800a73cf45f1c97d8eb714ee501ecb602126b47e184ae39f7e1e40360873",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "9196627146d359dc9c0238a5e96816309ab2a6763c4fed58d4f8401021e00fc3",
+      "authorityValueDigest": "b77b744d499fbae7fb32c08fc9505eb6042a91243413aea5832455f617a4dc34",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_016_management_and_recovery_transition_authorization"
     },
     {
@@ -1281,9 +1281,9 @@
       "kind": "protocol-line-id",
       "authorityPath": "spec/protocol-lines.json",
       "authorityPointer": "/lines/0/protocolLineId",
-      "authorityDigest": "752388c15145c3efb6f6949a3e3a4f37b7837379d527632c421ee0c34e38177a",
-      "authorityValueDigest": "ca7b885344b68264c23715ef76ad168e92bfb568d8d1a1bd18b54dea9ecd0328",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "02f19df5896044896d9b70c5d864d3720284e4dafbd413da6d5a82c3e4f1fec4",
+      "authorityValueDigest": "4bb00485f38a44d83e4f6a041b9dde48561c208b5ebc08e463b388133d1a870e",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_016_management_and_recovery_transition_authorization"
     },
     {
@@ -1292,9 +1292,9 @@
       "kind": "algorithm-id",
       "authorityPath": "spec/v1/protection/algorithms.json",
       "authorityPointer": "/primitives",
-      "authorityDigest": "a7e3bc97fa63b7038768270d9d9aea111cd60953c98096a41c8aa84c731a267c",
+      "authorityDigest": "e240b310f1faa53e709e3cb7ea19facbc49037c6f36b797eb635fac1f356a324",
       "authorityValueDigest": "523edc153cf6c10e9f06bcfcad96792d394f09636f4b62511babb44e3a580d24",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_017_endpoint_possession_authorization"
     },
     {
@@ -1303,9 +1303,9 @@
       "kind": "bound",
       "authorityPath": "spec/v1/identity/identity.policy.json",
       "authorityPointer": "/bounds",
-      "authorityDigest": "6677c214343e3d33de607f7dbb6daaa5a1df797459a06b6bf4cecd05d3dc055a",
+      "authorityDigest": "b34f9ce2f27c2430a62258290aed4e03b1d37868e5623fd1b8431ebf1d9701ac",
       "authorityValueDigest": "4742737eaac7f4bf25f3a58fbcd3ace5ebd38e508c6fe3551ec139af7a068c44",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_017_endpoint_possession_authorization"
     },
     {
@@ -1314,9 +1314,9 @@
       "kind": "domain-separator",
       "authorityPath": "spec/v1/protection/domains.json",
       "authorityPointer": "/domains",
-      "authorityDigest": "6cf2329a18f571e3f00aaf62e01e8980e7700ff1e5e8403a674293fc21cb26b3",
-      "authorityValueDigest": "23b8e522d4221c0165f0fb82033d203a75aa89e0b855f5a6ffd3029afecd9cdc",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "ea7e4a676fd554d18fb4c001d73d7e0f06a1ede16adefadfa9387aacd3b54a50",
+      "authorityValueDigest": "0f044ef9a501390238baa05633a79f38fb6d4b26c0c2b4d16034cc735f741f60",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_017_endpoint_possession_authorization"
     },
     {
@@ -1325,9 +1325,9 @@
       "kind": "failure-enum",
       "authorityPath": "spec/v1/identity/identity.policy.json",
       "authorityPointer": "/unknownPolicy",
-      "authorityDigest": "6677c214343e3d33de607f7dbb6daaa5a1df797459a06b6bf4cecd05d3dc055a",
+      "authorityDigest": "b34f9ce2f27c2430a62258290aed4e03b1d37868e5623fd1b8431ebf1d9701ac",
       "authorityValueDigest": "9d13b1bce40a105f17fefd9e747a8acda007392d70c2cdcb35e8227b1e9195a7",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_017_endpoint_possession_authorization"
     },
     {
@@ -1336,9 +1336,9 @@
       "kind": "field-label",
       "authorityPath": "spec/v1/identity/labels.json",
       "authorityPointer": "/records/userAuthorityState",
-      "authorityDigest": "7821c0e9d865d88ab5d0a1793c09f1ea711b1fcb0798c917429a3c7e6a7c69ed",
+      "authorityDigest": "6382f74b88ce9bc11ce29a2d4efa19023790eccc653f8000bdda1554be9f08ab",
       "authorityValueDigest": "e8af67a66228c6c6a69f2ead17704518b3391fedbee7cf1bf5c744e3c01f8034",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_017_endpoint_possession_authorization"
     },
     {
@@ -1347,9 +1347,9 @@
       "kind": "profile-id",
       "authorityPath": "spec/protection-profiles.json",
       "authorityPointer": "/profiles/0/profileId",
-      "authorityDigest": "77a01bd7f8d1399b1bd59626842e297db83f250fe8d50e4fc90b3b079db56f7e",
-      "authorityValueDigest": "b0a8800a73cf45f1c97d8eb714ee501ecb602126b47e184ae39f7e1e40360873",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "9196627146d359dc9c0238a5e96816309ab2a6763c4fed58d4f8401021e00fc3",
+      "authorityValueDigest": "b77b744d499fbae7fb32c08fc9505eb6042a91243413aea5832455f617a4dc34",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_017_endpoint_possession_authorization"
     },
     {
@@ -1358,9 +1358,9 @@
       "kind": "protocol-line-id",
       "authorityPath": "spec/protocol-lines.json",
       "authorityPointer": "/lines/0/protocolLineId",
-      "authorityDigest": "752388c15145c3efb6f6949a3e3a4f37b7837379d527632c421ee0c34e38177a",
-      "authorityValueDigest": "ca7b885344b68264c23715ef76ad168e92bfb568d8d1a1bd18b54dea9ecd0328",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "02f19df5896044896d9b70c5d864d3720284e4dafbd413da6d5a82c3e4f1fec4",
+      "authorityValueDigest": "4bb00485f38a44d83e4f6a041b9dde48561c208b5ebc08e463b388133d1a870e",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_017_endpoint_possession_authorization"
     },
     {
@@ -1369,9 +1369,9 @@
       "kind": "algorithm-id",
       "authorityPath": "spec/v1/protection/algorithms.json",
       "authorityPointer": "/primitives",
-      "authorityDigest": "a7e3bc97fa63b7038768270d9d9aea111cd60953c98096a41c8aa84c731a267c",
+      "authorityDigest": "e240b310f1faa53e709e3cb7ea19facbc49037c6f36b797eb635fac1f356a324",
       "authorityValueDigest": "523edc153cf6c10e9f06bcfcad96792d394f09636f4b62511babb44e3a580d24",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_018_acyclic_sibling_endpoint_authority_session_binding"
     },
     {
@@ -1380,9 +1380,9 @@
       "kind": "bound",
       "authorityPath": "spec/v1/identity/identity.policy.json",
       "authorityPointer": "/bounds",
-      "authorityDigest": "6677c214343e3d33de607f7dbb6daaa5a1df797459a06b6bf4cecd05d3dc055a",
+      "authorityDigest": "b34f9ce2f27c2430a62258290aed4e03b1d37868e5623fd1b8431ebf1d9701ac",
       "authorityValueDigest": "4742737eaac7f4bf25f3a58fbcd3ace5ebd38e508c6fe3551ec139af7a068c44",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_018_acyclic_sibling_endpoint_authority_session_binding"
     },
     {
@@ -1391,9 +1391,9 @@
       "kind": "domain-separator",
       "authorityPath": "spec/v1/protection/domains.json",
       "authorityPointer": "/domains",
-      "authorityDigest": "6cf2329a18f571e3f00aaf62e01e8980e7700ff1e5e8403a674293fc21cb26b3",
-      "authorityValueDigest": "23b8e522d4221c0165f0fb82033d203a75aa89e0b855f5a6ffd3029afecd9cdc",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "ea7e4a676fd554d18fb4c001d73d7e0f06a1ede16adefadfa9387aacd3b54a50",
+      "authorityValueDigest": "0f044ef9a501390238baa05633a79f38fb6d4b26c0c2b4d16034cc735f741f60",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_018_acyclic_sibling_endpoint_authority_session_binding"
     },
     {
@@ -1402,9 +1402,9 @@
       "kind": "failure-enum",
       "authorityPath": "spec/v1/identity/identity.policy.json",
       "authorityPointer": "/unknownPolicy",
-      "authorityDigest": "6677c214343e3d33de607f7dbb6daaa5a1df797459a06b6bf4cecd05d3dc055a",
+      "authorityDigest": "b34f9ce2f27c2430a62258290aed4e03b1d37868e5623fd1b8431ebf1d9701ac",
       "authorityValueDigest": "9d13b1bce40a105f17fefd9e747a8acda007392d70c2cdcb35e8227b1e9195a7",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_018_acyclic_sibling_endpoint_authority_session_binding"
     },
     {
@@ -1413,9 +1413,9 @@
       "kind": "field-label",
       "authorityPath": "spec/v1/identity/labels.json",
       "authorityPointer": "/records/userAuthorityState",
-      "authorityDigest": "7821c0e9d865d88ab5d0a1793c09f1ea711b1fcb0798c917429a3c7e6a7c69ed",
+      "authorityDigest": "6382f74b88ce9bc11ce29a2d4efa19023790eccc653f8000bdda1554be9f08ab",
       "authorityValueDigest": "e8af67a66228c6c6a69f2ead17704518b3391fedbee7cf1bf5c744e3c01f8034",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_018_acyclic_sibling_endpoint_authority_session_binding"
     },
     {
@@ -1424,9 +1424,9 @@
       "kind": "profile-id",
       "authorityPath": "spec/protection-profiles.json",
       "authorityPointer": "/profiles/0/profileId",
-      "authorityDigest": "77a01bd7f8d1399b1bd59626842e297db83f250fe8d50e4fc90b3b079db56f7e",
-      "authorityValueDigest": "b0a8800a73cf45f1c97d8eb714ee501ecb602126b47e184ae39f7e1e40360873",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "9196627146d359dc9c0238a5e96816309ab2a6763c4fed58d4f8401021e00fc3",
+      "authorityValueDigest": "b77b744d499fbae7fb32c08fc9505eb6042a91243413aea5832455f617a4dc34",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_018_acyclic_sibling_endpoint_authority_session_binding"
     },
     {
@@ -1435,9 +1435,9 @@
       "kind": "protocol-line-id",
       "authorityPath": "spec/protocol-lines.json",
       "authorityPointer": "/lines/0/protocolLineId",
-      "authorityDigest": "752388c15145c3efb6f6949a3e3a4f37b7837379d527632c421ee0c34e38177a",
-      "authorityValueDigest": "ca7b885344b68264c23715ef76ad168e92bfb568d8d1a1bd18b54dea9ecd0328",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "02f19df5896044896d9b70c5d864d3720284e4dafbd413da6d5a82c3e4f1fec4",
+      "authorityValueDigest": "4bb00485f38a44d83e4f6a041b9dde48561c208b5ebc08e463b388133d1a870e",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_018_acyclic_sibling_endpoint_authority_session_binding"
     },
     {
@@ -1446,9 +1446,9 @@
       "kind": "algorithm-id",
       "authorityPath": "spec/v1/protection/algorithms.json",
       "authorityPointer": "/primitives",
-      "authorityDigest": "a7e3bc97fa63b7038768270d9d9aea111cd60953c98096a41c8aa84c731a267c",
+      "authorityDigest": "e240b310f1faa53e709e3cb7ea19facbc49037c6f36b797eb635fac1f356a324",
       "authorityValueDigest": "523edc153cf6c10e9f06bcfcad96792d394f09636f4b62511babb44e3a580d24",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_019_authenticated_confirmation_finality"
     },
     {
@@ -1457,9 +1457,9 @@
       "kind": "bound",
       "authorityPath": "spec/v1/reliable/bounds.json",
       "authorityPointer": "/bounds",
-      "authorityDigest": "0aaf6d80eaaa70c26b4170329171859c484b6143cf6824bdd4f7f9d8894b8999",
+      "authorityDigest": "520154ec2a9b2c32919f2069b2fd3c98f1f78d8b8a405de7a1395f1810c4fc06",
       "authorityValueDigest": "d2d30ee0e7e03b5f235323190862dd455dd0b4c68eb5c7b32fd6d1bcb3ce5fe0",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_019_authenticated_confirmation_finality"
     },
     {
@@ -1468,9 +1468,9 @@
       "kind": "domain-separator",
       "authorityPath": "spec/v1/protection/domains.json",
       "authorityPointer": "/domains",
-      "authorityDigest": "6cf2329a18f571e3f00aaf62e01e8980e7700ff1e5e8403a674293fc21cb26b3",
-      "authorityValueDigest": "23b8e522d4221c0165f0fb82033d203a75aa89e0b855f5a6ffd3029afecd9cdc",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "ea7e4a676fd554d18fb4c001d73d7e0f06a1ede16adefadfa9387aacd3b54a50",
+      "authorityValueDigest": "0f044ef9a501390238baa05633a79f38fb6d4b26c0c2b4d16034cc735f741f60",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_019_authenticated_confirmation_finality"
     },
     {
@@ -1479,9 +1479,9 @@
       "kind": "failure-enum",
       "authorityPath": "spec/v1/reliable/registry.json",
       "authorityPointer": "/failurePolicy",
-      "authorityDigest": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f",
+      "authorityDigest": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc",
       "authorityValueDigest": "bdad54c6f21c624ad8a13c6f5ce3ee861f0d71a556afb725b863da21adf18a4d",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_019_authenticated_confirmation_finality"
     },
     {
@@ -1490,9 +1490,9 @@
       "kind": "field-label",
       "authorityPath": "spec/v1/reliable/labels.json",
       "authorityPointer": "/confirmation",
-      "authorityDigest": "e1ffeefcb9dc006978fd60efdbec2fcc0e14b580791b946788bd4c832bcb1d28",
+      "authorityDigest": "573c5e2f165b4088cd945c5b2a9bfd23ca5328575ff4105f81ec20380ed628c6",
       "authorityValueDigest": "139cfd221da26778c1ab345097436182ea19a1cde25c9f4cabf05b855dd9652f",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_019_authenticated_confirmation_finality"
     },
     {
@@ -1501,9 +1501,9 @@
       "kind": "profile-id",
       "authorityPath": "spec/protection-profiles.json",
       "authorityPointer": "/profiles/0/profileId",
-      "authorityDigest": "77a01bd7f8d1399b1bd59626842e297db83f250fe8d50e4fc90b3b079db56f7e",
-      "authorityValueDigest": "b0a8800a73cf45f1c97d8eb714ee501ecb602126b47e184ae39f7e1e40360873",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "9196627146d359dc9c0238a5e96816309ab2a6763c4fed58d4f8401021e00fc3",
+      "authorityValueDigest": "b77b744d499fbae7fb32c08fc9505eb6042a91243413aea5832455f617a4dc34",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_019_authenticated_confirmation_finality"
     },
     {
@@ -1512,9 +1512,9 @@
       "kind": "protocol-line-id",
       "authorityPath": "spec/protocol-lines.json",
       "authorityPointer": "/lines/0/protocolLineId",
-      "authorityDigest": "752388c15145c3efb6f6949a3e3a4f37b7837379d527632c421ee0c34e38177a",
-      "authorityValueDigest": "ca7b885344b68264c23715ef76ad168e92bfb568d8d1a1bd18b54dea9ecd0328",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "02f19df5896044896d9b70c5d864d3720284e4dafbd413da6d5a82c3e4f1fec4",
+      "authorityValueDigest": "4bb00485f38a44d83e4f6a041b9dde48561c208b5ebc08e463b388133d1a870e",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_019_authenticated_confirmation_finality"
     },
     {
@@ -1523,9 +1523,9 @@
       "kind": "algorithm-id",
       "authorityPath": "spec/v1/protection/algorithms.json",
       "authorityPointer": "/primitives",
-      "authorityDigest": "a7e3bc97fa63b7038768270d9d9aea111cd60953c98096a41c8aa84c731a267c",
+      "authorityDigest": "e240b310f1faa53e709e3cb7ea19facbc49037c6f36b797eb635fac1f356a324",
       "authorityValueDigest": "523edc153cf6c10e9f06bcfcad96792d394f09636f4b62511babb44e3a580d24",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_020_fail_closed_resource_bounds"
     },
     {
@@ -1534,9 +1534,9 @@
       "kind": "bound",
       "authorityPath": "spec/v1/protection/bounds.json",
       "authorityPointer": "/bounds",
-      "authorityDigest": "ce4d8fef20815ab6731a79d2c011c4f294768a1e1fd959474aa91928bb81ad27",
-      "authorityValueDigest": "7e7d2a50a6bbbf6ed347e64af8922333868acc03a89369cc9a844a7d400b049f",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "b90686384a86587a17644a110c09ccf98086a0e5918e7acb03c35d7ac2ae9dd7",
+      "authorityValueDigest": "28944d6251e70fa55e0ae6c77dde4f718f491d82437f1e72ee76ac5f37bebd6c",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_020_fail_closed_resource_bounds"
     },
     {
@@ -1545,9 +1545,9 @@
       "kind": "domain-separator",
       "authorityPath": "spec/v1/protection/domains.json",
       "authorityPointer": "/domains",
-      "authorityDigest": "6cf2329a18f571e3f00aaf62e01e8980e7700ff1e5e8403a674293fc21cb26b3",
-      "authorityValueDigest": "23b8e522d4221c0165f0fb82033d203a75aa89e0b855f5a6ffd3029afecd9cdc",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "ea7e4a676fd554d18fb4c001d73d7e0f06a1ede16adefadfa9387aacd3b54a50",
+      "authorityValueDigest": "0f044ef9a501390238baa05633a79f38fb6d4b26c0c2b4d16034cc735f741f60",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_020_fail_closed_resource_bounds"
     },
     {
@@ -1556,9 +1556,9 @@
       "kind": "failure-enum",
       "authorityPath": "spec/v1/protection/failures.json",
       "authorityPointer": "/failures",
-      "authorityDigest": "b1b28c20f007f0e25be7f23c635dfef39ca4ce6e50a0d210c58290c038b9bbf9",
+      "authorityDigest": "b9096f7e5cba8f3a8a67d9e2429113ace633d6e00f2d386dfa2fc32908a73c10",
       "authorityValueDigest": "99aac31635d1fd604449e59e38116e237f39d776a4a28a94cb1bad4355f258ff",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_020_fail_closed_resource_bounds"
     },
     {
@@ -1567,9 +1567,9 @@
       "kind": "field-label",
       "authorityPath": "spec/v1/protection/labels.json",
       "authorityPointer": "/ratchetHeader",
-      "authorityDigest": "1ff9f42d5e63b6720bc7a40af7812957d56d7dda0ec413ff17e5e53cc3595857",
+      "authorityDigest": "5f9dd2253cffd46f4cde5d4f543c381a7c3806dd9db9066abe3e9d6579a62c0d",
       "authorityValueDigest": "db3101c2d04d732a1ef99666d74f08a9eb6ad9c2dfb04b44487dda319158078d",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_020_fail_closed_resource_bounds"
     },
     {
@@ -1578,9 +1578,9 @@
       "kind": "profile-id",
       "authorityPath": "spec/protection-profiles.json",
       "authorityPointer": "/profiles/0/profileId",
-      "authorityDigest": "77a01bd7f8d1399b1bd59626842e297db83f250fe8d50e4fc90b3b079db56f7e",
-      "authorityValueDigest": "b0a8800a73cf45f1c97d8eb714ee501ecb602126b47e184ae39f7e1e40360873",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "9196627146d359dc9c0238a5e96816309ab2a6763c4fed58d4f8401021e00fc3",
+      "authorityValueDigest": "b77b744d499fbae7fb32c08fc9505eb6042a91243413aea5832455f617a4dc34",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_020_fail_closed_resource_bounds"
     },
     {
@@ -1589,9 +1589,9 @@
       "kind": "protocol-line-id",
       "authorityPath": "spec/protocol-lines.json",
       "authorityPointer": "/lines/0/protocolLineId",
-      "authorityDigest": "752388c15145c3efb6f6949a3e3a4f37b7837379d527632c421ee0c34e38177a",
-      "authorityValueDigest": "ca7b885344b68264c23715ef76ad168e92bfb568d8d1a1bd18b54dea9ecd0328",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "02f19df5896044896d9b70c5d864d3720284e4dafbd413da6d5a82c3e4f1fec4",
+      "authorityValueDigest": "4bb00485f38a44d83e4f6a041b9dde48561c208b5ebc08e463b388133d1a870e",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_020_fail_closed_resource_bounds"
     },
     {
@@ -1600,9 +1600,9 @@
       "kind": "algorithm-id",
       "authorityPath": "spec/v1/protection/algorithms.json",
       "authorityPointer": "/primitives",
-      "authorityDigest": "a7e3bc97fa63b7038768270d9d9aea111cd60953c98096a41c8aa84c731a267c",
+      "authorityDigest": "e240b310f1faa53e709e3cb7ea19facbc49037c6f36b797eb635fac1f356a324",
       "authorityValueDigest": "523edc153cf6c10e9f06bcfcad96792d394f09636f4b62511babb44e3a580d24",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_021_pairwise_record_confidentiality"
     },
     {
@@ -1611,9 +1611,9 @@
       "kind": "bound",
       "authorityPath": "spec/v1/protection/bounds.json",
       "authorityPointer": "/bounds",
-      "authorityDigest": "ce4d8fef20815ab6731a79d2c011c4f294768a1e1fd959474aa91928bb81ad27",
-      "authorityValueDigest": "7e7d2a50a6bbbf6ed347e64af8922333868acc03a89369cc9a844a7d400b049f",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "b90686384a86587a17644a110c09ccf98086a0e5918e7acb03c35d7ac2ae9dd7",
+      "authorityValueDigest": "28944d6251e70fa55e0ae6c77dde4f718f491d82437f1e72ee76ac5f37bebd6c",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_021_pairwise_record_confidentiality"
     },
     {
@@ -1622,9 +1622,9 @@
       "kind": "domain-separator",
       "authorityPath": "spec/v1/protection/domains.json",
       "authorityPointer": "/domains",
-      "authorityDigest": "6cf2329a18f571e3f00aaf62e01e8980e7700ff1e5e8403a674293fc21cb26b3",
-      "authorityValueDigest": "23b8e522d4221c0165f0fb82033d203a75aa89e0b855f5a6ffd3029afecd9cdc",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "ea7e4a676fd554d18fb4c001d73d7e0f06a1ede16adefadfa9387aacd3b54a50",
+      "authorityValueDigest": "0f044ef9a501390238baa05633a79f38fb6d4b26c0c2b4d16034cc735f741f60",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_021_pairwise_record_confidentiality"
     },
     {
@@ -1633,9 +1633,9 @@
       "kind": "failure-enum",
       "authorityPath": "spec/v1/protection/failures.json",
       "authorityPointer": "/failures",
-      "authorityDigest": "b1b28c20f007f0e25be7f23c635dfef39ca4ce6e50a0d210c58290c038b9bbf9",
+      "authorityDigest": "b9096f7e5cba8f3a8a67d9e2429113ace633d6e00f2d386dfa2fc32908a73c10",
       "authorityValueDigest": "99aac31635d1fd604449e59e38116e237f39d776a4a28a94cb1bad4355f258ff",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_021_pairwise_record_confidentiality"
     },
     {
@@ -1644,9 +1644,9 @@
       "kind": "field-label",
       "authorityPath": "spec/v1/protection/labels.json",
       "authorityPointer": "/ratchetHeader",
-      "authorityDigest": "1ff9f42d5e63b6720bc7a40af7812957d56d7dda0ec413ff17e5e53cc3595857",
+      "authorityDigest": "5f9dd2253cffd46f4cde5d4f543c381a7c3806dd9db9066abe3e9d6579a62c0d",
       "authorityValueDigest": "db3101c2d04d732a1ef99666d74f08a9eb6ad9c2dfb04b44487dda319158078d",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_021_pairwise_record_confidentiality"
     },
     {
@@ -1655,9 +1655,9 @@
       "kind": "profile-id",
       "authorityPath": "spec/protection-profiles.json",
       "authorityPointer": "/profiles/0/profileId",
-      "authorityDigest": "77a01bd7f8d1399b1bd59626842e297db83f250fe8d50e4fc90b3b079db56f7e",
-      "authorityValueDigest": "b0a8800a73cf45f1c97d8eb714ee501ecb602126b47e184ae39f7e1e40360873",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "9196627146d359dc9c0238a5e96816309ab2a6763c4fed58d4f8401021e00fc3",
+      "authorityValueDigest": "b77b744d499fbae7fb32c08fc9505eb6042a91243413aea5832455f617a4dc34",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_021_pairwise_record_confidentiality"
     },
     {
@@ -1666,9 +1666,9 @@
       "kind": "protocol-line-id",
       "authorityPath": "spec/protocol-lines.json",
       "authorityPointer": "/lines/0/protocolLineId",
-      "authorityDigest": "752388c15145c3efb6f6949a3e3a4f37b7837379d527632c421ee0c34e38177a",
-      "authorityValueDigest": "ca7b885344b68264c23715ef76ad168e92bfb568d8d1a1bd18b54dea9ecd0328",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "02f19df5896044896d9b70c5d864d3720284e4dafbd413da6d5a82c3e4f1fec4",
+      "authorityValueDigest": "4bb00485f38a44d83e4f6a041b9dde48561c208b5ebc08e463b388133d1a870e",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_021_pairwise_record_confidentiality"
     },
     {
@@ -1677,9 +1677,9 @@
       "kind": "algorithm-id",
       "authorityPath": "spec/v1/protection/algorithms.json",
       "authorityPointer": "/primitives",
-      "authorityDigest": "a7e3bc97fa63b7038768270d9d9aea111cd60953c98096a41c8aa84c731a267c",
+      "authorityDigest": "e240b310f1faa53e709e3cb7ea19facbc49037c6f36b797eb635fac1f356a324",
       "authorityValueDigest": "523edc153cf6c10e9f06bcfcad96792d394f09636f4b62511babb44e3a580d24",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_022_pairwise_record_authentication_and_integrity"
     },
     {
@@ -1688,9 +1688,9 @@
       "kind": "bound",
       "authorityPath": "spec/v1/protection/bounds.json",
       "authorityPointer": "/bounds",
-      "authorityDigest": "ce4d8fef20815ab6731a79d2c011c4f294768a1e1fd959474aa91928bb81ad27",
-      "authorityValueDigest": "7e7d2a50a6bbbf6ed347e64af8922333868acc03a89369cc9a844a7d400b049f",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "b90686384a86587a17644a110c09ccf98086a0e5918e7acb03c35d7ac2ae9dd7",
+      "authorityValueDigest": "28944d6251e70fa55e0ae6c77dde4f718f491d82437f1e72ee76ac5f37bebd6c",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_022_pairwise_record_authentication_and_integrity"
     },
     {
@@ -1699,9 +1699,9 @@
       "kind": "domain-separator",
       "authorityPath": "spec/v1/protection/domains.json",
       "authorityPointer": "/domains",
-      "authorityDigest": "6cf2329a18f571e3f00aaf62e01e8980e7700ff1e5e8403a674293fc21cb26b3",
-      "authorityValueDigest": "23b8e522d4221c0165f0fb82033d203a75aa89e0b855f5a6ffd3029afecd9cdc",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "ea7e4a676fd554d18fb4c001d73d7e0f06a1ede16adefadfa9387aacd3b54a50",
+      "authorityValueDigest": "0f044ef9a501390238baa05633a79f38fb6d4b26c0c2b4d16034cc735f741f60",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_022_pairwise_record_authentication_and_integrity"
     },
     {
@@ -1710,9 +1710,9 @@
       "kind": "failure-enum",
       "authorityPath": "spec/v1/protection/failures.json",
       "authorityPointer": "/failures",
-      "authorityDigest": "b1b28c20f007f0e25be7f23c635dfef39ca4ce6e50a0d210c58290c038b9bbf9",
+      "authorityDigest": "b9096f7e5cba8f3a8a67d9e2429113ace633d6e00f2d386dfa2fc32908a73c10",
       "authorityValueDigest": "99aac31635d1fd604449e59e38116e237f39d776a4a28a94cb1bad4355f258ff",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_022_pairwise_record_authentication_and_integrity"
     },
     {
@@ -1721,9 +1721,9 @@
       "kind": "field-label",
       "authorityPath": "spec/v1/protection/labels.json",
       "authorityPointer": "/ratchetHeader",
-      "authorityDigest": "1ff9f42d5e63b6720bc7a40af7812957d56d7dda0ec413ff17e5e53cc3595857",
+      "authorityDigest": "5f9dd2253cffd46f4cde5d4f543c381a7c3806dd9db9066abe3e9d6579a62c0d",
       "authorityValueDigest": "db3101c2d04d732a1ef99666d74f08a9eb6ad9c2dfb04b44487dda319158078d",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_022_pairwise_record_authentication_and_integrity"
     },
     {
@@ -1732,9 +1732,9 @@
       "kind": "profile-id",
       "authorityPath": "spec/protection-profiles.json",
       "authorityPointer": "/profiles/0/profileId",
-      "authorityDigest": "77a01bd7f8d1399b1bd59626842e297db83f250fe8d50e4fc90b3b079db56f7e",
-      "authorityValueDigest": "b0a8800a73cf45f1c97d8eb714ee501ecb602126b47e184ae39f7e1e40360873",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "9196627146d359dc9c0238a5e96816309ab2a6763c4fed58d4f8401021e00fc3",
+      "authorityValueDigest": "b77b744d499fbae7fb32c08fc9505eb6042a91243413aea5832455f617a4dc34",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_022_pairwise_record_authentication_and_integrity"
     },
     {
@@ -1743,9 +1743,9 @@
       "kind": "protocol-line-id",
       "authorityPath": "spec/protocol-lines.json",
       "authorityPointer": "/lines/0/protocolLineId",
-      "authorityDigest": "752388c15145c3efb6f6949a3e3a4f37b7837379d527632c421ee0c34e38177a",
-      "authorityValueDigest": "ca7b885344b68264c23715ef76ad168e92bfb568d8d1a1bd18b54dea9ecd0328",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "02f19df5896044896d9b70c5d864d3720284e4dafbd413da6d5a82c3e4f1fec4",
+      "authorityValueDigest": "4bb00485f38a44d83e4f6a041b9dde48561c208b5ebc08e463b388133d1a870e",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_022_pairwise_record_authentication_and_integrity"
     },
     {
@@ -1754,9 +1754,9 @@
       "kind": "algorithm-id",
       "authorityPath": "spec/v1/protection/algorithms.json",
       "authorityPointer": "/primitives",
-      "authorityDigest": "a7e3bc97fa63b7038768270d9d9aea111cd60953c98096a41c8aa84c731a267c",
+      "authorityDigest": "e240b310f1faa53e709e3cb7ea19facbc49037c6f36b797eb635fac1f356a324",
       "authorityValueDigest": "523edc153cf6c10e9f06bcfcad96792d394f09636f4b62511babb44e3a580d24",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_023_sender_metadata_confidentiality"
     },
     {
@@ -1765,9 +1765,9 @@
       "kind": "bound",
       "authorityPath": "spec/v1/protection/bounds.json",
       "authorityPointer": "/bounds",
-      "authorityDigest": "ce4d8fef20815ab6731a79d2c011c4f294768a1e1fd959474aa91928bb81ad27",
-      "authorityValueDigest": "7e7d2a50a6bbbf6ed347e64af8922333868acc03a89369cc9a844a7d400b049f",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "b90686384a86587a17644a110c09ccf98086a0e5918e7acb03c35d7ac2ae9dd7",
+      "authorityValueDigest": "28944d6251e70fa55e0ae6c77dde4f718f491d82437f1e72ee76ac5f37bebd6c",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_023_sender_metadata_confidentiality"
     },
     {
@@ -1776,9 +1776,9 @@
       "kind": "domain-separator",
       "authorityPath": "spec/v1/protection/domains.json",
       "authorityPointer": "/domains",
-      "authorityDigest": "6cf2329a18f571e3f00aaf62e01e8980e7700ff1e5e8403a674293fc21cb26b3",
-      "authorityValueDigest": "23b8e522d4221c0165f0fb82033d203a75aa89e0b855f5a6ffd3029afecd9cdc",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "ea7e4a676fd554d18fb4c001d73d7e0f06a1ede16adefadfa9387aacd3b54a50",
+      "authorityValueDigest": "0f044ef9a501390238baa05633a79f38fb6d4b26c0c2b4d16034cc735f741f60",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_023_sender_metadata_confidentiality"
     },
     {
@@ -1787,9 +1787,9 @@
       "kind": "failure-enum",
       "authorityPath": "spec/v1/protection/failures.json",
       "authorityPointer": "/failures",
-      "authorityDigest": "b1b28c20f007f0e25be7f23c635dfef39ca4ce6e50a0d210c58290c038b9bbf9",
+      "authorityDigest": "b9096f7e5cba8f3a8a67d9e2429113ace633d6e00f2d386dfa2fc32908a73c10",
       "authorityValueDigest": "99aac31635d1fd604449e59e38116e237f39d776a4a28a94cb1bad4355f258ff",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_023_sender_metadata_confidentiality"
     },
     {
@@ -1798,9 +1798,9 @@
       "kind": "field-label",
       "authorityPath": "spec/v1/protection/labels.json",
       "authorityPointer": "/ratchetHeader",
-      "authorityDigest": "1ff9f42d5e63b6720bc7a40af7812957d56d7dda0ec413ff17e5e53cc3595857",
+      "authorityDigest": "5f9dd2253cffd46f4cde5d4f543c381a7c3806dd9db9066abe3e9d6579a62c0d",
       "authorityValueDigest": "db3101c2d04d732a1ef99666d74f08a9eb6ad9c2dfb04b44487dda319158078d",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_023_sender_metadata_confidentiality"
     },
     {
@@ -1809,9 +1809,9 @@
       "kind": "profile-id",
       "authorityPath": "spec/protection-profiles.json",
       "authorityPointer": "/profiles/0/profileId",
-      "authorityDigest": "77a01bd7f8d1399b1bd59626842e297db83f250fe8d50e4fc90b3b079db56f7e",
-      "authorityValueDigest": "b0a8800a73cf45f1c97d8eb714ee501ecb602126b47e184ae39f7e1e40360873",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "9196627146d359dc9c0238a5e96816309ab2a6763c4fed58d4f8401021e00fc3",
+      "authorityValueDigest": "b77b744d499fbae7fb32c08fc9505eb6042a91243413aea5832455f617a4dc34",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_023_sender_metadata_confidentiality"
     },
     {
@@ -1820,9 +1820,9 @@
       "kind": "protocol-line-id",
       "authorityPath": "spec/protocol-lines.json",
       "authorityPointer": "/lines/0/protocolLineId",
-      "authorityDigest": "752388c15145c3efb6f6949a3e3a4f37b7837379d527632c421ee0c34e38177a",
-      "authorityValueDigest": "ca7b885344b68264c23715ef76ad168e92bfb568d8d1a1bd18b54dea9ecd0328",
-      "proofModel": "formal/generated/licoarc-core-v1.spthy",
+      "authorityDigest": "02f19df5896044896d9b70c5d864d3720284e4dafbd413da6d5a82c3e4f1fec4",
+      "authorityValueDigest": "4bb00485f38a44d83e4f6a041b9dde48561c208b5ebc08e463b388133d1a870e",
+      "proofModel": "formal/generated/cordinary-core-v1.spthy",
       "proofLemma": "SEC_023_sender_metadata_confidentiality"
     }
   ],

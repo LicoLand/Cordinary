@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/schemas/conformance-manifest.schema.json",
-  "title": "LicoArc lifecycle-generic aggregate conformance manifest",
+  "$id": "https://cordinary.org/spec/schemas/conformance-manifest.schema.json",
+  "title": "Cordinary lifecycle-generic aggregate conformance manifest",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -19,27 +19,27 @@
   ],
   "properties": {
     "$schema": {
-      "const": "https://licoarc.com/spec/schemas/conformance-manifest.schema.json"
+      "const": "https://cordinary.org/spec/schemas/conformance-manifest.schema.json"
     },
     "manifestVersion": {
       "type": "string",
-      "pattern": "^licoarc[.]conformance-manifest[.]v[1-9][0-9]*$",
+      "pattern": "^cordinary[.]conformance-manifest[.]v[1-9][0-9]*$",
       "maxLength": 128
     },
     "wireId": {
-      "$ref": "https://licoarc.com/spec/schemas/catalog-common.schema.json#/$defs/protocolLocator"
+      "$ref": "https://cordinary.org/spec/schemas/catalog-common.schema.json#/$defs/protocolLocator"
     },
     "protocolLineId": {
-      "$ref": "https://licoarc.com/spec/schemas/catalog-common.schema.json#/$defs/pendingDigest256"
+      "$ref": "https://cordinary.org/spec/schemas/catalog-common.schema.json#/$defs/pendingDigest256"
     },
     "generation": {
-      "$ref": "https://licoarc.com/spec/schemas/catalog-common.schema.json#/$defs/generation"
+      "$ref": "https://cordinary.org/spec/schemas/catalog-common.schema.json#/$defs/generation"
     },
     "lifecycle": {
-      "$ref": "https://licoarc.com/spec/schemas/catalog-common.schema.json#/$defs/lifecycle"
+      "$ref": "https://cordinary.org/spec/schemas/catalog-common.schema.json#/$defs/lifecycle"
     },
     "definitionStatus": {
-      "$ref": "https://licoarc.com/spec/schemas/catalog-common.schema.json#/$defs/definitionStatus"
+      "$ref": "https://cordinary.org/spec/schemas/catalog-common.schema.json#/$defs/definitionStatus"
     },
     "capabilityCorpora": {
       "type": "array",
@@ -58,10 +58,10 @@
         ],
         "properties": {
           "capabilityId": {
-            "$ref": "https://licoarc.com/spec/schemas/catalog-common.schema.json#/$defs/protocolLocator"
+            "$ref": "https://cordinary.org/spec/schemas/catalog-common.schema.json#/$defs/protocolLocator"
           },
           "definitionStatus": {
-            "$ref": "https://licoarc.com/spec/schemas/catalog-common.schema.json#/$defs/definitionStatus"
+            "$ref": "https://cordinary.org/spec/schemas/catalog-common.schema.json#/$defs/definitionStatus"
           },
           "manifestPath": {
             "type": "string",
@@ -69,14 +69,14 @@
             "maxLength": 256
           },
           "sourceDigest": {
-            "$ref": "https://licoarc.com/spec/schemas/catalog-common.schema.json#/$defs/pendingDigest256"
+            "$ref": "https://cordinary.org/spec/schemas/catalog-common.schema.json#/$defs/pendingDigest256"
           },
           "protectionProfileIds": {
             "type": "array",
             "maxItems": 16,
             "uniqueItems": true,
             "items": {
-              "$ref": "https://licoarc.com/spec/schemas/catalog-common.schema.json#/$defs/digest256"
+              "$ref": "https://cordinary.org/spec/schemas/catalog-common.schema.json#/$defs/digest256"
             }
           },
           "complete": {
@@ -106,7 +106,7 @@
             "maxLength": 128
           },
           "definitionStatus": {
-            "$ref": "https://licoarc.com/spec/schemas/catalog-common.schema.json#/$defs/definitionStatus"
+            "$ref": "https://cordinary.org/spec/schemas/catalog-common.schema.json#/$defs/definitionStatus"
           },
           "manifestPath": {
             "type": "string",
@@ -114,7 +114,7 @@
             "maxLength": 256
           },
           "sourceDigest": {
-            "$ref": "https://licoarc.com/spec/schemas/catalog-common.schema.json#/$defs/pendingDigest256"
+            "$ref": "https://cordinary.org/spec/schemas/catalog-common.schema.json#/$defs/pendingDigest256"
           },
           "complete": {
             "type": "boolean"

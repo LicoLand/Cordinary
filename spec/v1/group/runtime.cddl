@@ -1,4 +1,4 @@
-; Lico Arc Protocol v1 Group Collaboration runtime profile.
+; Cordinary Protocol v1 Group Collaboration runtime profile.
 ; Labels are compact unsigned integers and all maps/arrays are definite.
 ; Endpoint protection supplies confidentiality and authentication; this
 ; profile never delegates state authority to a Station or product permission.

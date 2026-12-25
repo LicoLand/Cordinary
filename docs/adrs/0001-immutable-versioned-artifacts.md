@@ -14,10 +14,10 @@ alone cannot identify those semantics.
   definition-level corpora live under matching `conformance/v1/` paths.
 - `spec/v1/manifest.json` composes the exact mandatory capabilities, Profile
   identities, stable security claims, lifecycle policy, and allowed source
-  closure for `licoarc.protocol-line.v1`.
+  closure for `cordinary.protocol-line.v1`.
 - Protection Profile and Protocol Line identities are SHA-256 digests of named,
   deterministic, non-circular semantic projections.
-- `artifacts/v1/licoarc.bundle.json` is generated deterministically from the
+- `artifacts/v1/cordinary.bundle.json` is generated deterministically from the
   declared tracked graph and binds its exact embedded sources.
 - Candidate source changes require identity recomputation and artifact
   regeneration under the sole initial V1 / Generation 1 definition.

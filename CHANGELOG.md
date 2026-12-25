@@ -8,10 +8,10 @@ or operation evidence.
 
 ### Changed
 
-- Replace the `licoarc.https-transport.v1` capability with
-  `licoarc.mailbox-transport.v1`: one persistent authenticated WebSocket
+- Replace the legacy HTTPS transport capability with
+  `cordinary.mailbox-transport.v1`: one persistent authenticated WebSocket
   carrier (`wss://<station>/v1/mailbox`, TLS 1.3, subprotocol
-  `licoarc.mailbox.v1`), eight deterministic-CBOR frames (HELLO, SEND, ACK;
+  `cordinary.mailbox.v1`), eight deterministic-CBOR frames (HELLO, SEND, ACK;
   CHALLENGE, READY, RESULT, DELIVER, DRAINED), endpoint-minted
   `mailboxId ‖ endpointTag` delivery handles, permanent mailbox storage
   until recipient ACK or revocation, at-least-once delivery, 16/16 windows,
@@ -21,7 +21,7 @@ or operation evidence.
   operation-id, and window fields are removed; the protocol-line identity
   is recomputed over the new capability set.
 
-- Define the unreleased `licoarc.protocol-line.v1` as V1 / Generation 1
+- Define the unreleased `cordinary.protocol-line.v1` as V1 / Generation 1
   and all eight mandatory capabilities: Protocol Foundation, Identity, Pairwise Protection,
   Generic Messaging, Reliable Exchange, Mailbox Transport, Group Collaboration,
   and Federation Governance.

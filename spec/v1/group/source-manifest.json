@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/group/source-manifest.json",
-  "manifestVersion": "licoarc.group-collaboration-source-manifest.v1",
-  "contractVersion": "licoarc.group-collaboration.v1",
+  "$id": "https://cordinary.org/spec/v1/group/source-manifest.json",
+  "manifestVersion": "cordinary.group-collaboration-source-manifest.v1",
+  "contractVersion": "cordinary.group-collaboration.v1",
   "lifecycle": "Candidate",
   "representation": "restricted-jcs-json-plus-deterministic-cbor-runtime",
   "digestAlgorithm": "sha256",

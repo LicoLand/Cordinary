@@ -1,10 +1,10 @@
 {
-  "$schema": "https://licoarc.com/spec/schemas/conformance-corpus-manifest.schema.json",
-  "manifestVersion": "licoarc.conformance-corpus-manifest.v1",
-  "corpusId": "licoarc.security.conformance.v1",
+  "$schema": "https://cordinary.org/spec/schemas/conformance-corpus-manifest.schema.json",
+  "manifestVersion": "cordinary.conformance-corpus-manifest.v1",
+  "corpusId": "cordinary.security.conformance.v1",
   "caseCount": 7,
   "operationIds": [
-    "licoarc.security.validate-accounting.v1"
+    "cordinary.security.validate-accounting.v1"
   ],
   "envelopePaths": [
     "conformance/v1/security/cases.json"

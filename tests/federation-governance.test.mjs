@@ -68,7 +68,7 @@ test("restricted JCS canonicalization and role signature domains are determinist
     for (const signature of authorization.signatures) {
       assert.equal(signature.role, authorization.role);
       assert.equal(signature.signedDigest, bundle.bundleDigest);
-      assert.equal(signature.signatureScope, `licoarc.federation-governance.v1|${authorization.role}|${bundle.bundleDigest}`);
+      assert.equal(signature.signatureScope, `cordinary.federation-governance.v1|${authorization.role}|${bundle.bundleDigest}`);
       assert.equal(signature.signatureValue, signatureDigest(signature));
     }
   }
@@ -131,7 +131,7 @@ test("invalid governance inputs fail closed without mutating local high-water st
   assertRejectedWithoutMutation(partialCommittee, initial, 2000, "partial-committee");
 
   const wrongSignatureScope = structuredClone(base);
-  wrongSignatureScope.authorizations[0].signatures[0].signatureScope = `licoarc.federation-governance.v1|wrong|${base.bundleDigest}`;
+  wrongSignatureScope.authorizations[0].signatures[0].signatureScope = `cordinary.federation-governance.v1|wrong|${base.bundleDigest}`;
   assertRejectedWithoutMutation(wrongSignatureScope, initial, 2000, "signature-scope");
 
   const stationAdmission = structuredClone(base);
@@ -188,7 +188,7 @@ function buildBundle() {
   }
   return finalizeBundle({
     recordType: "governanceBundle",
-    governanceVersion: "licoarc.federation-governance.v1",
+    governanceVersion: "cordinary.federation-governance.v1",
     lifecycle: "Candidate",
     networkRef: NETWORK_REF,
     bundleEpoch: 1,
@@ -271,7 +271,7 @@ function authorizationFor(bundle, role) {
       rootId: root.rootId,
       keyId: key.keyId,
       role,
-      signatureScope: `licoarc.federation-governance.v1|${role}|${bundle.bundleDigest}`,
+      signatureScope: `cordinary.federation-governance.v1|${role}|${bundle.bundleDigest}`,
       signedDigest: bundle.bundleDigest,
       signatureValue: DIGEST_ZERO
     };
@@ -330,7 +330,7 @@ function statementForRevocation(seed) {
 function distributionFor(rootSet) {
   const rootDigests = rootSet.map(({ rootDigest }) => rootDigest).sort();
   const root = { version: 1, metadataDigest: digest({ version: 1, rootDigests }) };
-  const targetPath = "protocol/v1/licoarc.bundle.json";
+  const targetPath = "protocol/v1/cordinary.bundle.json";
   const targetDigest = digest({ targetPath, mediaType: "application/vnd.oci.image.manifest.v1+json", size: 4096 });
   const ociDescriptor = { mediaType: "application/vnd.oci.image.manifest.v1+json", digest: targetDigest, size: 4096 };
   const dsse = {
@@ -473,7 +473,7 @@ function evaluate(bundle, state, now) {
     const short = bundle.authorizations.find((authorization) => authorization.signatures?.length < 4);
     return reject(short?.signatures?.length === 2 ? "partial-committee" : "insufficient-threshold");
   }
-  if (bundle.authorizations?.some((authorization) => authorization.signatures?.some((signature) => signature.signedDigest !== bundle.bundleDigest || signature.signatureScope !== `licoarc.federation-governance.v1|${authorization.role}|${bundle.bundleDigest}`))) return reject("signature-scope");
+  if (bundle.authorizations?.some((authorization) => authorization.signatures?.some((signature) => signature.signedDigest !== bundle.bundleDigest || signature.signatureScope !== `cordinary.federation-governance.v1|${authorization.role}|${bundle.bundleDigest}`))) return reject("signature-scope");
 
   const schemaErrors = validateClosedSchema(bundle, schema);
   if (schemaErrors.length > 0) return reject("required-field");

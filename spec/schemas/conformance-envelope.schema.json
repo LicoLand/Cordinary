@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/schemas/conformance-envelope.schema.json",
-  "title": "LicoArc conformance case envelope",
+  "$id": "https://cordinary.org/spec/schemas/conformance-envelope.schema.json",
+  "title": "Cordinary conformance case envelope",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -12,14 +12,14 @@
   ],
   "properties": {
     "$schema": {
-      "const": "https://licoarc.com/spec/schemas/conformance-envelope.schema.json"
+      "const": "https://cordinary.org/spec/schemas/conformance-envelope.schema.json"
     },
     "envelopeVersion": {
-      "const": "licoarc.conformance-envelope.v1"
+      "const": "cordinary.conformance-envelope.v1"
     },
     "corpusId": {
       "type": "string",
-      "pattern": "^licoarc[.][a-z0-9-]+(?:[.][a-z0-9-]+)*[.]v[1-9][0-9]*$",
+      "pattern": "^cordinary[.][a-z0-9-]+(?:[.][a-z0-9-]+)*[.]v[1-9][0-9]*$",
       "maxLength": 192
     },
     "cases": {
@@ -28,7 +28,7 @@
       "maxItems": 512,
       "uniqueItems": true,
       "items": {
-        "$ref": "https://licoarc.com/spec/schemas/conformance-case.schema.json"
+        "$ref": "https://cordinary.org/spec/schemas/conformance-case.schema.json"
       }
     }
   }

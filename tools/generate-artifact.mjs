@@ -17,7 +17,7 @@ import {
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const manifestPath = "spec/v1/manifest.json";
 const conformanceManifestPath = "conformance/v1/manifest.json";
-const artifactPath = "artifacts/v1/licoarc.bundle.json";
+const artifactPath = "artifacts/v1/cordinary.bundle.json";
 const catalogPaths = {
   protocolLines: "spec/protocol-lines.json",
   protectionProfiles: "spec/protection-profiles.json"
@@ -168,7 +168,7 @@ assertValidProtocolDefinition({
 });
 
 const body = {
-  artifactVersion: "licoarc.bundle.v1",
+  artifactVersion: "cordinary.bundle.v1",
   wireId: manifest.wireId,
   generation: manifest.generation,
   lifecycle: manifest.lifecycle,
@@ -190,7 +190,7 @@ if (checkOnly) {
     if (error?.code === "ENOENT") return "";
     throw error;
   });
-  if (current !== artifact) throw new Error("licoarc.bundle.v1 artifact is missing or stale");
+  if (current !== artifact) throw new Error("cordinary.bundle.v1 artifact is missing or stale");
 } else {
   await writeFile(output, artifact);
 }
@@ -384,7 +384,7 @@ function assertProofEvidence(evidence, security) {
     "sourceCommit"
   ];
   assertEqualArrays(Object.keys(evidence).sort(), expectedKeys, "formal proof evidence shape mismatch");
-  if (evidence.evidenceVersion !== "licoarc.tamarin-proof-evidence.v1" ||
+  if (evidence.evidenceVersion !== "cordinary.tamarin-proof-evidence.v1" ||
       evidence.replay !== "verified" || evidence.execution?.network !== "none" ||
       evidence.execution?.threads !== 1 || !Array.isArray(evidence.execution?.arguments) ||
       ![evidence.imageDigest, evidence.runtimeContractDigest, evidence.generatedTheoryDigest,

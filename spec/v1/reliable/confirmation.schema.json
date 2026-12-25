@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/reliable/confirmation.schema.json",
-  "title": "Lico Arc Reliable Exchange endpoint confirmation",
+  "$id": "https://cordinary.org/spec/v1/reliable/confirmation.schema.json",
+  "title": "Cordinary Reliable Exchange endpoint confirmation",
   "type": "object",
   "additionalProperties": false,
   "required": [

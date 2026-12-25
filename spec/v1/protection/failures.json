@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/protection/failures.json",
-  "registryVersion": "licoarc.pairwise-protection-failures.v1",
+  "$id": "https://cordinary.org/spec/v1/protection/failures.json",
+  "registryVersion": "cordinary.pairwise-protection-failures.v1",
   "wireDisclosure": "typed-class-only-never-primitive-specific-detail",
   "stateAdvanceOnFailure": false,
   "failures": [

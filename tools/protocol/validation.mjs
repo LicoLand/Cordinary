@@ -212,12 +212,12 @@ function assertCompleteCorpus(line, conformance) {
       throw new ProtocolDefinitionError("mandatory-capability-corpus-incomplete");
     }
   }
-  const protectionCorpus = corpora.get("licoarc.pairwise-protection.v1");
+  const protectionCorpus = corpora.get("cordinary.pairwise-protection.v1");
   if (!protectionCorpus) throw new ProtocolDefinitionError("protection-profile-corpus-incomplete");
   assertEqualSet(protectionCorpus.protectionProfileIds, line.protectionProfileIds,
     "protection-profile-corpus-mismatch");
   for (const [capabilityId, corpus] of corpora) {
-    if (capabilityId !== "licoarc.pairwise-protection.v1" && corpus.protectionProfileIds.length !== 0) {
+    if (capabilityId !== "cordinary.pairwise-protection.v1" && corpus.protectionProfileIds.length !== 0) {
       throw new ProtocolDefinitionError("profile-corpus-owned-by-wrong-capability");
     }
   }

@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/protection-profiles.json",
-  "registryVersion": "licoarc.protection-profiles.v1",
+  "$id": "https://cordinary.org/spec/protection-profiles.json",
+  "registryVersion": "cordinary.protection-profiles.v1",
   "definitionStates": [
     "PENDING",
     "DRAFT",
@@ -15,7 +15,7 @@
     {
       "profileLocator": "stable-core",
       "generation": 1,
-      "profileId": "4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17",
+      "profileId": "8d3dbf7e913fc51e24864a7c527fa524e588a5a14180a23ed7a930d295c3134a",
       "lifecycle": "Candidate",
       "definitionStatus": "COMPLETE",
       "sessionEligible": true,
@@ -50,7 +50,7 @@
     }
   ],
   "activeProfileIds": [
-    "4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17"
+    "8d3dbf7e913fc51e24864a7c527fa524e588a5a14180a23ed7a930d295c3134a"
   ],
   "contentIdentity": {
     "name": "ProtectionProfileSemanticProjectionV1",

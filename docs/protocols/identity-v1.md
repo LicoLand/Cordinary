@@ -82,10 +82,10 @@ values reject the complete record without mutation.
 
 A `stationDescriptor` is the sole machine-defined Station discovery object.
 Its `stationId` is
-`SHA-256("LICOARC-V1/STATION-ID\0" || stationIdentitySeed)`, where the seed is
+`SHA-256("CORDINARY-V1/STATION-ID\0" || stationIdentitySeed)`, where the seed is
 32 unpredictable bytes generated once, never transmitted, and never derived
 from a host, URI, Provider, Endpoint, or signing key. A Station key identifier
-is `SHA-256("LICOARC-V1/STATION-KEY-ID\0" || stationId || keyProfileId ||
+is `SHA-256("CORDINARY-V1/STATION-KEY-ID\0" || stationId || keyProfileId ||
 publicKey)`. These derivations keep Station identity stable while listeners,
 operators, and admitted signing keys change.
 
@@ -106,9 +106,9 @@ equal sequence with equal content is replay. None mutates retained state.
 Expiry can stop descriptor use but never lowers the retained high-water mark.
 
 The descriptor content digest is
-`SHA-256("LICOARC-V1/STATION-DESCRIPTOR\0" || deterministicCBOR(descriptor))`,
+`SHA-256("CORDINARY-V1/STATION-DESCRIPTOR\0" || deterministicCBOR(descriptor))`,
 including `signatures`. Each signature instead covers
-`"LICOARC-V1/STATION-DESCRIPTOR/SIGN\0" || deterministicCBOR(descriptor
+`"CORDINARY-V1/STATION-DESCRIPTOR/SIGN\0" || deterministicCBOR(descriptor
 without signatures)` and has exact purpose `station-descriptor`. Genesis must
 have a signature from a listed key; a successor must have at least one
 signature from a predecessor-authorized key. Closed-schema, canonical order,

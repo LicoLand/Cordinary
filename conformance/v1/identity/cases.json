@@ -1,24 +1,24 @@
 {
-  "$schema": "https://licoarc.com/spec/schemas/conformance-envelope.schema.json",
-  "envelopeVersion": "licoarc.conformance-envelope.v1",
-  "corpusId": "licoarc.identity.conformance.v1",
+  "$schema": "https://cordinary.org/spec/schemas/conformance-envelope.schema.json",
+  "envelopeVersion": "cordinary.conformance-envelope.v1",
+  "corpusId": "cordinary.identity.conformance.v1",
   "cases": [
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.accept.affiliation-genesis-unaffiliated",
       "target": {
-        "operationId": "licoarc.schema.validate-closed.v1"
+        "operationId": "cordinary.schema.validate-closed.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -27,9 +27,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -247,8 +247,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -1827,8 +1827,8 @@
         },
         "schema": {
           "$schema": "https://json-schema.org/draft/2020-12/schema",
-          "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-          "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+          "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+          "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
           "oneOf": [
             {
               "$ref": "#/$defs/userAuthorityState"
@@ -3391,21 +3391,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.accept.affiliation-migration",
       "target": {
-        "operationId": "licoarc.schema.validate-closed.v1"
+        "operationId": "cordinary.schema.validate-closed.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -3414,9 +3414,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -3634,8 +3634,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -5228,8 +5228,8 @@
         },
         "schema": {
           "$schema": "https://json-schema.org/draft/2020-12/schema",
-          "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-          "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+          "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+          "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
           "oneOf": [
             {
               "$ref": "#/$defs/userAuthorityState"
@@ -6792,21 +6792,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.accept.discovery-input-is-not-authority",
       "target": {
-        "operationId": "licoarc.schema.validate-closed.v1"
+        "operationId": "cordinary.schema.validate-closed.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -6815,9 +6815,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -7035,8 +7035,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -8620,8 +8620,8 @@
         },
         "schema": {
           "$schema": "https://json-schema.org/draft/2020-12/schema",
-          "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-          "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+          "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+          "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
           "oneOf": [
             {
               "$ref": "#/$defs/userAuthorityState"
@@ -10184,17 +10184,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.accept.epoch-boundary",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -10203,9 +10203,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -10433,21 +10433,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.accept.first-contact-unverified",
       "target": {
-        "operationId": "licoarc.schema.validate-closed.v1"
+        "operationId": "cordinary.schema.validate-closed.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -10456,9 +10456,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -10676,8 +10676,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -12260,8 +12260,8 @@
         },
         "schema": {
           "$schema": "https://json-schema.org/draft/2020-12/schema",
-          "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-          "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+          "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+          "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
           "oneOf": [
             {
               "$ref": "#/$defs/userAuthorityState"
@@ -13824,21 +13824,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.accept.identity-genesis",
       "target": {
-        "operationId": "licoarc.schema.validate-closed.v1"
+        "operationId": "cordinary.schema.validate-closed.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -13847,9 +13847,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -14067,8 +14067,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -15666,8 +15666,8 @@
         },
         "schema": {
           "$schema": "https://json-schema.org/draft/2020-12/schema",
-          "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-          "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+          "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+          "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
           "oneOf": [
             {
               "$ref": "#/$defs/userAuthorityState"
@@ -17230,21 +17230,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.accept.identity-rotation",
       "target": {
-        "operationId": "licoarc.schema.validate-closed.v1"
+        "operationId": "cordinary.schema.validate-closed.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -17253,9 +17253,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -17473,8 +17473,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -19073,8 +19073,8 @@
         },
         "schema": {
           "$schema": "https://json-schema.org/draft/2020-12/schema",
-          "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-          "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+          "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+          "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
           "oneOf": [
             {
               "$ref": "#/$defs/userAuthorityState"
@@ -20637,17 +20637,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.accept.malicious-station-finite-statement",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -20656,9 +20656,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -20886,17 +20886,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.accept.restart-preserves-high-water",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -20905,9 +20905,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -21135,17 +21135,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.accept.rotation-revocation-recovery",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -21154,9 +21154,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -21384,21 +21384,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.accept.route-genesis",
       "target": {
-        "operationId": "licoarc.schema.validate-closed.v1"
+        "operationId": "cordinary.schema.validate-closed.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -21407,9 +21407,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -21627,8 +21627,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -23224,8 +23224,8 @@
         },
         "schema": {
           "$schema": "https://json-schema.org/draft/2020-12/schema",
-          "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-          "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+          "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+          "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
           "oneOf": [
             {
               "$ref": "#/$defs/userAuthorityState"
@@ -24788,21 +24788,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.accept.station-descriptor-genesis",
       "target": {
-        "operationId": "licoarc.schema.validate-closed.v1"
+        "operationId": "cordinary.schema.validate-closed.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -24811,9 +24811,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -25031,8 +25031,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -26627,8 +26627,8 @@
         },
         "schema": {
           "$schema": "https://json-schema.org/draft/2020-12/schema",
-          "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-          "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+          "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+          "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
           "oneOf": [
             {
               "$ref": "#/$defs/userAuthorityState"
@@ -28191,21 +28191,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.accept.transparency-bounded-inputs",
       "target": {
-        "operationId": "licoarc.schema.validate-closed.v1"
+        "operationId": "cordinary.schema.validate-closed.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -28214,9 +28214,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -28434,8 +28434,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -30014,8 +30014,8 @@
         },
         "schema": {
           "$schema": "https://json-schema.org/draft/2020-12/schema",
-          "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-          "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+          "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+          "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
           "oneOf": [
             {
               "$ref": "#/$defs/userAuthorityState"
@@ -31578,21 +31578,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.reject.affiliation-genesis-predecessor",
       "target": {
-        "operationId": "licoarc.schema.validate-closed.v1"
+        "operationId": "cordinary.schema.validate-closed.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -31601,9 +31601,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -31821,8 +31821,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -33402,8 +33402,8 @@
         },
         "schema": {
           "$schema": "https://json-schema.org/draft/2020-12/schema",
-          "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-          "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+          "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+          "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
           "oneOf": [
             {
               "$ref": "#/$defs/userAuthorityState"
@@ -34968,17 +34968,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.reject.affiliation-split-view",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -34987,9 +34987,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -35217,17 +35217,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.reject.directory-selects-tip",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -35236,9 +35236,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -35466,21 +35466,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.reject.discovery-unknown-source",
       "target": {
-        "operationId": "licoarc.schema.validate-closed.v1"
+        "operationId": "cordinary.schema.validate-closed.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -35489,9 +35489,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -35709,8 +35709,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -37293,8 +37293,8 @@
         },
         "schema": {
           "$schema": "https://json-schema.org/draft/2020-12/schema",
-          "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-          "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+          "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+          "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
           "oneOf": [
             {
               "$ref": "#/$defs/userAuthorityState"
@@ -38859,17 +38859,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.reject.first-contact-replay",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -38878,9 +38878,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -39108,21 +39108,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.reject.first-contact-reusable",
       "target": {
-        "operationId": "licoarc.schema.validate-closed.v1"
+        "operationId": "cordinary.schema.validate-closed.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -39131,9 +39131,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -39351,8 +39351,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -40933,8 +40933,8 @@
         },
         "schema": {
           "$schema": "https://json-schema.org/draft/2020-12/schema",
-          "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-          "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+          "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+          "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
           "oneOf": [
             {
               "$ref": "#/$defs/userAuthorityState"
@@ -42499,21 +42499,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.reject.first-contact-stable-id",
       "target": {
-        "operationId": "licoarc.schema.validate-closed.v1"
+        "operationId": "cordinary.schema.validate-closed.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -42522,9 +42522,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -42742,8 +42742,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -44325,8 +44325,8 @@
         },
         "schema": {
           "$schema": "https://json-schema.org/draft/2020-12/schema",
-          "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-          "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+          "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+          "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
           "oneOf": [
             {
               "$ref": "#/$defs/userAuthorityState"
@@ -45891,21 +45891,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.reject.identity-endpoint-id-not-digest",
       "target": {
-        "operationId": "licoarc.schema.validate-closed.v1"
+        "operationId": "cordinary.schema.validate-closed.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -45914,9 +45914,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -46134,8 +46134,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -47724,8 +47724,8 @@
         },
         "schema": {
           "$schema": "https://json-schema.org/draft/2020-12/schema",
-          "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-          "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+          "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+          "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
           "oneOf": [
             {
               "$ref": "#/$defs/userAuthorityState"
@@ -49290,17 +49290,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.reject.identity-fork",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -49309,9 +49309,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -49539,17 +49539,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.reject.identity-gap",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -49558,9 +49558,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -49788,21 +49788,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.reject.identity-genesis-epoch-two",
       "target": {
-        "operationId": "licoarc.schema.validate-closed.v1"
+        "operationId": "cordinary.schema.validate-closed.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -49811,9 +49811,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -50031,8 +50031,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -51621,8 +51621,8 @@
         },
         "schema": {
           "$schema": "https://json-schema.org/draft/2020-12/schema",
-          "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-          "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+          "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+          "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
           "oneOf": [
             {
               "$ref": "#/$defs/userAuthorityState"
@@ -53187,21 +53187,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.reject.identity-missing-required",
       "target": {
-        "operationId": "licoarc.schema.validate-closed.v1"
+        "operationId": "cordinary.schema.validate-closed.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -53210,9 +53210,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -53430,8 +53430,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -54998,8 +54998,8 @@
         },
         "schema": {
           "$schema": "https://json-schema.org/draft/2020-12/schema",
-          "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-          "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+          "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+          "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
           "oneOf": [
             {
               "$ref": "#/$defs/userAuthorityState"
@@ -56564,17 +56564,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.reject.identity-replay",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -56583,9 +56583,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -56813,17 +56813,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.reject.identity-rollback-after-restart",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -56832,9 +56832,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -57062,21 +57062,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.reject.identity-successor-missing-predecessor",
       "target": {
-        "operationId": "licoarc.schema.validate-closed.v1"
+        "operationId": "cordinary.schema.validate-closed.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -57085,9 +57085,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -57305,8 +57305,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -58904,8 +58904,8 @@
         },
         "schema": {
           "$schema": "https://json-schema.org/draft/2020-12/schema",
-          "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-          "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+          "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+          "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
           "oneOf": [
             {
               "$ref": "#/$defs/userAuthorityState"
@@ -60470,21 +60470,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.reject.route-first-contact-handle",
       "target": {
-        "operationId": "licoarc.schema.validate-closed.v1"
+        "operationId": "cordinary.schema.validate-closed.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -60493,9 +60493,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -60713,8 +60713,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -62310,8 +62310,8 @@
         },
         "schema": {
           "$schema": "https://json-schema.org/draft/2020-12/schema",
-          "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-          "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+          "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+          "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
           "oneOf": [
             {
               "$ref": "#/$defs/userAuthorityState"
@@ -63876,17 +63876,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.reject.route-old-affiliation",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -63895,9 +63895,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -64125,21 +64125,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.reject.route-successor-missing-predecessor",
       "target": {
-        "operationId": "licoarc.schema.validate-closed.v1"
+        "operationId": "cordinary.schema.validate-closed.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -64148,9 +64148,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -64368,8 +64368,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -65950,8 +65950,8 @@
         },
         "schema": {
           "$schema": "https://json-schema.org/draft/2020-12/schema",
-          "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-          "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+          "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+          "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
           "oneOf": [
             {
               "$ref": "#/$defs/userAuthorityState"
@@ -67516,17 +67516,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.reject.station-fabricated-route",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -67535,9 +67535,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -67765,21 +67765,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.reject.station-id-duplicate",
       "target": {
-        "operationId": "licoarc.schema.validate-closed.v1"
+        "operationId": "cordinary.schema.validate-closed.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -67788,9 +67788,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -68008,8 +68008,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -69602,8 +69602,8 @@
         },
         "schema": {
           "$schema": "https://json-schema.org/draft/2020-12/schema",
-          "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-          "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+          "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+          "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
           "oneOf": [
             {
               "$ref": "#/$defs/userAuthorityState"
@@ -71168,17 +71168,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.reject.station-time-selects-tip",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -71187,9 +71187,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -71417,21 +71417,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "identity-v1.reject.transparency-trust-authority",
       "target": {
-        "operationId": "licoarc.schema.validate-closed.v1"
+        "operationId": "cordinary.schema.validate-closed.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -71440,9 +71440,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -71660,8 +71660,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -73239,8 +73239,8 @@
         },
         "schema": {
           "$schema": "https://json-schema.org/draft/2020-12/schema",
-          "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-          "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+          "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+          "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
           "oneOf": [
             {
               "$ref": "#/$defs/userAuthorityState"
@@ -74805,21 +74805,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "user-authority-v1.accept.canonical-signature-excluded-digest",
       "target": {
-        "operationId": "licoarc.identity.compute-user-authority-state-digest.v1"
+        "operationId": "cordinary.identity.compute-user-authority-state-digest.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -74828,9 +74828,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -75048,8 +75048,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -76620,21 +76620,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "user-authority-v1.accept.unchanged-offline-device-successor",
       "target": {
-        "operationId": "licoarc.identity.validate-user-authority-transition.v1"
+        "operationId": "cordinary.identity.validate-user-authority-transition.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -76643,9 +76643,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -76863,8 +76863,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -78436,21 +78436,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "user-authority-v1.reject.cross-endpoint-possession-signer",
       "target": {
-        "operationId": "licoarc.identity.validate-user-authority-transition.v1"
+        "operationId": "cordinary.identity.validate-user-authority-transition.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -78459,9 +78459,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -78679,8 +78679,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -80251,21 +80251,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "user-authority-v1.reject.empty-catch-up-batch",
       "target": {
-        "operationId": "licoarc.identity.apply-user-authority-catch-up.v1"
+        "operationId": "cordinary.identity.apply-user-authority-catch-up.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -80274,9 +80274,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -80494,8 +80494,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -82067,21 +82067,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "user-authority-v1.reject.explicit-sibling-fork",
       "target": {
-        "operationId": "licoarc.identity.apply-user-authority-catch-up.v1"
+        "operationId": "cordinary.identity.apply-user-authority-catch-up.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -82090,9 +82090,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -82310,8 +82310,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -83882,21 +83882,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "user-authority-v1.reject.management-recovery-authority-substitution",
       "target": {
-        "operationId": "licoarc.identity.validate-user-authority-transition.v1"
+        "operationId": "cordinary.identity.validate-user-authority-transition.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -83905,9 +83905,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -84125,8 +84125,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -85697,21 +85697,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "user-authority-v1.reject.post-revocation-existing-session",
       "target": {
-        "operationId": "licoarc.identity.admit-protected-authority-payload.v1"
+        "operationId": "cordinary.identity.admit-protected-authority-payload.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -85720,9 +85720,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -85940,8 +85940,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"
@@ -87512,21 +87512,21 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "user-authority-v1.reject.unprotected-application-admission",
       "target": {
-        "operationId": "licoarc.identity.admit-protected-authority-payload.v1"
+        "operationId": "cordinary.identity.admit-protected-authority-payload.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/identity/identity.schema.json",
-            "sha256": "6646372ee65e84797e3b0875d35086eccb597bfab1d1feebd869e1993dd39224"
+            "sha256": "24d165ae1cb8b6c9de7184db40ad662e00d026d398f041b4a69e44068d56cb81"
           },
           {
             "sourcePath": "spec/v1/identity/registry.json",
-            "sha256": "bb80e5fb443bd2c9a6cc862b86f00056186f50ed42ac49b52cc95dca4c2a0db1"
+            "sha256": "a5eca39448eff15720746cf20a41ec38031ad972ac9273fb48fdf8f4fc39b0e3"
           }
         ],
         "catalogs": [
@@ -87535,9 +87535,9 @@
             "sourcePath": "spec/v1/identity/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/registry.json",
-              "registryVersion": "licoarc.identity-registry.v1",
-              "wireId": "licoarc.identity.v1",
+              "$id": "https://cordinary.org/spec/v1/identity/registry.json",
+              "registryVersion": "cordinary.identity-registry.v1",
+              "wireId": "cordinary.identity.v1",
               "lifecycle": "Candidate",
               "schemaPath": "spec/v1/identity/identity.schema.json",
               "policyPath": "spec/v1/identity/identity.policy.json",
@@ -87755,8 +87755,8 @@
             "sourcePath": "spec/v1/identity/identity.schema.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-              "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+              "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+              "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
               "oneOf": [
                 {
                   "$ref": "#/$defs/userAuthorityState"

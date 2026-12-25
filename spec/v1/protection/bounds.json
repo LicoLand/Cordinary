@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/protection/bounds.json",
-  "registryVersion": "licoarc.pairwise-protection-bounds.v1",
+  "$id": "https://cordinary.org/spec/v1/protection/bounds.json",
+  "registryVersion": "cordinary.pairwise-protection-bounds.v1",
   "lifecycle": "Candidate",
   "scope": "stable-core-pairwise-protection-v1",
   "bounds": {
@@ -11,11 +11,11 @@
     "MAX_PREKEY_PAIR_SEQUENCE": 9007199254740991,
     "MAX_BUNDLE_VALIDITY_SPAN_SECONDS": 604800,
     "MAX_PREKEY_BUNDLE_BYTES": 4809,
-    "MAX_FIRST_PACKET_BYTES": 9655,
+    "MAX_FIRST_PACKET_BYTES": 9657,
     "MAX_SESSION_ACCEPT_BYTES": 221,
     "MAX_HANDSHAKE_BYTES": 32768,
     "MAX_RATCHET_HEADER_BYTES": 48,
-    "MAX_RECORD_AAD_BYTES": 102,
+    "MAX_RECORD_AAD_BYTES": 104,
     "MAX_PROTECTED_PACKET_BYTES": 524288,
     "MAX_PLAINTEXT_BYTES": 524224,
     "MAX_RATCHET_COUNTER": 4294967295,
@@ -55,7 +55,7 @@
   "relationships": [
     "MAX_PLAINTEXT_BYTES + 64 = MAX_PROTECTED_PACKET_BYTES",
     "MAX_FIRST_PACKET_BYTES <= MAX_HANDSHAKE_BYTES",
-    "MAX_RECORD_AAD_BYTES = 22 + DIGEST256 + MAX_RATCHET_HEADER_BYTES",
+    "MAX_RECORD_AAD_BYTES = 24 + DIGEST256 + MAX_RATCHET_HEADER_BYTES",
     "MAX_SKIP_PER_RECORD <= MAX_SKIPPED_KEYS",
     "MAX_COMMITTED_HANDSHAKE_REPLAY_BINDINGS = MAX_ACTIVE_SESSIONS",
     "MAX_RETRYABLE_PACKETS = 1",

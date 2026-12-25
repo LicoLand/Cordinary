@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/reliable/event.schema.json",
-  "title": "Lico Arc Reliable Exchange event semantic projection",
+  "$id": "https://cordinary.org/spec/v1/reliable/event.schema.json",
+  "title": "Cordinary Reliable Exchange event semantic projection",
   "type": "object",
   "additionalProperties": false,
   "required": [

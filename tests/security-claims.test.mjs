@@ -29,7 +29,7 @@ const [protectionProfiles, algorithms, protocolLines, proofEvidenceBytes, genera
   readJson("spec/v1/protection/algorithms.json"),
   readJson("spec/protocol-lines.json"),
   readFile(resolve(root, "formal/evidence.json")),
-  readFile(resolve(root, "formal/generated/licoarc-core-v1.spthy"), "utf8")
+  readFile(resolve(root, "formal/generated/cordinary-core-v1.spthy"), "utf8")
 ]);
 const proofEvidence = JSON.parse(proofEvidenceBytes);
 

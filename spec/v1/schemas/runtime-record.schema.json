@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/schemas/runtime-record.schema.json",
-  "title": "LicoArc runtime record encoding declaration",
+  "$id": "https://cordinary.org/spec/v1/schemas/runtime-record.schema.json",
+  "title": "Cordinary runtime record encoding declaration",
   "type": "object",
   "additionalProperties": false,
   "required": [

@@ -28,7 +28,7 @@ const conformanceManifest = JSON.parse(await readFile(path.join(repositoryRoot,
   "conformance/v1/foundation/manifest.json"), "utf8"));
 
 test("foundation source closure is explicit, sorted, and independent", async () => {
-  assert.equal(context.registries.sourceManifest.manifestVersion, "licoarc.foundation-source-manifest.v1");
+  assert.equal(context.registries.sourceManifest.manifestVersion, "cordinary.foundation-source-manifest.v1");
   assert.deepEqual(context.registries.sourceManifest.sourceRoots, [
     "conformance/v1/foundation",
     "spec/v1/foundation",
@@ -40,8 +40,8 @@ test("foundation source closure is explicit, sorted, and independent", async () 
   assert.ok(context.sourceClosure.declared.every((sourcePath) => !path.isAbsolute(sourcePath)));
   assert.equal(FOUNDATION_SOURCE_MANIFEST, "spec/v1/foundation/source-manifest.json");
   assert.equal(conformanceManifest.$schema,
-    "https://licoarc.com/spec/schemas/conformance-corpus-manifest.schema.json");
-  assert.equal(conformanceManifest.manifestVersion, "licoarc.conformance-corpus-manifest.v1");
+    "https://cordinary.org/spec/schemas/conformance-corpus-manifest.schema.json");
+  assert.equal(conformanceManifest.manifestVersion, "cordinary.conformance-corpus-manifest.v1");
   assert.equal(Number.isSafeInteger(conformanceManifest.caseCount) &&
     conformanceManifest.caseCount > 0, true);
   assert.deepEqual(conformanceManifest.operationIds,
@@ -132,7 +132,7 @@ test("generation emits stable content identity without environment metadata", as
 });
 
 test("undeclared foundation files fail closed", async () => {
-  const temporaryRoot = await mkdtemp(path.join(tmpdir(), "licoarc-foundation-"));
+  const temporaryRoot = await mkdtemp(path.join(tmpdir(), "cordinary-foundation-"));
   try {
     for (const sourceRoot of ["spec/v1/foundation", "spec/v1/schemas", "conformance/v1/foundation"]) {
       await cp(path.join(repositoryRoot, sourceRoot), path.join(temporaryRoot, sourceRoot), { recursive: true });

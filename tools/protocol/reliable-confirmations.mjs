@@ -69,7 +69,7 @@ export function confirmationBinding({ confirmation, senderEndpointRef, sessionId
   assertHex(senderEndpointRef, HEX_DIGEST, "invalid-sender-endpoint-ref");
   assertHex(sessionId, HEX_ID, "invalid-session-id");
   return createHash("sha256")
-    .update("LICOARC-RELIABLE-CONFIRMATION-V1\0", "ascii")
+    .update("CORDINARY-RELIABLE-CONFIRMATION-V1\0", "ascii")
     .update(canonicalizeRestrictedJson({
       confirmationId: confirmation.confirmationId,
       confirmationStage: confirmation.confirmationStage,

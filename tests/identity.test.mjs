@@ -48,8 +48,8 @@ const ED25519_PROFILE_ID = "176b912b9547ca9c47ace10f881457ab63fcd493ef953616f585
 const ML_DSA_65_PROFILE_ID = "427e788bb9aed076acc2fb5a94715d14e694ec5fbc846ac52c8c7e118a6b1b8f";
 
 test("identity source closure is closed, bounded, and candidate-scoped", () => {
-  assert.equal(schema.$id, "https://licoarc.com/spec/v1/identity/identity.schema.json");
-  assert.equal(policy.wireId, "licoarc.identity.v1");
+  assert.equal(schema.$id, "https://cordinary.org/spec/v1/identity/identity.schema.json");
+  assert.equal(policy.wireId, "cordinary.identity.v1");
   assert.equal(policy.lifecycle, "Candidate");
   assert.equal(registry.schemaPath, paths.schema);
   assert.equal(registry.policyPath, paths.policy);
@@ -83,9 +83,9 @@ test("identity source closure is closed, bounded, and candidate-scoped", () => {
   assert.match(documentation, /atomic operation/u);
   assert.match(documentation, /private-key custody/u);
   assert.equal(manifest.$schema,
-    "https://licoarc.com/spec/schemas/conformance-corpus-manifest.schema.json");
-  assert.equal(manifest.manifestVersion, "licoarc.conformance-corpus-manifest.v1");
-  assert.match(manifest.corpusId, /^licoarc[.].+[.]v[1-9][0-9]*$/u);
+    "https://cordinary.org/spec/schemas/conformance-corpus-manifest.schema.json");
+  assert.equal(manifest.manifestVersion, "cordinary.conformance-corpus-manifest.v1");
+  assert.match(manifest.corpusId, /^cordinary[.].+[.]v[1-9][0-9]*$/u);
   assert.equal(Number.isSafeInteger(manifest.caseCount) && manifest.caseCount > 0, true);
   assert.deepEqual(manifest.operationIds, [...manifest.operationIds].sort());
   assert.equal(new Set(manifest.operationIds).size, manifest.operationIds.length);
@@ -94,7 +94,7 @@ test("identity source closure is closed, bounded, and candidate-scoped", () => {
   assert.equal(manifest.envelopePaths.every((sourcePath) =>
     sourcePath.startsWith("conformance/v1/identity/") && sourcePath.endsWith(".json")), true);
   const schemaCases = cases.cases.filter(({ target }) =>
-    target.operationId === "licoarc.schema.validate-closed.v1");
+    target.operationId === "cordinary.schema.validate-closed.v1");
   const accepted = schemaCases.filter(({ id }) => id.includes(".accept."));
   const rejected = schemaCases.filter(({ id }) => id.includes(".reject."));
   assert.ok(accepted.some(({ id }) => id.endsWith("station-descriptor-genesis")));
@@ -104,10 +104,10 @@ test("identity source closure is closed, bounded, and candidate-scoped", () => {
     expected.result?.valid === false && expected.result.errors.length > 0));
   const operationIds = new Set(cases.cases.map(({ target }) => target.operationId));
   for (const operationId of [
-    "licoarc.identity.apply-user-authority-catch-up.v1",
-    "licoarc.identity.admit-protected-authority-payload.v1",
-    "licoarc.identity.compute-user-authority-state-digest.v1",
-    "licoarc.identity.validate-user-authority-transition.v1"
+    "cordinary.identity.apply-user-authority-catch-up.v1",
+    "cordinary.identity.admit-protected-authority-payload.v1",
+    "cordinary.identity.compute-user-authority-state-digest.v1",
+    "cordinary.identity.validate-user-authority-transition.v1"
   ]) assert.equal(operationIds.has(operationId), true, operationId);
   assert.equal(JSON.stringify(cases).includes("associationClaim"), false);
 });
@@ -487,19 +487,19 @@ test("authority digests and signing inputs match the shared fixed vector", () =>
   };
 
   assert.equal(userIdentityRef,
-    "c73b9b2483d43ef992159c8bf84d65efac0f712f6bd2edb29d28ed7a3941931b");
+    "88fe0518e4c03a1263f19fa7f98ba4e550a35fd343a44a6fb467ed5b66fcd717");
   assert.equal(computeUserAuthorityStateDigest(state),
-    "c91d9ba34346d35bf039ead202878364efd304ad5c9c9c6f60e8b57db7c37181");
+    "02abb2c516e9c4c917e12e52a5576e2e083fc8b6541715efb392dad758520067");
   assert.equal(Buffer.from(authoritySignatureInput(state)).toString("hex"),
-    "4c49434f4152432d56312f555345522d415554484f524954592d53544154452f5349474e00" +
-    "c91d9ba34346d35bf039ead202878364efd304ad5c9c9c6f60e8b57db7c37181");
+    "434f5244494e4152592d56312f555345522d415554484f524954592d53544154452f5349474e00" +
+    "02abb2c516e9c4c917e12e52a5576e2e083fc8b6541715efb392dad758520067");
   assert.equal(Buffer.from(possessionProofInput(state, device)).toString("hex"),
-    "4c49434f4152432d56312f555345522d415554484f524954592f4445564943452d504f5353455353494f4e00" +
-    "855820aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa5820c73b9b2483d43ef992159c8bf84d65efac0f712f6bd2edb29d28ed7a3941931b005820bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb5820cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc");
+    "434f5244494e4152592d56312f555345522d415554484f524954592f4445564943452d504f5353455353494f4e00" +
+    "855820aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa582088fe0518e4c03a1263f19fa7f98ba4e550a35fd343a44a6fb467ed5b66fcd717005820bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb5820cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc");
   const replacement = replacementPossessionInput(state);
-  assert.equal(replacement.byteLength, 4437);
+  assert.equal(replacement.byteLength, 4439);
   assert.equal(createHash("sha256").update(replacement).digest("hex"),
-    "bdc64ba431f64a4d2c50e95ff4ae8e047474833b7dd5633e31dc288091bbd4e7");
+    "0918ca406529910b69908ee33deab4894c4cefc3c37b3627c1e668de8035f7df");
 });
 
 test("management and recovery transitions reject downgrade, substitution, stale input, and forks atomically", async () => {
@@ -875,17 +875,17 @@ function signatureAuthorized(signature, signingKeys) {
 }
 
 function deriveStationId(seedHex) {
-  return domainDigest("LICOARC-V1/STATION-ID\0", Buffer.from(seedHex, "hex"));
+  return domainDigest("CORDINARY-V1/STATION-ID\0", Buffer.from(seedHex, "hex"));
 }
 
 function deriveStationKeyId(stationId, keyProfileId, publicKey) {
-  return domainDigest("LICOARC-V1/STATION-KEY-ID\0",
+  return domainDigest("CORDINARY-V1/STATION-KEY-ID\0",
     Buffer.from(stationId, "hex"), Buffer.from(keyProfileId, "hex"),
     Buffer.from(publicKey, "hex"));
 }
 
 function stationDescriptorDigest(record) {
-  return domainDigest("LICOARC-V1/STATION-DESCRIPTOR\0",
+  return domainDigest("CORDINARY-V1/STATION-DESCRIPTOR\0",
     encodeDeterministicCbor(stationDescriptorWire(record)));
 }
 
