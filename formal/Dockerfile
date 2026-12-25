@@ -32,7 +32,7 @@ RUN apt-get update \
  && useradd --create-home tamarin
 
 ENV LANG=C.UTF-8 LC_ALL=C.UTF-8 MAUDE_LIB=${ROOT}${LOCAL_PREFIX}/${SHARE_COMPONENT}
-LABEL org.opencontainers.image.title="LicoArc pinned Tamarin proof runtime" \
+LABEL org.opencontainers.image.title="Cordinary pinned Tamarin proof runtime" \
       org.opencontainers.image.version="1.12.0" \
       org.opencontainers.image.source="https://github.com/tamarin-prover/tamarin-prover.git" \
       org.opencontainers.image.revision="82780bbaf3328a45f624ddb41e51bf75425f851c"

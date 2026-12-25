@@ -1,6 +1,6 @@
-; LicoArc Mailbox Transport v1 runtime grammar.
+; Cordinary Mailbox Transport v1 runtime grammar.
 ; The carrier is WebSocket (RFC 6455) over TLS 1.3 only, negotiated on
-; wss://<station>/v1/mailbox with Sec-WebSocket-Protocol licoarc.mailbox.v1
+; wss://<station>/v1/mailbox with Sec-WebSocket-Protocol cordinary.mailbox.v1
 ; and a Station-defined opaque admission credential in Authorization. Every
 ; message is one binary frame holding one deterministic-CBOR closed map:
 ; definite shortest lengths, no tags, no floats, no indefinite lengths, no
@@ -18,7 +18,7 @@ station-frame = challenge / ready / result / deliver / drained
 hello = {
   0 => 1,
   1 => bytes .size 32,                    ; Ed25519 device public key
-  2 => bytes .size 64                     ; signature over "licoarc-mailbox-hello-v1" || nonce
+  2 => bytes .size 64                     ; signature over "cordinary-mailbox-hello-v1" || nonce
 }
 
 send = {

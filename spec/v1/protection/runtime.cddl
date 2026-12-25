@@ -1,4 +1,4 @@
-; Lico Arc Core v1 Pairwise Protection runtime grammar.
+; Cordinary Core v1 Pairwise Protection runtime grammar.
 ; Every map is deterministic, definite-length CBOR with shortest integers.
 ; Unknown/duplicate labels, indefinite lengths, non-shortest integers and
 ; trailing bytes are terminal invalid-encoding.
@@ -32,7 +32,7 @@ first-packet = {
   10 => bstr .size 32,               ; initiator ML-DSA-65 key reference
   11 => bstr .size 64,               ; strict plain Ed25519 signature
   12 => bstr .size 3309,             ; exact ML-DSA-65 signature
-  13 => bstr .size 36,               ; encrypted fixed client-confirm bytes
+  13 => bstr .size 38,               ; encrypted fixed client-confirm bytes
   14 => bstr .size 16                ; ChaCha20-Poly1305 tag
 }
 

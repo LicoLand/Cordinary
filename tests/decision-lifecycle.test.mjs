@@ -82,7 +82,7 @@ test("canonical field registry remains the sole field authority", async () => {
     read("docs/field-decisions/README.md"),
   ]);
 
-  assert.match(registry, /^# LicoArc Canonical Field Registry/m);
+  assert.match(registry, /^# Cordinary Canonical Field Registry/m);
   assert.match(index, /Canonical Field Registry/);
   assert.match(index, /A\s+Message Field Decision\s+cannot authorize an\s+algorithm/);
 });

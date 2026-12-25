@@ -33,7 +33,7 @@ Endpoints, not a fourth entity.
 
 ## Current Definition
 
-The tracked source graph defines `licoarc.protocol-line.v1` as:
+The tracked source graph defines `cordinary.protocol-line.v1` as:
 
 | Property | Value |
 | --- | --- |

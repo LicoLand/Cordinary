@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/governance/governance.schema.json",
-  "title": "Lico Arc Protocol v1 federation governance bundle",
+  "$id": "https://cordinary.org/spec/v1/governance/governance.schema.json",
+  "title": "Cordinary Protocol v1 federation governance bundle",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -29,7 +29,7 @@
     },
     "governanceVersion": {
       "type": "string",
-      "const": "licoarc.federation-governance.v1"
+      "const": "cordinary.federation-governance.v1"
     },
     "lifecycle": {
       "type": "string",
@@ -956,7 +956,7 @@
                 },
                 "signatureScope": {
                   "type": "string",
-                  "pattern": "^licoarc[.]federation-governance[.]v1[|][a-z-]+[|][0-9a-f]{64}$",
+                  "pattern": "^cordinary[.]federation-governance[.]v1[|][a-z-]+[|][0-9a-f]{64}$",
                   "maxLength": 128
                 },
                 "signedDigest": {

@@ -58,7 +58,7 @@ machine.
 ## Value model
 
 The stable-core Profile derives one nonce per direction chain and `N` under
-the exact `LICOARC-V1/RATCHET/NONCE\0` domain. The established record repeats
+the exact `CORDINARY-V1/RATCHET/NONCE\0` domain. The established record repeats
 neither nonce nor session or Profile identifiers. `N` is bounded by
 `MAX_RATCHET_COUNTER`; retry emits the identical committed ciphertext rather
 than re-encrypting; counter overflow, rollback, or nonce reuse fails closed.

@@ -1,4 +1,4 @@
-# LicoArc Tamarin proof closure
+# Cordinary Tamarin proof closure
 
 This directory contains the source-bound symbolic proof for all current Core
 security claims across Pairwise Protection, self-certifying user authority,
@@ -7,10 +7,10 @@ authenticated confirmation finality, route continuity, and Transport semantic
 sources. The normative protocol remains under `spec/`; this model cannot add
 protocol meaning.
 
-`licoarc-core-v1.spthy` owns roles, actions, compromise transitions, atomic
+`cordinary-core-v1.spthy` owns roles, actions, compromise transitions, atomic
 persistence abstraction and lemmas. `tools/formal/generate.mjs` injects the
 active Profile and Protocol Line content identities plus SHA-256 bindings derived from normative repository sources
-into `generated/licoarc-core-v1.spthy` and regenerates
+into `generated/cordinary-core-v1.spthy` and regenerates
 `spec/v1/security/formal-bindings.json`.
 
 The model treats the hybrid primitive, chain transition, signature

@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/messaging/message.schema.json",
-  "title": "Lico Arc Generic Message semantic projection",
+  "$id": "https://cordinary.org/spec/v1/messaging/message.schema.json",
+  "title": "Cordinary Generic Message semantic projection",
   "type": "object",
   "additionalProperties": false,
   "required": [

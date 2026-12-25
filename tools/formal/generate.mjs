@@ -5,8 +5,8 @@ import { fileURLToPath } from 'node:url';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const checkOnly = process.argv.includes('--check');
-const templatePath = 'formal/licoarc-core-v1.spthy';
-const generatedPath = 'formal/generated/licoarc-core-v1.spthy';
+const templatePath = 'formal/cordinary-core-v1.spthy';
+const generatedPath = 'formal/generated/cordinary-core-v1.spthy';
 const bindingsPath = 'spec/v1/security/formal-bindings.json';
 
 // Packaging digests in the aggregate manifest include formal evidence; bind the
@@ -185,9 +185,9 @@ for (const [claimId, kind, authorityPath, pointer, proofLemma] of bindingPlan) {
 }
 
 const registry = {
-  $schema: 'https://licoarc.com/spec/schemas/security-formal-bindings.schema.json',
-  $id: 'https://licoarc.com/spec/v1/security/formal-bindings.json',
-  registryVersion: 'licoarc.formal-bindings.v1',
+  $schema: 'https://cordinary.org/spec/schemas/security-formal-bindings.schema.json',
+  $id: 'https://cordinary.org/spec/v1/security/formal-bindings.json',
+  registryVersion: 'cordinary.formal-bindings.v1',
   lifecycle: 'Candidate',
   status: 'complete',
   requiredKinds: ['protocol-line-id', 'profile-id', 'algorithm-id', 'domain-separator', 'field-label', 'bound', 'failure-enum'],

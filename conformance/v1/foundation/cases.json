@@ -1,20 +1,20 @@
 {
-  "$schema": "https://licoarc.com/spec/schemas/conformance-envelope.schema.json",
-  "envelopeVersion": "licoarc.conformance-envelope.v1",
-  "corpusId": "licoarc.foundation.conformance.v1",
+  "$schema": "https://cordinary.org/spec/schemas/conformance-envelope.schema.json",
+  "envelopeVersion": "cordinary.conformance-envelope.v1",
+  "corpusId": "cordinary.foundation.conformance.v1",
   "cases": [
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "foundation-governance-duplicate-key",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/foundation/representation.json",
-            "sha256": "3e8a94576d2e8dacd25c011858cf62cc2b4a70e485ae30fa9705fe6a4380f35b"
+            "sha256": "a10c06068a701b3b72b5769eb78ae12ffa84bfbec8e8a82a1822b1f45b9b7ed4"
           }
         ],
         "catalogs": [
@@ -23,8 +23,8 @@
             "sourcePath": "spec/v1/foundation/representation.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/schemas/foundation-representation.schema.json",
-              "registryVersion": "licoarc.foundation-representation.v1",
+              "$id": "https://cordinary.org/spec/v1/schemas/foundation-representation.schema.json",
+              "registryVersion": "cordinary.foundation-representation.v1",
               "lifecycle": "Candidate",
               "scope": "source-representation-boundary",
               "governance": {
@@ -72,17 +72,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "foundation-governance-jcs-order",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/foundation/representation.json",
-            "sha256": "3e8a94576d2e8dacd25c011858cf62cc2b4a70e485ae30fa9705fe6a4380f35b"
+            "sha256": "a10c06068a701b3b72b5769eb78ae12ffa84bfbec8e8a82a1822b1f45b9b7ed4"
           }
         ],
         "catalogs": [
@@ -91,8 +91,8 @@
             "sourcePath": "spec/v1/foundation/representation.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/schemas/foundation-representation.schema.json",
-              "registryVersion": "licoarc.foundation-representation.v1",
+              "$id": "https://cordinary.org/spec/v1/schemas/foundation-representation.schema.json",
+              "registryVersion": "cordinary.foundation-representation.v1",
               "lifecycle": "Candidate",
               "scope": "source-representation-boundary",
               "governance": {
@@ -140,17 +140,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "foundation-governance-trailing-bytes",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/foundation/representation.json",
-            "sha256": "3e8a94576d2e8dacd25c011858cf62cc2b4a70e485ae30fa9705fe6a4380f35b"
+            "sha256": "a10c06068a701b3b72b5769eb78ae12ffa84bfbec8e8a82a1822b1f45b9b7ed4"
           }
         ],
         "catalogs": [
@@ -159,8 +159,8 @@
             "sourcePath": "spec/v1/foundation/representation.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/schemas/foundation-representation.schema.json",
-              "registryVersion": "licoarc.foundation-representation.v1",
+              "$id": "https://cordinary.org/spec/v1/schemas/foundation-representation.schema.json",
+              "registryVersion": "cordinary.foundation-representation.v1",
               "lifecycle": "Candidate",
               "scope": "source-representation-boundary",
               "governance": {
@@ -208,17 +208,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "foundation-governance-unicode",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/foundation/representation.json",
-            "sha256": "3e8a94576d2e8dacd25c011858cf62cc2b4a70e485ae30fa9705fe6a4380f35b"
+            "sha256": "a10c06068a701b3b72b5769eb78ae12ffa84bfbec8e8a82a1822b1f45b9b7ed4"
           }
         ],
         "catalogs": [
@@ -227,8 +227,8 @@
             "sourcePath": "spec/v1/foundation/representation.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/schemas/foundation-representation.schema.json",
-              "registryVersion": "licoarc.foundation-representation.v1",
+              "$id": "https://cordinary.org/spec/v1/schemas/foundation-representation.schema.json",
+              "registryVersion": "cordinary.foundation-representation.v1",
               "lifecycle": "Candidate",
               "scope": "source-representation-boundary",
               "governance": {
@@ -276,17 +276,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "foundation-governance-unknown-member",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/foundation/representation.json",
-            "sha256": "3e8a94576d2e8dacd25c011858cf62cc2b4a70e485ae30fa9705fe6a4380f35b"
+            "sha256": "a10c06068a701b3b72b5769eb78ae12ffa84bfbec8e8a82a1822b1f45b9b7ed4"
           }
         ],
         "catalogs": [
@@ -295,8 +295,8 @@
             "sourcePath": "spec/v1/foundation/representation.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/schemas/foundation-representation.schema.json",
-              "registryVersion": "licoarc.foundation-representation.v1",
+              "$id": "https://cordinary.org/spec/v1/schemas/foundation-representation.schema.json",
+              "registryVersion": "cordinary.foundation-representation.v1",
               "lifecycle": "Candidate",
               "scope": "source-representation-boundary",
               "governance": {
@@ -335,26 +335,26 @@
         "storage": {}
       },
       "input": {
-        "source": "{\"kind\":\"schema\",\"value\":{\"manifestVersion\":\"licoarc.foundation-source-manifest.v1\",\"unknown\":true}}"
+        "source": "{\"kind\":\"schema\",\"value\":{\"manifestVersion\":\"cordinary.foundation-source-manifest.v1\",\"unknown\":true}}"
       },
       "expected": {
         "result": {
-          "canonical": "{\"kind\":\"schema\",\"value\":{\"manifestVersion\":\"licoarc.foundation-source-manifest.v1\",\"unknown\":true}}"
+          "canonical": "{\"kind\":\"schema\",\"value\":{\"manifestVersion\":\"cordinary.foundation-source-manifest.v1\",\"unknown\":true}}"
         }
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "foundation-runtime-cbor-duplicate-label",
       "target": {
-        "operationId": "licoarc.foundation.decode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.decode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/foundation/representation.json",
-            "sha256": "3e8a94576d2e8dacd25c011858cf62cc2b4a70e485ae30fa9705fe6a4380f35b"
+            "sha256": "a10c06068a701b3b72b5769eb78ae12ffa84bfbec8e8a82a1822b1f45b9b7ed4"
           }
         ],
         "catalogs": [
@@ -363,8 +363,8 @@
             "sourcePath": "spec/v1/foundation/representation.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/schemas/foundation-representation.schema.json",
-              "registryVersion": "licoarc.foundation-representation.v1",
+              "$id": "https://cordinary.org/spec/v1/schemas/foundation-representation.schema.json",
+              "registryVersion": "cordinary.foundation-representation.v1",
               "lifecycle": "Candidate",
               "scope": "source-representation-boundary",
               "governance": {
@@ -412,17 +412,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "foundation-runtime-cbor-empty-packet",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/foundation/representation.json",
-            "sha256": "3e8a94576d2e8dacd25c011858cf62cc2b4a70e485ae30fa9705fe6a4380f35b"
+            "sha256": "a10c06068a701b3b72b5769eb78ae12ffa84bfbec8e8a82a1822b1f45b9b7ed4"
           }
         ],
         "catalogs": [
@@ -431,8 +431,8 @@
             "sourcePath": "spec/v1/foundation/representation.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/schemas/foundation-representation.schema.json",
-              "registryVersion": "licoarc.foundation-representation.v1",
+              "$id": "https://cordinary.org/spec/v1/schemas/foundation-representation.schema.json",
+              "registryVersion": "cordinary.foundation-representation.v1",
               "lifecycle": "Candidate",
               "scope": "source-representation-boundary",
               "governance": {
@@ -480,17 +480,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "foundation-runtime-cbor-indefinite-map",
       "target": {
-        "operationId": "licoarc.foundation.decode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.decode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/foundation/representation.json",
-            "sha256": "3e8a94576d2e8dacd25c011858cf62cc2b4a70e485ae30fa9705fe6a4380f35b"
+            "sha256": "a10c06068a701b3b72b5769eb78ae12ffa84bfbec8e8a82a1822b1f45b9b7ed4"
           }
         ],
         "catalogs": [
@@ -499,8 +499,8 @@
             "sourcePath": "spec/v1/foundation/representation.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/schemas/foundation-representation.schema.json",
-              "registryVersion": "licoarc.foundation-representation.v1",
+              "$id": "https://cordinary.org/spec/v1/schemas/foundation-representation.schema.json",
+              "registryVersion": "cordinary.foundation-representation.v1",
               "lifecycle": "Candidate",
               "scope": "source-representation-boundary",
               "governance": {
@@ -548,17 +548,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "foundation-runtime-cbor-negative-label",
       "target": {
-        "operationId": "licoarc.foundation.decode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.decode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/foundation/representation.json",
-            "sha256": "3e8a94576d2e8dacd25c011858cf62cc2b4a70e485ae30fa9705fe6a4380f35b"
+            "sha256": "a10c06068a701b3b72b5769eb78ae12ffa84bfbec8e8a82a1822b1f45b9b7ed4"
           }
         ],
         "catalogs": [
@@ -567,8 +567,8 @@
             "sourcePath": "spec/v1/foundation/representation.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/schemas/foundation-representation.schema.json",
-              "registryVersion": "licoarc.foundation-representation.v1",
+              "$id": "https://cordinary.org/spec/v1/schemas/foundation-representation.schema.json",
+              "registryVersion": "cordinary.foundation-representation.v1",
               "lifecycle": "Candidate",
               "scope": "source-representation-boundary",
               "governance": {
@@ -616,17 +616,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "foundation-runtime-cbor-noncanonical-integer",
       "target": {
-        "operationId": "licoarc.foundation.decode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.decode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/foundation/representation.json",
-            "sha256": "3e8a94576d2e8dacd25c011858cf62cc2b4a70e485ae30fa9705fe6a4380f35b"
+            "sha256": "a10c06068a701b3b72b5769eb78ae12ffa84bfbec8e8a82a1822b1f45b9b7ed4"
           }
         ],
         "catalogs": [
@@ -635,8 +635,8 @@
             "sourcePath": "spec/v1/foundation/representation.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/schemas/foundation-representation.schema.json",
-              "registryVersion": "licoarc.foundation-representation.v1",
+              "$id": "https://cordinary.org/spec/v1/schemas/foundation-representation.schema.json",
+              "registryVersion": "cordinary.foundation-representation.v1",
               "lifecycle": "Candidate",
               "scope": "source-representation-boundary",
               "governance": {
@@ -684,17 +684,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "foundation-runtime-cbor-overflow",
       "target": {
-        "operationId": "licoarc.foundation.decode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.decode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/foundation/representation.json",
-            "sha256": "3e8a94576d2e8dacd25c011858cf62cc2b4a70e485ae30fa9705fe6a4380f35b"
+            "sha256": "a10c06068a701b3b72b5769eb78ae12ffa84bfbec8e8a82a1822b1f45b9b7ed4"
           }
         ],
         "catalogs": [
@@ -703,8 +703,8 @@
             "sourcePath": "spec/v1/foundation/representation.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/schemas/foundation-representation.schema.json",
-              "registryVersion": "licoarc.foundation-representation.v1",
+              "$id": "https://cordinary.org/spec/v1/schemas/foundation-representation.schema.json",
+              "registryVersion": "cordinary.foundation-representation.v1",
               "lifecycle": "Candidate",
               "scope": "source-representation-boundary",
               "governance": {
@@ -752,17 +752,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "foundation-runtime-cbor-record",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/foundation/representation.json",
-            "sha256": "3e8a94576d2e8dacd25c011858cf62cc2b4a70e485ae30fa9705fe6a4380f35b"
+            "sha256": "a10c06068a701b3b72b5769eb78ae12ffa84bfbec8e8a82a1822b1f45b9b7ed4"
           }
         ],
         "catalogs": [
@@ -771,8 +771,8 @@
             "sourcePath": "spec/v1/foundation/representation.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/schemas/foundation-representation.schema.json",
-              "registryVersion": "licoarc.foundation-representation.v1",
+              "$id": "https://cordinary.org/spec/v1/schemas/foundation-representation.schema.json",
+              "registryVersion": "cordinary.foundation-representation.v1",
               "lifecycle": "Candidate",
               "scope": "source-representation-boundary",
               "governance": {
@@ -820,17 +820,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "foundation-runtime-cbor-trailing-byte",
       "target": {
-        "operationId": "licoarc.foundation.decode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.decode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/foundation/representation.json",
-            "sha256": "3e8a94576d2e8dacd25c011858cf62cc2b4a70e485ae30fa9705fe6a4380f35b"
+            "sha256": "a10c06068a701b3b72b5769eb78ae12ffa84bfbec8e8a82a1822b1f45b9b7ed4"
           }
         ],
         "catalogs": [
@@ -839,8 +839,8 @@
             "sourcePath": "spec/v1/foundation/representation.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/schemas/foundation-representation.schema.json",
-              "registryVersion": "licoarc.foundation-representation.v1",
+              "$id": "https://cordinary.org/spec/v1/schemas/foundation-representation.schema.json",
+              "registryVersion": "cordinary.foundation-representation.v1",
               "lifecycle": "Candidate",
               "scope": "source-representation-boundary",
               "governance": {
@@ -888,17 +888,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "foundation-runtime-cbor-unknown-label",
       "target": {
-        "operationId": "licoarc.foundation.decode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.decode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/foundation/representation.json",
-            "sha256": "3e8a94576d2e8dacd25c011858cf62cc2b4a70e485ae30fa9705fe6a4380f35b"
+            "sha256": "a10c06068a701b3b72b5769eb78ae12ffa84bfbec8e8a82a1822b1f45b9b7ed4"
           }
         ],
         "catalogs": [
@@ -907,8 +907,8 @@
             "sourcePath": "spec/v1/foundation/representation.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/schemas/foundation-representation.schema.json",
-              "registryVersion": "licoarc.foundation-representation.v1",
+              "$id": "https://cordinary.org/spec/v1/schemas/foundation-representation.schema.json",
+              "registryVersion": "cordinary.foundation-representation.v1",
               "lifecycle": "Candidate",
               "scope": "source-representation-boundary",
               "governance": {

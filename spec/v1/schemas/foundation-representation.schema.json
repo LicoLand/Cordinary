@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/schemas/foundation-representation.schema.json",
-  "title": "LicoArc source representation boundary",
+  "$id": "https://cordinary.org/spec/v1/schemas/foundation-representation.schema.json",
+  "title": "Cordinary source representation boundary",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -21,11 +21,11 @@
     },
     "$id": {
       "type": "string",
-      "const": "https://licoarc.com/spec/v1/schemas/foundation-representation.schema.json"
+      "const": "https://cordinary.org/spec/v1/schemas/foundation-representation.schema.json"
     },
     "registryVersion": {
       "type": "string",
-      "const": "licoarc.foundation-representation.v1"
+      "const": "cordinary.foundation-representation.v1"
     },
     "lifecycle": {
       "type": "string",

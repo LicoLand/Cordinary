@@ -54,7 +54,7 @@ bundle. The non-circular handshake core also binds both Endpoint and sibling
 user-authority-state digests, initiator key IDs and hybrid ephemeral inputs.
 The initiator dual signatures authenticate this core; the full first-packet
 transcript binds the signed prekey, both signatures and client confirmation.
-The closed canonical map has 15 labels and a maximum length of 9,655 bytes,
+The closed canonical map has 15 labels and a maximum length of 9,657 bytes,
 including the maximum-width legal prekey sequence and validity integers.
 
 ## Hybrid schedule and confirmation

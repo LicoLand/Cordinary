@@ -2,7 +2,7 @@
 
 ## Definition authority
 
-This protocol-definition repository owns `licoarc.protocol-line.v1`. The
+This protocol-definition repository owns `cordinary.protocol-line.v1`. The
 canonical manifest reports:
 
 | Dimension | Current value |
@@ -40,7 +40,7 @@ under their recorded assumptions.
 `spec/protocol-lines.json` owns the fixed initial V1 definition.
 `spec/protection-profiles.json` owns the sole active Profile admission. `spec/v1/` and
 `conformance/v1/` are the tracked definition graph;
-`artifacts/v1/licoarc.bundle.json` is its deterministic Candidate projection.
+`artifacts/v1/cordinary.bundle.json` is its deterministic Candidate projection.
 
 `docs/references/` is ignored local research and is not part of the tracked
 definition graph.

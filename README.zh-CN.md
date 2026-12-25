@@ -29,7 +29,7 @@ Endpoint A ── 端点保护的 Cordinary 通信 ──▶
 
 ## 当前定义
 
-已追踪源图将 `licoarc.protocol-line.v1` 定义为：
+已追踪源图将 `cordinary.protocol-line.v1` 定义为：
 
 | 属性 | 值 |
 | --- | --- |

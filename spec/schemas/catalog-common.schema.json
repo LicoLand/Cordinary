@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/schemas/catalog-common.schema.json",
-  "title": "LicoArc shared bounded catalog values",
+  "$id": "https://cordinary.org/spec/schemas/catalog-common.schema.json",
+  "title": "Cordinary shared bounded catalog values",
   "$defs": {
     "digest256": {
       "type": "string",
@@ -41,7 +41,7 @@
     },
     "protocolLocator": {
       "type": "string",
-      "pattern": "^licoarc\\.[a-z][a-z0-9-]*(?:\\.[a-z][a-z0-9-]*)?\\.v[1-9][0-9]*$",
+      "pattern": "^cordinary\\.[a-z][a-z0-9-]*(?:\\.[a-z][a-z0-9-]*)?\\.v[1-9][0-9]*$",
       "maxLength": 128
     },
     "profileLocator": {

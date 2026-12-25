@@ -1,20 +1,20 @@
 {
-  "$schema": "https://licoarc.com/spec/schemas/conformance-envelope.schema.json",
-  "envelopeVersion": "licoarc.conformance-envelope.v1",
-  "corpusId": "licoarc.reliable.conformance.v1",
+  "$schema": "https://cordinary.org/spec/schemas/conformance-envelope.schema.json",
+  "envelopeVersion": "cordinary.conformance-envelope.v1",
+  "corpusId": "cordinary.reliable.conformance.v1",
   "cases": [
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "attachment-recovery-request",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [
@@ -23,9 +23,9 @@
             "sourcePath": "spec/v1/reliable/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/reliable/registry.json",
-              "registryVersion": "licoarc.reliable-exchange.v1",
-              "wireId": "licoarc.reliable.v1",
+              "$id": "https://cordinary.org/spec/v1/reliable/registry.json",
+              "registryVersion": "cordinary.reliable-exchange.v1",
+              "wireId": "cordinary.reliable.v1",
               "lifecycle": "Candidate",
               "scope": "endpoint-protected-at-least-once-exchange-v1",
               "sourcePaths": {
@@ -196,17 +196,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "confirmation-duplicate-id",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [
@@ -215,9 +215,9 @@
             "sourcePath": "spec/v1/reliable/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/reliable/registry.json",
-              "registryVersion": "licoarc.reliable-exchange.v1",
-              "wireId": "licoarc.reliable.v1",
+              "$id": "https://cordinary.org/spec/v1/reliable/registry.json",
+              "registryVersion": "cordinary.reliable-exchange.v1",
+              "wireId": "cordinary.reliable.v1",
               "lifecycle": "Candidate",
               "scope": "endpoint-protected-at-least-once-exchange-v1",
               "sourcePaths": {
@@ -371,17 +371,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "confirmation-unsorted",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [
@@ -390,9 +390,9 @@
             "sourcePath": "spec/v1/reliable/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/reliable/registry.json",
-              "registryVersion": "licoarc.reliable-exchange.v1",
-              "wireId": "licoarc.reliable.v1",
+              "$id": "https://cordinary.org/spec/v1/reliable/registry.json",
+              "registryVersion": "cordinary.reliable-exchange.v1",
+              "wireId": "cordinary.reliable.v1",
               "lifecycle": "Candidate",
               "scope": "endpoint-protected-at-least-once-exchange-v1",
               "sourcePaths": {
@@ -546,17 +546,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "group-partial-results",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [
@@ -565,9 +565,9 @@
             "sourcePath": "spec/v1/reliable/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/reliable/registry.json",
-              "registryVersion": "licoarc.reliable-exchange.v1",
-              "wireId": "licoarc.reliable.v1",
+              "$id": "https://cordinary.org/spec/v1/reliable/registry.json",
+              "registryVersion": "cordinary.reliable-exchange.v1",
+              "wireId": "cordinary.reliable.v1",
               "lifecycle": "Candidate",
               "scope": "endpoint-protected-at-least-once-exchange-v1",
               "sourcePaths": {
@@ -739,17 +739,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "group-projection-conflict",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [
@@ -758,9 +758,9 @@
             "sourcePath": "spec/v1/reliable/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/reliable/registry.json",
-              "registryVersion": "licoarc.reliable-exchange.v1",
-              "wireId": "licoarc.reliable.v1",
+              "$id": "https://cordinary.org/spec/v1/reliable/registry.json",
+              "registryVersion": "cordinary.reliable-exchange.v1",
+              "wireId": "cordinary.reliable.v1",
               "lifecycle": "Candidate",
               "scope": "endpoint-protected-at-least-once-exchange-v1",
               "sourcePaths": {
@@ -914,17 +914,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "intent-create",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [
@@ -933,9 +933,9 @@
             "sourcePath": "spec/v1/reliable/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/reliable/registry.json",
-              "registryVersion": "licoarc.reliable-exchange.v1",
-              "wireId": "licoarc.reliable.v1",
+              "$id": "https://cordinary.org/spec/v1/reliable/registry.json",
+              "registryVersion": "cordinary.reliable-exchange.v1",
+              "wireId": "cordinary.reliable.v1",
               "lifecycle": "Candidate",
               "scope": "endpoint-protected-at-least-once-exchange-v1",
               "sourcePaths": {
@@ -1096,17 +1096,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "restart-snapshot",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [
@@ -1115,9 +1115,9 @@
             "sourcePath": "spec/v1/reliable/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/reliable/registry.json",
-              "registryVersion": "licoarc.reliable-exchange.v1",
-              "wireId": "licoarc.reliable.v1",
+              "$id": "https://cordinary.org/spec/v1/reliable/registry.json",
+              "registryVersion": "cordinary.reliable-exchange.v1",
+              "wireId": "cordinary.reliable.v1",
               "lifecycle": "Candidate",
               "scope": "endpoint-protected-at-least-once-exchange-v1",
               "sourcePaths": {
@@ -1282,17 +1282,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "retry-over-bound",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [
@@ -1301,9 +1301,9 @@
             "sourcePath": "spec/v1/reliable/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/reliable/registry.json",
-              "registryVersion": "licoarc.reliable-exchange.v1",
-              "wireId": "licoarc.reliable.v1",
+              "$id": "https://cordinary.org/spec/v1/reliable/registry.json",
+              "registryVersion": "cordinary.reliable-exchange.v1",
+              "wireId": "cordinary.reliable.v1",
               "lifecycle": "Candidate",
               "scope": "endpoint-protected-at-least-once-exchange-v1",
               "sourcePaths": {
@@ -1457,17 +1457,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "route-change-reprotect",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [
@@ -1476,9 +1476,9 @@
             "sourcePath": "spec/v1/reliable/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/reliable/registry.json",
-              "registryVersion": "licoarc.reliable-exchange.v1",
-              "wireId": "licoarc.reliable.v1",
+              "$id": "https://cordinary.org/spec/v1/reliable/registry.json",
+              "registryVersion": "cordinary.reliable-exchange.v1",
+              "wireId": "cordinary.reliable.v1",
               "lifecycle": "Candidate",
               "scope": "endpoint-protected-at-least-once-exchange-v1",
               "sourcePaths": {
@@ -1639,17 +1639,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "route-reset",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [
@@ -1658,9 +1658,9 @@
             "sourcePath": "spec/v1/reliable/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/reliable/registry.json",
-              "registryVersion": "licoarc.reliable-exchange.v1",
-              "wireId": "licoarc.reliable.v1",
+              "$id": "https://cordinary.org/spec/v1/reliable/registry.json",
+              "registryVersion": "cordinary.reliable-exchange.v1",
+              "wireId": "cordinary.reliable.v1",
               "lifecycle": "Candidate",
               "scope": "endpoint-protected-at-least-once-exchange-v1",
               "sourcePaths": {
@@ -1814,17 +1814,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "same-id-different-intent",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [
@@ -1833,9 +1833,9 @@
             "sourcePath": "spec/v1/reliable/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/reliable/registry.json",
-              "registryVersion": "licoarc.reliable-exchange.v1",
-              "wireId": "licoarc.reliable.v1",
+              "$id": "https://cordinary.org/spec/v1/reliable/registry.json",
+              "registryVersion": "cordinary.reliable-exchange.v1",
+              "wireId": "cordinary.reliable.v1",
               "lifecycle": "Candidate",
               "scope": "endpoint-protected-at-least-once-exchange-v1",
               "sourcePaths": {
@@ -1989,17 +1989,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "same-route-retry",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [
@@ -2008,9 +2008,9 @@
             "sourcePath": "spec/v1/reliable/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/reliable/registry.json",
-              "registryVersion": "licoarc.reliable-exchange.v1",
-              "wireId": "licoarc.reliable.v1",
+              "$id": "https://cordinary.org/spec/v1/reliable/registry.json",
+              "registryVersion": "cordinary.reliable-exchange.v1",
+              "wireId": "cordinary.reliable.v1",
               "lifecycle": "Candidate",
               "scope": "endpoint-protected-at-least-once-exchange-v1",
               "sourcePaths": {
@@ -2171,17 +2171,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "snapshot-over-bound",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [
@@ -2190,9 +2190,9 @@
             "sourcePath": "spec/v1/reliable/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/reliable/registry.json",
-              "registryVersion": "licoarc.reliable-exchange.v1",
-              "wireId": "licoarc.reliable.v1",
+              "$id": "https://cordinary.org/spec/v1/reliable/registry.json",
+              "registryVersion": "cordinary.reliable-exchange.v1",
+              "wireId": "cordinary.reliable.v1",
               "lifecycle": "Candidate",
               "scope": "endpoint-protected-at-least-once-exchange-v1",
               "sourcePaths": {
@@ -2346,17 +2346,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "sorted-confirmation",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [
@@ -2365,9 +2365,9 @@
             "sourcePath": "spec/v1/reliable/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/reliable/registry.json",
-              "registryVersion": "licoarc.reliable-exchange.v1",
-              "wireId": "licoarc.reliable.v1",
+              "$id": "https://cordinary.org/spec/v1/reliable/registry.json",
+              "registryVersion": "cordinary.reliable-exchange.v1",
+              "wireId": "cordinary.reliable.v1",
               "lifecycle": "Candidate",
               "scope": "endpoint-protected-at-least-once-exchange-v1",
               "sourcePaths": {
@@ -2530,17 +2530,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "station-receipt-authority",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [
@@ -2549,9 +2549,9 @@
             "sourcePath": "spec/v1/reliable/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/reliable/registry.json",
-              "registryVersion": "licoarc.reliable-exchange.v1",
-              "wireId": "licoarc.reliable.v1",
+              "$id": "https://cordinary.org/spec/v1/reliable/registry.json",
+              "registryVersion": "cordinary.reliable-exchange.v1",
+              "wireId": "cordinary.reliable.v1",
               "lifecycle": "Candidate",
               "scope": "endpoint-protected-at-least-once-exchange-v1",
               "sourcePaths": {
@@ -2705,17 +2705,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "terminal-reopen",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [
@@ -2724,9 +2724,9 @@
             "sourcePath": "spec/v1/reliable/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/reliable/registry.json",
-              "registryVersion": "licoarc.reliable-exchange.v1",
-              "wireId": "licoarc.reliable.v1",
+              "$id": "https://cordinary.org/spec/v1/reliable/registry.json",
+              "registryVersion": "cordinary.reliable-exchange.v1",
+              "wireId": "cordinary.reliable.v1",
               "lifecycle": "Candidate",
               "scope": "endpoint-protected-at-least-once-exchange-v1",
               "sourcePaths": {
@@ -2880,17 +2880,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "reliable.wire-noncanonical-integer",
       "target": {
-        "operationId": "licoarc.foundation.decode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.decode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [
@@ -2899,9 +2899,9 @@
             "sourcePath": "spec/v1/reliable/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/reliable/registry.json",
-              "registryVersion": "licoarc.reliable-exchange.v1",
-              "wireId": "licoarc.reliable.v1",
+              "$id": "https://cordinary.org/spec/v1/reliable/registry.json",
+              "registryVersion": "cordinary.reliable-exchange.v1",
+              "wireId": "cordinary.reliable.v1",
               "lifecycle": "Candidate",
               "scope": "endpoint-protected-at-least-once-exchange-v1",
               "sourcePaths": {
@@ -3057,17 +3057,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "reliable.wire-trailing-byte",
       "target": {
-        "operationId": "licoarc.foundation.decode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.decode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [
@@ -3076,9 +3076,9 @@
             "sourcePath": "spec/v1/reliable/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/reliable/registry.json",
-              "registryVersion": "licoarc.reliable-exchange.v1",
-              "wireId": "licoarc.reliable.v1",
+              "$id": "https://cordinary.org/spec/v1/reliable/registry.json",
+              "registryVersion": "cordinary.reliable-exchange.v1",
+              "wireId": "cordinary.reliable.v1",
               "lifecycle": "Candidate",
               "scope": "endpoint-protected-at-least-once-exchange-v1",
               "sourcePaths": {
@@ -3234,17 +3234,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "reliable-confirmation-valid",
       "target": {
-        "operationId": "licoarc.reliable.apply-endpoint-confirmation.v1"
+        "operationId": "cordinary.reliable.apply-endpoint-confirmation.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [],
@@ -3288,17 +3288,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "reliable-confirmation-missing",
       "target": {
-        "operationId": "licoarc.reliable.apply-endpoint-confirmation.v1"
+        "operationId": "cordinary.reliable.apply-endpoint-confirmation.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [],
@@ -3332,17 +3332,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "reliable-confirmation-forged-sender",
       "target": {
-        "operationId": "licoarc.reliable.apply-endpoint-confirmation.v1"
+        "operationId": "cordinary.reliable.apply-endpoint-confirmation.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [],
@@ -3384,17 +3384,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "reliable-confirmation-exact-replay",
       "target": {
-        "operationId": "licoarc.reliable.apply-endpoint-confirmation.v1"
+        "operationId": "cordinary.reliable.apply-endpoint-confirmation.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [],
@@ -3411,7 +3411,7 @@
           "finalityState": "accepted",
           "transitionCount": 0,
           "confirmations": {
-            "05050505050505050505050505050505": "99c073d03589f5c777a44fb128cf499641fd17e0f42787a35a32804a1a7f8bbe"
+            "05050505050505050505050505050505": "244cd2946d4925bf3b83d59f0d1d722a114b760f2a631c0955514daa8d76b683"
           },
           "localEffectAudit": []
         },
@@ -3440,17 +3440,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "reliable-confirmation-wrong-result",
       "target": {
-        "operationId": "licoarc.reliable.apply-endpoint-confirmation.v1"
+        "operationId": "cordinary.reliable.apply-endpoint-confirmation.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [],
@@ -3494,17 +3494,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "reliable-confirmation-station-only",
       "target": {
-        "operationId": "licoarc.reliable.apply-endpoint-confirmation.v1"
+        "operationId": "cordinary.reliable.apply-endpoint-confirmation.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [],
@@ -3546,17 +3546,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "reliable-attachment-incomplete-before-confirmation",
       "target": {
-        "operationId": "licoarc.reliable.apply-endpoint-confirmation.v1"
+        "operationId": "cordinary.reliable.apply-endpoint-confirmation.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/reliable/registry.json",
-            "sha256": "c601617bd02732c6a875a842e3110072a7c00454f6a619720ba0057010fb2b8f"
+            "sha256": "9c7b80ff2924ab8d2816c0f2d510ae49c208fc0496c60fa03c4b0b2a5b29eccc"
           }
         ],
         "catalogs": [],

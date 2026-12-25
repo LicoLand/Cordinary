@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/group/bounds.json",
-  "registryVersion": "licoarc.group-collaboration-bounds.v1",
+  "$id": "https://cordinary.org/spec/v1/group/bounds.json",
+  "registryVersion": "cordinary.group-collaboration-bounds.v1",
   "lifecycle": "Candidate",
   "scope": "protected-group-state-message-and-projection-v1",
   "authority": {

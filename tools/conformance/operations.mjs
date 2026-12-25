@@ -28,12 +28,12 @@ export class ConformanceOperationError extends TypeError {
 }
 
 const operations = {
-  "licoarc.catalog.validate.v1": typed("invalid-protocol-catalog", ({ input }) => {
+  "cordinary.catalog.validate.v1": typed("invalid-protocol-catalog", ({ input }) => {
     const value = decodeTaggedJson(input);
     assertValidProtocolCatalogs(value.protocolLines, value.protectionProfiles, value.schemas);
     return { accepted: true };
   }),
-  "licoarc.definition.validate.v1": typed("invalid-protocol-definition", ({ input }) => {
+  "cordinary.definition.validate.v1": typed("invalid-protocol-definition", ({ input }) => {
     const value = decodeTaggedJson(input);
     const result = assertValidProtocolDefinition({
       ...value,
@@ -46,66 +46,66 @@ const operations = {
       explicitNonClaimIds: [...result.securitySummary.explicitNonClaimIds]
     };
   }),
-  "licoarc.definition.validate-source-closure.v1": typed("invalid-source-closure", ({ input }) => ({
+  "cordinary.definition.validate-source-closure.v1": typed("invalid-source-closure", ({ input }) => ({
     sourcePaths: [...assertDeclaredSourceClosure(decodeTaggedJson(input))]
   })),
-  "licoarc.foundation.canonicalize-governance-json.v1": typed("invalid-governance-json", ({ input }) => {
+  "cordinary.foundation.canonicalize-governance-json.v1": typed("invalid-governance-json", ({ input }) => {
     const parsed = parseRestrictedJson(input.source, input.limits);
     return { canonical: canonicalizeRestrictedJson(parsed, input.limits) };
   }),
-  "licoarc.foundation.decode-deterministic-cbor.v1": typed("invalid-deterministic-cbor", ({ input }) => ({
+  "cordinary.foundation.decode-deterministic-cbor.v1": typed("invalid-deterministic-cbor", ({ input }) => ({
     value: encodeTaggedJson(decodeDeterministicCbor(hexToBytes(input.hex), input.limits))
   })),
-  "licoarc.foundation.encode-deterministic-cbor.v1": typed("invalid-deterministic-cbor-value", ({ input }) => ({
+  "cordinary.foundation.encode-deterministic-cbor.v1": typed("invalid-deterministic-cbor-value", ({ input }) => ({
     hex: Buffer.from(encodeDeterministicCbor(decodeTaggedJson(input.value), input.limits)).toString("hex")
   })),
-  "licoarc.identity.compute-profile.v1": typed("invalid-profile-content-identity-input", ({ input }) => ({
+  "cordinary.identity.compute-profile.v1": typed("invalid-profile-content-identity-input", ({ input }) => ({
     profileId: computeProtectionProfileId(decodeTaggedJson(input))
   })),
-  "licoarc.identity.compute-protocol-line.v1": typed("invalid-protocol-line-content-identity-input", ({ input }) => ({
+  "cordinary.identity.compute-protocol-line.v1": typed("invalid-protocol-line-content-identity-input", ({ input }) => ({
     protocolLineId: computeProtocolLineId(decodeTaggedJson(input))
   })),
-  "licoarc.identity.compute-user-authority-state-digest.v1": typed("invalid-user-authority-operation", ({ input }) =>
+  "cordinary.identity.compute-user-authority-state-digest.v1": typed("invalid-user-authority-operation", ({ input }) =>
     executeUserAuthorityCase(decodeTaggedJson(input))),
-  "licoarc.identity.validate-user-authority-transition.v1": typed("invalid-user-authority-operation", ({ input }) =>
+  "cordinary.identity.validate-user-authority-transition.v1": typed("invalid-user-authority-operation", ({ input }) =>
     executeUserAuthorityCase(decodeTaggedJson(input))),
-  "licoarc.identity.apply-user-authority-catch-up.v1": typed("invalid-user-authority-operation", ({ input }) =>
+  "cordinary.identity.apply-user-authority-catch-up.v1": typed("invalid-user-authority-operation", ({ input }) =>
     executeUserAuthorityCase(decodeTaggedJson(input))),
-  "licoarc.identity.admit-protected-authority-payload.v1": typed("invalid-user-authority-operation", ({ input }) =>
+  "cordinary.identity.admit-protected-authority-payload.v1": typed("invalid-user-authority-operation", ({ input }) =>
     executeUserAuthorityCase(decodeTaggedJson(input))),
-  "licoarc.group.apply-member-confirmation.v1": typed("invalid-group-confirmation-operation", ({ input }) =>
+  "cordinary.group.apply-member-confirmation.v1": typed("invalid-group-confirmation-operation", ({ input }) =>
     executeGroupMemberConfirmationCase(decodeTaggedJson(input))),
-  "licoarc.reliable.apply-endpoint-confirmation.v1": typed("invalid-confirmation-operation", ({ input }) =>
+  "cordinary.reliable.apply-endpoint-confirmation.v1": typed("invalid-confirmation-operation", ({ input }) =>
     executeReliableConfirmationCase(decodeTaggedJson(input))),
-  "licoarc.protection.validate-authority-session-binding.v1": typed("invalid-authority-session-binding", ({ input }) =>
+  "cordinary.protection.validate-authority-session-binding.v1": typed("invalid-authority-session-binding", ({ input }) =>
     validateAuthoritySessionBinding(decodeTaggedJson(input))),
-  "licoarc.protection.admit-prekey-pair.v1": typed("invalid-prekey-admission-input", ({ input }) =>
+  "cordinary.protection.admit-prekey-pair.v1": typed("invalid-prekey-admission-input", ({ input }) =>
     input.candidateSequence <= input.highWater || input.activeSequences.includes(input.candidateSequence)
       ? { error: "prekey-consumed", stateMutation: false }
       : { admitted: true, stateMutation: true }),
-  "licoarc.protection.commit-first-packet.v1": typed("invalid-first-packet-commit-input", ({ input }) => {
+  "cordinary.protection.commit-first-packet.v1": typed("invalid-first-packet-commit-input", ({ input }) => {
     if (input.packetDigest === "same-as-committed") {
       return { result: "identical-committed-session-accept", stateMutation: false };
     }
     const committed = Math.min(input.authenticatedPackets, 1);
     return { committed, loserError: "prekey-consumed", partialRedemption: false };
   }),
-  "licoarc.protection.compute-session-accept.v1": typed("invalid-session-accept-input", ({ input }) => {
+  "cordinary.protection.compute-session-accept.v1": typed("invalid-session-accept-input", ({ input }) => {
     const key = exactHex(input.keyHex, 32);
     const unsigned = exactHex(input.unsignedCanonicalHex);
     const mac = createHmac("sha256", key)
-      .update(Buffer.from("LICOARC-V1/HANDSHAKE/SESSION-ACCEPT-MAC\0", "ascii"))
+      .update(Buffer.from("CORDINARY-V1/HANDSHAKE/SESSION-ACCEPT-MAC\0", "ascii"))
       .update(unsigned)
       .digest("hex");
     return { macHex: mac, bytes: 32 };
   }),
-  "licoarc.protection.delete-session.v1": typed("invalid-session-delete-input", ({ input }) => ({
+  "cordinary.protection.delete-session.v1": typed("invalid-session-delete-input", ({ input }) => ({
     state: "DELETED",
     stateGeneration: checkedIncrement(input.stateGeneration),
     reachableKeyCount: 0,
     reachableRetryPacketCount: 0
   })),
-  "licoarc.protection.encode-ratchet-header.v1": typed("invalid-ratchet-header-input", ({ input }) => ({
+  "cordinary.protection.encode-ratchet-header.v1": typed("invalid-ratchet-header-input", ({ input }) => ({
     hex: Buffer.from(encodeDeterministicCbor({
       0: exactHex(input.dhHex, 32),
       1: input.pn,
@@ -113,22 +113,22 @@ const operations = {
     })).toString("hex"),
     plaintextButAuthenticated: true
   })),
-  "licoarc.protection.frame-protected-record.v1": typed("invalid-protected-record-frame-input", ({ input }) => ({
+  "cordinary.protection.frame-protected-record.v1": typed("invalid-protected-record-frame-input", ({ input }) => ({
     hex: Buffer.concat([
       exactHex(input.headerHex),
       exactHex(input.ciphertextHex),
       exactHex(input.tagHex, 16)
     ]).toString("hex")
   })),
-  "licoarc.protection.hybrid-key-schedule-authority.v1": typed("invalid-hybrid-key-schedule-input", ({ input }) =>
+  "cordinary.protection.hybrid-key-schedule-authority.v1": typed("invalid-hybrid-key-schedule-input", ({ input }) =>
     hybridKeySchedule(input)),
-  "licoarc.protection.observe-prekey-bundle.v1": typed("invalid-prekey-observation-input", ({ input }) => {
+  "cordinary.protection.observe-prekey-bundle.v1": typed("invalid-prekey-observation-input", ({ input }) => {
     if (input.event !== "publication-or-handshake-receipt" || !Number.isSafeInteger(input.sequence)) {
       throw new ConformanceOperationError("invalid-prekey-observation-input");
     }
     return { active: true, reserved: false, stateMutation: false };
   }),
-  "licoarc.protection.receive-record.v1": typed("invalid-record-receive-input", ({ input }) => {
+  "cordinary.protection.receive-record.v1": typed("invalid-record-receive-input", ({ input }) => {
     if (input.aeadAuthentication === false) {
       return { error: "record-authentication", committedSkippedKeys: 0, plaintextReleased: false };
     }
@@ -143,15 +143,15 @@ const operations = {
       plaintextReleasedAfterCommit: true
     };
   }),
-  "licoarc.protection.restart-session.v1": typed("invalid-session-restart-input", ({ input }) =>
+  "cordinary.protection.restart-session.v1": typed("invalid-session-restart-input", ({ input }) =>
     input.restoredGeneration < input.committedGeneration
       ? { error: "state-rollback", packetEmitted: false, plaintextReleased: false }
       : { restored: true, stateMutation: false }),
-  "licoarc.protection.send-first-packet.v1": typed("invalid-first-packet-send-input", ({ input }) =>
+  "cordinary.protection.send-first-packet.v1": typed("invalid-first-packet-send-input", ({ input }) =>
     input.durableCommit === true
       ? { emittedPackets: 1, stateMutation: true }
       : { error: "persistence", emittedPackets: 0, stateMutation: false }),
-  "licoarc.protection.send-record.v1": typed("invalid-record-send-input", ({ input }) => {
+  "cordinary.protection.send-record.v1": typed("invalid-record-send-input", ({ input }) => {
     if (input.n === 0xffff_ffff) return { error: "counter-overflow", packetEmitted: false, stateMutation: false };
     if (input.role === "responder" && input.sendingChain === null && input.freshLocalRatchetKey === true) {
       return {
@@ -161,19 +161,19 @@ const operations = {
     }
     throw new ConformanceOperationError("invalid-record-send-input");
   }),
-  "licoarc.protection.validate-hybrid-result.v1": typed("invalid-hybrid-result-input", ({ input }) =>
+  "cordinary.protection.validate-hybrid-result.v1": typed("invalid-hybrid-result-input", ({ input }) =>
     input.x25519SharedSecret === "all-zero"
       ? { error: "handshake-rejected", stateMutation: false }
       : { accepted: true, stateMutation: false }),
-  "licoarc.protection.validate-profile-shapes.v1": typed("invalid-profile-shape-input", ({ context, input }) =>
+  "cordinary.protection.validate-profile-shapes.v1": typed("invalid-profile-shape-input", ({ context, input }) =>
     profileShapes(context, input.profileLocator)),
-  "licoarc.protection.verify-handshake-authentication.v1": typed("invalid-handshake-authentication-input", ({ input, context }) =>
+  "cordinary.protection.verify-handshake-authentication.v1": typed("invalid-handshake-authentication-input", ({ input, context }) =>
     verifyHandshakeAuthentication(input, context)),
-  "licoarc.protection.verify-session-accept.v1": typed("invalid-session-accept-verification-input", ({ input }) =>
+  "cordinary.protection.verify-session-accept.v1": typed("invalid-session-accept-verification-input", ({ input }) =>
     input.macBytes === 32
       ? { accepted: true, stateMutation: true }
       : { error: "invalid-encoding", stateMutation: false }),
-  "licoarc.schema.validate-closed.v1": typed("invalid-closed-schema-input", ({ input }) => {
+  "cordinary.schema.validate-closed.v1": typed("invalid-closed-schema-input", ({ input }) => {
     const value = decodeTaggedJson(input);
     const errors = validateClosedSchema(value.instance, value.schema, { schemas: value.schemas ?? [] });
     return {
@@ -181,7 +181,7 @@ const operations = {
       errors
     };
   }),
-  "licoarc.security.validate-accounting.v1": typed("invalid-security-accounting", ({ input }) => {
+  "cordinary.security.validate-accounting.v1": typed("invalid-security-accounting", ({ input }) => {
     const result = assertValidSecurityAccounting(decodeTaggedJson(input));
     return {
       complete: result.complete,
@@ -194,7 +194,7 @@ const operations = {
 function verifyHandshakeAuthentication(input, context) {
   try {
     const decoded = decodeDeterministicCbor(hexToBytes(input.firstPacketCanonicalHex), {
-      maxBytes: 9655, maxMapEntries: 15, maxArrayItems: 0, maxTextBytes: 0,
+      maxBytes: 9657, maxMapEntries: 15, maxArrayItems: 0, maxTextBytes: 0,
     });
     const map = value => new Map(Object.entries(value).map(([key,item]) => [Number(key),item]));
     const packet = map(decoded);
@@ -204,7 +204,7 @@ function verifyHandshakeAuthentication(input, context) {
     if (!fixedMap(packet, 15)) throw new TypeError();
     const prekey = map(packet.get(6));
     if (!fixedMap(prekey, 12)) throw new TypeError();
-    for (const [label, length] of [[0,32],[1,32],[2,32],[3,32],[4,32],[5,32],[7,32],[8,1088],[9,32],[10,32],[11,64],[12,3309],[13,36],[14,16]])
+    for (const [label, length] of [[0,32],[1,32],[2,32],[3,32],[4,32],[5,32],[7,32],[8,1088],[9,32],[10,32],[11,64],[12,3309],[13,38],[14,16]])
       if (!bytes(packet.get(label), length)) throw new TypeError();
     for (const [label, length] of [[0,32],[1,32],[2,32],[3,32],[4,32],[6,32],[7,1184],[10,64],[11,3309]])
       if (!bytes(prekey.get(label), length)) throw new TypeError();
@@ -219,9 +219,9 @@ function verifyHandshakeAuthentication(input, context) {
       if (!equal(actual, expected)) throw new TypeError();
     const digest = (domain, value) => createHash("sha256").update(domain).update(encodeDeterministicCbor(value)).digest();
     const prekeyUnsigned = new Map([...prekey].filter(([label]) => label < 10));
-    const prekeyDigest = digest("LICOARC-V1/PREKEY-TRANSCRIPT/DIGEST\0", [packet.get(0),packet.get(1),packet.get(2),packet.get(9),packet.get(10),prekeyUnsigned]);
-    const core = digest("LICOARC-V1/HANDSHAKE-TRANSCRIPT/DIGEST\0", [prekeyDigest,...[0,1,2,3,4,5,9,10,7,8].map((label) => packet.get(label))]);
-    const message = Buffer.concat([Buffer.from("LICOARC-V1/HANDSHAKE/INITIATOR-SIGN\0"),core]);
+    const prekeyDigest = digest("CORDINARY-V1/PREKEY-TRANSCRIPT/DIGEST\0", [packet.get(0),packet.get(1),packet.get(2),packet.get(9),packet.get(10),prekeyUnsigned]);
+    const core = digest("CORDINARY-V1/HANDSHAKE-TRANSCRIPT/DIGEST\0", [prekeyDigest,...[0,1,2,3,4,5,9,10,7,8].map((label) => packet.get(label))]);
+    const message = Buffer.concat([Buffer.from("CORDINARY-V1/HANDSHAKE/INITIATOR-SIGN\0"),core]);
     const publicKey = (type, value) => createPublicKey({ key: hexToBytes(value), format: "raw-public", asymmetricKeyType: type });
     if (!verify(null, message, publicKey("ed25519", input.ed25519PublicKey), packet.get(11)) ||
         !verify(null, message, { key: publicKey("ml-dsa-65", input.mlDsa65PublicKey), context: Buffer.alloc(0) }, packet.get(12))) throw new TypeError();
@@ -298,31 +298,31 @@ function hybridKeySchedule(input) {
   const mlKem = exactHex(input.mlKem768SharedSecretHex, 32);
   const domain = (name) => Buffer.from(`${name}\0`, "ascii");
   const extractSalt = createHash("sha256")
-    .update(domain("LICOARC-V1/HYBRID/EXTRACT-SALT"))
+    .update(domain("CORDINARY-V1/HYBRID/EXTRACT-SALT"))
     .update(handshakeDigest)
     .digest();
   const ikm = Buffer.concat([x25519, mlKem]);
   const prk = createHmac("sha256", extractSalt).update(ikm).digest();
   const expand = (name, length) => Buffer.from(hkdfSync("sha256", ikm, extractSalt,
     Buffer.concat([domain(name), handshakeDigest]), length));
-  const clientConfirmKey = expand("LICOARC-V1/HANDSHAKE/CLIENT-CONFIRM-KEY", 32);
-  const clientConfirmNonce = expand("LICOARC-V1/HANDSHAKE/CLIENT-CONFIRM-NONCE", 12);
+  const clientConfirmKey = expand("CORDINARY-V1/HANDSHAKE/CLIENT-CONFIRM-KEY", 32);
+  const clientConfirmNonce = expand("CORDINARY-V1/HANDSHAKE/CLIENT-CONFIRM-NONCE", 12);
   const cipher = createCipheriv("chacha20-poly1305", clientConfirmKey, clientConfirmNonce,
     { authTagLength: 16 });
   cipher.setAAD(handshakeDigest);
   const clientConfirmCiphertext = Buffer.concat([
-    cipher.update(domain("LICOARC-V1/HANDSHAKE/CLIENT-CONFIRM")),
+    cipher.update(domain("CORDINARY-V1/HANDSHAKE/CLIENT-CONFIRM")),
     cipher.final()
   ]);
   return {
     extractSaltHex: extractSalt.toString("hex"),
     prkHex: prk.toString("hex"),
-    hybridRootHex: expand("LICOARC-V1/HYBRID/ROOT", 32).toString("hex"),
+    hybridRootHex: expand("CORDINARY-V1/HYBRID/ROOT", 32).toString("hex"),
     clientConfirmKeyHex: clientConfirmKey.toString("hex"),
     clientConfirmNonceHex: clientConfirmNonce.toString("hex"),
     clientConfirmCiphertextHex: clientConfirmCiphertext.toString("hex"),
     clientConfirmTagHex: cipher.getAuthTag().toString("hex"),
-    sessionAcceptKeyHex: expand("LICOARC-V1/HANDSHAKE/SESSION-ACCEPT-KEY", 32).toString("hex")
+    sessionAcceptKeyHex: expand("CORDINARY-V1/HANDSHAKE/SESSION-ACCEPT-KEY", 32).toString("hex")
   };
 }
 

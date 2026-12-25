@@ -57,8 +57,8 @@ if (!versionOutput.includes(`tamarin-prover ${runtime.tamarin.version}`)) {
   throw new Error('FORMAL_PROVER_VERSION_MISMATCH');
 }
 
-const generatedPath = 'formal/generated/licoarc-core-v1.spthy';
-const provedPath = 'formal/proofs/licoarc-core-v1.proved.spthy';
+const generatedPath = 'formal/generated/cordinary-core-v1.spthy';
+const provedPath = 'formal/proofs/cordinary-core-v1.proved.spthy';
 const firstPass = run('tools/formal/runtime.mjs', [
   'prove', engine, `--input=${generatedPath}`, `--output=${provedPath}`,
 ]);
@@ -117,7 +117,7 @@ for (const claim of claims.claims.filter((candidate) => candidate.status === 'pr
 }
 
 const evidence = {
-  evidenceVersion: 'licoarc.tamarin-proof-evidence.v1',
+  evidenceVersion: 'cordinary.tamarin-proof-evidence.v1',
   prover: `tamarin-prover-${runtime.tamarin.version}`,
   sourceCommit: runtime.tamarin.sourceCommit,
   platform: runtime.platform,

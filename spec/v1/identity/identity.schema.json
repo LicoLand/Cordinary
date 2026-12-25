@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/identity/identity.schema.json",
-  "title": "Lico Arc Protocol v1 user authority, discovery, affiliation, route, and transparency records",
+  "$id": "https://cordinary.org/spec/v1/identity/identity.schema.json",
+  "title": "Cordinary Protocol v1 user authority, discovery, affiliation, route, and transparency records",
   "oneOf": [
     {
       "$ref": "#/$defs/userAuthorityState"

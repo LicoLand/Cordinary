@@ -5,7 +5,7 @@ definition. They establish only definition and source-integrity facts.
 
 ## Current admission target
 
-The canonical manifest defines `licoarc.protocol-line.v1` as
+The canonical manifest defines `cordinary.protocol-line.v1` as
 `Candidate` / `COMPLETE`, with `sessionEligible: true` and
 `publicationEligible: false`, V1 / Generation 1. It binds
 exactly eight complete capabilities, one
@@ -48,7 +48,7 @@ fails admission.
 
 ## Source-bound proofs
 
-`formal/licoarc-core-v1.spthy` owns the symbolic Core model. Source-derived
+`formal/cordinary-core-v1.spthy` owns the symbolic Core model. Source-derived
 formal bindings connect stable claim IDs to the exact model, lemma, authority
 path, JSON pointer, and digest. Every proved claim must have every required
 binding kind; non-proved claims must have none.
@@ -73,7 +73,7 @@ custody, representative-device behavior, or interoperability.
 sorted order and computes the Candidate bundle deterministically. The artifact
 has no timestamp, host, account, process, absolute-path, dependency-graph, or
 runtime-state input. In-memory regeneration must match
-`artifacts/v1/licoarc.bundle.json` byte for byte.
+`artifacts/v1/cordinary.bundle.json` byte for byte.
 
 ## Commands
 

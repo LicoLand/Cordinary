@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/requirement-registry.schema.json",
-  "title": "Lico Arc Protocol requirement registry",
+  "$id": "https://cordinary.org/spec/v1/requirement-registry.schema.json",
+  "title": "Cordinary Protocol requirement registry",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -15,15 +15,15 @@
   ],
   "properties": {
     "registryVersion": {
-      "const": "licoarc.requirement-registry.v1"
+      "const": "cordinary.requirement-registry.v1"
     },
     "protocolLineId": {
       "type": "string",
-      "pattern": "^licoarc\\.[a-z0-9-]+\\.v[1-9][0-9]*$"
+      "pattern": "^cordinary\\.[a-z0-9-]+\\.v[1-9][0-9]*$"
     },
     "capabilityId": {
       "type": "string",
-      "pattern": "^licoarc\\.[a-z0-9-]+\\.v[1-9][0-9]*$"
+      "pattern": "^cordinary\\.[a-z0-9-]+\\.v[1-9][0-9]*$"
     },
     "lifecycle": {
       "enum": [

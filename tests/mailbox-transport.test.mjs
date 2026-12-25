@@ -81,8 +81,8 @@ function frame(value) {
 const b = (n, fill = 0x5a) => new Uint8Array(n).fill(fill);
 
 test("source closure and registries freeze one Candidate transport profile", async () => {
-  assert.equal(registry.registryVersion, "licoarc.mailbox-transport.v1");
-  assert.equal(registry.wireId, "licoarc.mailbox-transport.v1");
+  assert.equal(registry.registryVersion, "cordinary.mailbox-transport.v1");
+  assert.equal(registry.wireId, "cordinary.mailbox-transport.v1");
   assert.equal(registry.lifecycle, "Candidate");
   assert.deepEqual(sourceManifest.sourceRoots, ["conformance/v1/transport", "spec/v1/transport"]);
   assert.deepEqual(sourceManifest.sources, [...sourceManifest.sources].sort());
@@ -108,7 +108,7 @@ test("carrier is exactly wss TLS 1.3 RFC6455 with the pinned subprotocol", () =>
   assert.equal(registry.carrier.certificateValidation.name, "RFC-6125-DNS-ID-SAN");
   assert.equal(registry.carrier.certificateValidation.commonNameFallback, "forbidden");
   assert.equal(registry.carrier.certificateValidation.wildcard, "forbidden");
-  assert.equal(registry.carrier.upgradeRequest.subprotocol, "licoarc.mailbox.v1");
+  assert.equal(registry.carrier.upgradeRequest.subprotocol, "cordinary.mailbox.v1");
   assert.equal(registry.carrier.upgradeRequest.subprotocolEcho, "required-on-101");
   assert.equal(registry.carrier.messageFraming.text, "forbidden");
   assert.equal(registry.carrier.messageFraming.compression, "permessage-deflate-forbidden");
@@ -188,7 +188,7 @@ test("metadata budget is explicit and the protocol document describes the wire",
   assert.ok(registry.metadataBudget.visible.includes("mailboxId-in-upgrade-target-and-credential"));
   assert.ok(registry.metadataBudget.hidden.includes("plaintext"));
   assert.equal(registry.metadataBudget.anonymity, "not-claimed");
-  assert.match(protocolDocument, /licoarc\.mailbox-transport\.v1/);
+  assert.match(protocolDocument, /cordinary\.mailbox-transport\.v1/);
   assert.match(protocolDocument, /CHALLENGE/);
   assert.match(protocolDocument, /DRAINED/);
   assert.match(protocolDocument, /mailboxId\(16\)/);

@@ -43,7 +43,7 @@ class MessagingError extends TypeError {
 }
 
 test("the source closure and registry freeze one deterministic messaging line", async () => {
-  assert.equal(registry.registryVersion, "licoarc.generic-messaging.v1");
+  assert.equal(registry.registryVersion, "cordinary.generic-messaging.v1");
   assert.equal(registry.lifecycle, "Candidate");
   assert.deepEqual(sourceManifest.sourceRoots, ["conformance/v1/messaging", "spec/v1/messaging"]);
   assert.deepEqual(sourceManifest.sources, [...sourceManifest.sources].sort());

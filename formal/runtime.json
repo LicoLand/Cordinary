@@ -1,5 +1,5 @@
 {
-  "contractVersion": "licoarc.tamarin-runtime.v1",
+  "contractVersion": "cordinary.tamarin-runtime.v1",
   "engineDefault": "docker",
   "engineAlternatives": [
     "docker",
@@ -7,7 +7,7 @@
   ],
   "automaticFallback": false,
   "platform": "linux/amd64",
-  "imageTag": "licoarc-tamarin:1.12.0-source-82780bba",
+  "imageTag": "cordinary-tamarin:1.12.0-source-82780bba",
   "imageDigest": "sha256:0d3cc4881fffcad28c3df026d6eb3340eb734442f813033c6932bb585aa7f66b",
   "baseImage": "docker.io/library/debian:bookworm-slim@sha256:5ae3c39ebd15e229dcedd5cee596b2497182493d41ff162e824ba13fc1b2b867",
   "tamarin": {

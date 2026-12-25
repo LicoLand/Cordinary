@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/schemas/governance-artifact.schema.json",
-  "title": "LicoArc restricted governance artifact envelope",
+  "$id": "https://cordinary.org/spec/v1/schemas/governance-artifact.schema.json",
+  "title": "Cordinary restricted governance artifact envelope",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -22,7 +22,7 @@
     },
     "artifactVersion": {
       "type": "string",
-      "pattern": "^licoarc\\.[a-z][a-z0-9-]*(?:\\.[a-z][a-z0-9-]*)?\\.v[1-9][0-9]*$",
+      "pattern": "^cordinary\\.[a-z][a-z0-9-]*(?:\\.[a-z][a-z0-9-]*)?\\.v[1-9][0-9]*$",
       "maxLength": 128
     },
     "lifecycle": {

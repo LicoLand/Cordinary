@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "manifestVersion": "licoarc.protocol-line-manifest.v1",
-  "wireId": "licoarc.protocol-line.v1",
-  "protocolLineId": "e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18",
+  "manifestVersion": "cordinary.protocol-line-manifest.v1",
+  "wireId": "cordinary.protocol-line.v1",
+  "protocolLineId": "5151328f0f13d400ff6074568f69a2d20135d230e9ebb4e41445a75617fdca76",
   "generation": 1,
   "lifecycle": "Candidate",
   "definitionStatus": "COMPLETE",
@@ -12,93 +12,93 @@
   "protectionProfileCatalog": "spec/protection-profiles.json",
   "fieldRegistry": {
     "path": "spec/FIELD-REGISTRY.md",
-    "sourceDigest": "a9b9e1535c5f5f639c96bda1d14a8d3039aeb87e41eed0ea8c1edaf5b61c8812",
+    "sourceDigest": "bfdacc984f1100b82cb08072d0b105e5e69d2c6718b4e8e3d85c7f4cd4879d2c",
     "authority": "canonical-field-registry"
   },
   "capabilities": [
     {
-      "capabilityId": "licoarc.federation-governance.v1",
+      "capabilityId": "cordinary.federation-governance.v1",
       "version": 1,
       "definitionStatus": "COMPLETE",
       "semanticIdentity": "c98128656377ad872124e5293a02b3c87d2c3c97b20d5ea210c7a5c71d11a8a1",
       "sourceManifestPath": "spec/v1/governance/source-manifest.json",
       "sourceRoots": [],
       "sourcePaths": [],
-      "sourceDigest": "b8a223ebab40213e4efcfc591973d6367ebe5c1cc68d5a60168c65d90b608eab"
+      "sourceDigest": "205a9a1c341da463e612760f6255b9fea27477e7afc38be89f65521f7dd6f289"
     },
     {
-      "capabilityId": "licoarc.generic-messaging.v1",
+      "capabilityId": "cordinary.generic-messaging.v1",
       "version": 1,
       "definitionStatus": "COMPLETE",
       "semanticIdentity": "b0bb068b0acd09aa09666a0380c3cae98e4c0e9739e732484e874aa088f1ac24",
       "sourceManifestPath": "spec/v1/messaging/source-manifest.json",
       "sourceRoots": [],
       "sourcePaths": [],
-      "sourceDigest": "9fc7e1635ef076db2108747aae4f70167412c35bd87945e51d26c7be41402ef4"
+      "sourceDigest": "ac6f4d929365721a9a12f0aa32a8b2992e600d698a87d6fbbefeac65b0fe7653"
     },
     {
-      "capabilityId": "licoarc.group-collaboration.v1",
+      "capabilityId": "cordinary.group-collaboration.v1",
       "version": 1,
       "definitionStatus": "COMPLETE",
       "semanticIdentity": "a853f9db567d4f4d7204ede9f33b458770632887f6ccd0fc765cf04fbfea61ac",
       "sourceManifestPath": "spec/v1/group/source-manifest.json",
       "sourceRoots": [],
       "sourcePaths": [],
-      "sourceDigest": "1b65d55ecb15d67ff8a06bf6542fc33a92ef6ecb7ab25dea997c3313b79a346b"
+      "sourceDigest": "097587240a513f81a790a9cbdc8814b99965d6ce8c9f94cf735810b2117c0f23"
     },
     {
-      "capabilityId": "licoarc.identity.v1",
+      "capabilityId": "cordinary.identity.v1",
       "version": 1,
       "definitionStatus": "COMPLETE",
       "semanticIdentity": "41e3cd1302565ec7275c2a047f93c38cf2e570e080d103b58dd6a1506a20537b",
       "sourceManifestPath": "spec/v1/identity/source-manifest.json",
       "sourceRoots": [],
       "sourcePaths": [],
-      "sourceDigest": "299d6746a50d7e8f2bf81cb7a5ab183e90ec38d53c2df3f67c8ccd882778240d"
+      "sourceDigest": "93f3e3d73da5b76381e86cf68d490d7950c22baaa07deb70204b6dc02134b1e5"
     },
     {
-      "capabilityId": "licoarc.mailbox-transport.v1",
+      "capabilityId": "cordinary.mailbox-transport.v1",
       "version": 1,
       "definitionStatus": "COMPLETE",
       "semanticIdentity": "9dd855336c8ee3044511f32c61d30f09ea13601638e59114b11058a7f1f09133",
       "sourceManifestPath": "spec/v1/transport/source-manifest.json",
       "sourceRoots": [],
       "sourcePaths": [],
-      "sourceDigest": "b6f61ab6fdeade404580b4bc0f263d52838b090c8050cd45c2de63d36973f87a"
+      "sourceDigest": "cca0fd1a987f78552c89021828f7de384a5ea218c3cce106ae70d7db34f6f084"
     },
     {
-      "capabilityId": "licoarc.pairwise-protection.v1",
+      "capabilityId": "cordinary.pairwise-protection.v1",
       "version": 1,
       "definitionStatus": "COMPLETE",
-      "semanticIdentity": "4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17",
+      "semanticIdentity": "8d3dbf7e913fc51e24864a7c527fa524e588a5a14180a23ed7a930d295c3134a",
       "sourceManifestPath": "spec/v1/protection/source-manifest.json",
       "sourceRoots": [],
       "sourcePaths": [],
-      "sourceDigest": "c13b6e80dc63d7c2844dabf003856a8b91ebd1ce341ddd0343bba989b775a936"
+      "sourceDigest": "7da5f5accc91c3c2dee50a16f3fd4dcf506a43b19321fc89878652f391b48a63"
     },
     {
-      "capabilityId": "licoarc.protocol-foundation.v1",
+      "capabilityId": "cordinary.protocol-foundation.v1",
       "version": 1,
       "definitionStatus": "COMPLETE",
       "semanticIdentity": "b1348b600b9f8baae49c9fbe5b5ba66e7540db03dfa957e7545f482c07f2a741",
       "sourceManifestPath": "spec/v1/foundation/source-manifest.json",
       "sourceRoots": [],
       "sourcePaths": [],
-      "sourceDigest": "a3863797f71e3827ee4bd2670c042223454ec2fa646d532296a739fcd57d9a73"
+      "sourceDigest": "53b846f1323bf7c6ddf31f12a9b41531558834ac5a57cc56a606f0fdc7138e07"
     },
     {
-      "capabilityId": "licoarc.reliable-exchange.v1",
+      "capabilityId": "cordinary.reliable-exchange.v1",
       "version": 1,
       "definitionStatus": "COMPLETE",
       "semanticIdentity": "77dea4067691dc394a282af29dae2128926854dfa978a6dd83add9ff02ebea26",
       "sourceManifestPath": "spec/v1/reliable/source-manifest.json",
       "sourceRoots": [],
       "sourcePaths": [],
-      "sourceDigest": "82fdb131cf0a4aae61d6df1efa60b6865af2c432835b5d43d01adcbc8b1725ac"
+      "sourceDigest": "86c59b1c0e353414acc20e11ed578c8cd8f131a24fbdc9aaf101bb3af05047d1"
     }
   ],
   "protectionProfileIds": [
-    "4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17"
+    "8d3dbf7e913fc51e24864a7c527fa524e588a5a14180a23ed7a930d295c3134a"
   ],
   "stableClaimIds": [
     "SEC-001",
