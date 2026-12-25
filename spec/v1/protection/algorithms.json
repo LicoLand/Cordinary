@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/protection/algorithms.json",
-  "registryVersion": "licoarc.pairwise-protection-algorithms.v1",
+  "$id": "https://cordinary.org/spec/v1/protection/algorithms.json",
+  "registryVersion": "cordinary.pairwise-protection-algorithms.v1",
   "profileLocator": "stable-core",
   "composition": "indivisible-no-component-negotiation",
   "primitives": [

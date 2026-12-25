@@ -37,8 +37,8 @@ export function assertClosedJsonSchema(schema, path = "$", allowPartialObject = 
     }
   }
   if (schema.$ref !== undefined && (typeof schema.$ref !== "string" ||
-      (!schema.$ref.startsWith("#") && !schema.$ref.startsWith("https://licoarc.com/")))) {
-    throw new SchemaError(`schema reference must be local or a LicoArc schema identifier at ${path}`);
+      (!schema.$ref.startsWith("#") && !schema.$ref.startsWith("https://cordinary.org/")))) {
+    throw new SchemaError(`schema reference must be local or a Cordinary schema identifier at ${path}`);
   }
   if (schema.$defs !== undefined) {
     if (!isPlainObject(schema.$defs)) throw new SchemaError(`schema definitions must be an object at ${path}`);
@@ -263,7 +263,7 @@ function matchesFormat(value, format) {
   if (format === "uri" || format === "uri-reference") {
     try {
       if (format === "uri-reference" && !/^[\u0000-\u007f]*$/u.test(value)) return false;
-      const parsed = new URL(value, format === "uri-reference" ? "https://licoarc.invalid/" : undefined);
+      const parsed = new URL(value, format === "uri-reference" ? "https://cordinary.invalid/" : undefined);
       return format === "uri-reference" || Boolean(parsed.protocol);
     } catch { return false; }
   }

@@ -1,6 +1,6 @@
 # Cordinary Mailbox Transport v1
 
-Capability: `licoarc.mailbox-transport.v1` (lifecycle: Candidate).
+Capability: `cordinary.mailbox-transport.v1` (lifecycle: Candidate).
 
 The Mailbox Transport moves opaque protected packets between Endpoints
 through a Store-and-forward Station over one persistent authenticated
@@ -16,7 +16,7 @@ transport registry's `carrier` section; HTTP/1.1 Upgrade per RFC 6455.
 
 The upgrade request carries:
 
-- `Sec-WebSocket-Protocol: licoarc.mailbox.v1` — the Station must echo it;
+- `Sec-WebSocket-Protocol: cordinary.mailbox.v1` — the Station must echo it;
 - `Authorization: Bearer <station admission credential>` — the credential
   format is Station-defined and opaque to Cordinary.
 
@@ -37,7 +37,7 @@ Client → Station:
 
 | Frame | Map | Semantics |
 | --- | --- | --- |
-| HELLO | `{0:1, 1:bstr32 deviceKey, 2:bstr64 signature}` | First frame after upgrade; signature = Ed25519(deviceKey, `"licoarc-mailbox-hello-v1" ‖ nonce`) |
+| HELLO | `{0:1, 1:bstr32 deviceKey, 2:bstr64 signature}` | First frame after upgrade; signature = Ed25519(deviceKey, `"cordinary-mailbox-hello-v1" ‖ nonce`) |
 | SEND | `{0:2, 1:uint requestId, 2:bstr32 handle, 3:bstr packet}` | Store one protected packet toward a mailbox |
 | ACK | `{0:3, 1:uint sequence}` | Delete one delivered packet |
 

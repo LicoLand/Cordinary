@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/protocol-lines.json",
-  "registryVersion": "licoarc.protocol-lines.v1",
+  "$id": "https://cordinary.org/spec/protocol-lines.json",
+  "registryVersion": "cordinary.protocol-lines.v1",
   "definitionStates": [
     "DRAFT",
     "PARTIAL",
@@ -12,35 +12,35 @@
   ],
   "lines": [
     {
-      "wireId": "licoarc.protocol-line.v1",
+      "wireId": "cordinary.protocol-line.v1",
       "generation": 1,
-      "protocolLineId": "e41920808f7167bd22e433ebe670257a42ced0d0bc4e4fdc16be63a2346ebf18",
+      "protocolLineId": "5151328f0f13d400ff6074568f69a2d20135d230e9ebb4e41445a75617fdca76",
       "lifecycle": "Candidate",
       "definitionStatus": "COMPLETE",
       "sessionEligible": true,
       "publicationEligible": false,
       "mandatoryCapabilities": [
-        "licoarc.federation-governance.v1",
-        "licoarc.generic-messaging.v1",
-        "licoarc.group-collaboration.v1",
-        "licoarc.identity.v1",
-        "licoarc.mailbox-transport.v1",
-        "licoarc.pairwise-protection.v1",
-        "licoarc.protocol-foundation.v1",
-        "licoarc.reliable-exchange.v1"
+        "cordinary.federation-governance.v1",
+        "cordinary.generic-messaging.v1",
+        "cordinary.group-collaboration.v1",
+        "cordinary.identity.v1",
+        "cordinary.mailbox-transport.v1",
+        "cordinary.pairwise-protection.v1",
+        "cordinary.protocol-foundation.v1",
+        "cordinary.reliable-exchange.v1"
       ],
       "definedCapabilities": [
-        "licoarc.federation-governance.v1",
-        "licoarc.generic-messaging.v1",
-        "licoarc.group-collaboration.v1",
-        "licoarc.identity.v1",
-        "licoarc.mailbox-transport.v1",
-        "licoarc.pairwise-protection.v1",
-        "licoarc.protocol-foundation.v1",
-        "licoarc.reliable-exchange.v1"
+        "cordinary.federation-governance.v1",
+        "cordinary.generic-messaging.v1",
+        "cordinary.group-collaboration.v1",
+        "cordinary.identity.v1",
+        "cordinary.mailbox-transport.v1",
+        "cordinary.pairwise-protection.v1",
+        "cordinary.protocol-foundation.v1",
+        "cordinary.reliable-exchange.v1"
       ],
       "protectionProfileIds": [
-        "4b7d575f397862f9031e44b716921e86c410b5facf379bde21955922b0d58a17"
+        "8d3dbf7e913fc51e24864a7c527fa524e588a5a14180a23ed7a930d295c3134a"
       ],
       "stableClaimIds": [
         "SEC-001",

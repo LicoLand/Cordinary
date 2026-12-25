@@ -22,7 +22,7 @@ export const CONFORMANCE_SCHEMA_PATHS = Object.freeze({
 });
 
 const DEFAULT_REPOSITORY_ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
-const DEFAULT_SEED = "LICOARC/CONFORMANCE-ORDER/V1";
+const DEFAULT_SEED = "CORDINARY/CONFORMANCE-ORDER/V1";
 const JSON_LIMITS = Object.freeze({
   maxBytes: 4_194_304,
   maxDepth: 32,
@@ -235,7 +235,7 @@ async function discoverManifestPaths(root) {
     const manifestPath = `${directory}/manifest.json`;
     if (!files.includes(manifestPath)) throw new ConformanceEngineError("corpus-manifest-missing");
     const document = await readRestrictedJson(root, manifestPath);
-    if (document?.$schema !== "https://licoarc.com/spec/schemas/conformance-corpus-manifest.schema.json") {
+    if (document?.$schema !== "https://cordinary.org/spec/schemas/conformance-corpus-manifest.schema.json") {
       throw new ConformanceEngineError("corpus-manifest-schema-mismatch");
     }
     manifests.push(manifestPath);
@@ -292,11 +292,11 @@ async function readSourceValue(root, relativePath, cache) {
 }
 
 function assertCaseShape(case_) {
-  if (!isPlainObject(case_) || case_.$schema !== "https://licoarc.com/spec/schemas/conformance-case.schema.json" ||
-      case_.caseVersion !== "licoarc.conformance-case.v1" || typeof case_.id !== "string" ||
+  if (!isPlainObject(case_) || case_.$schema !== "https://cordinary.org/spec/schemas/conformance-case.schema.json" ||
+      case_.caseVersion !== "cordinary.conformance-case.v1" || typeof case_.id !== "string" ||
       !/^[a-z0-9][a-z0-9.-]{0,191}$/u.test(case_.id) || !isPlainObject(case_.target) ||
       Object.keys(case_.target).length !== 1 || typeof case_.target.operationId !== "string" ||
-      !/^licoarc[.][a-z0-9-]+(?:[.][a-z0-9-]+)*[.]v[1-9][0-9]*$/u.test(case_.target.operationId) ||
+      !/^cordinary[.][a-z0-9-]+(?:[.][a-z0-9-]+)*[.]v[1-9][0-9]*$/u.test(case_.target.operationId) ||
       !isPlainObject(case_.context) || !("input" in case_) || !isPlainObject(case_.expected) ||
       !arraysEqual(Object.keys(case_).sort(), ["$schema", "caseVersion", "context", "expected", "id", "input", "target"])) {
     throw new ConformanceEngineError("invalid-case-envelope");

@@ -4,7 +4,7 @@ This document is the normative projection of the machine-readable federation
 governance contract. The current lifecycle is **Candidate**. It is reviewable
 and conformance-testable, but it is not a Published Protocol Line and it does
 not authorize publication, deployment, hosted operation, or an Endpoint trust
-decision. `licoarc.federation-governance.v1` is the stable capability and wire
+decision. `cordinary.federation-governance.v1` is the stable capability and wire
 locator, while compatibility certification carries the exact enclosing line's
 lowercase 64-hex `DIGEST256` content identity. Federation Governance is a
 complete mandatory capability in the `COMPLETE`, session-eligible Candidate
@@ -71,7 +71,7 @@ abuse policy in one digest. A role authorization carries the same digest and
 each signature uses exactly:
 
 ```text
-licoarc.federation-governance.v1|<role>|<bundleDigest>
+cordinary.federation-governance.v1|<role>|<bundleDigest>
 ```
 
 The signature value is opaque cryptographic evidence to be checked by the

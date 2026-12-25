@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/protection/handshake.schema.json",
+  "$id": "https://cordinary.org/spec/v1/protection/handshake.schema.json",
   "title": "Decoded Core v1 initiator first packet",
   "$defs": {
     "digest": {
@@ -25,7 +25,7 @@
     },
     "clientConfirmCiphertext": {
       "type": "string",
-      "pattern": "^[0-9a-f]{72}$"
+      "pattern": "^[0-9a-f]{76}$"
     },
     "tag": {
       "type": "string",

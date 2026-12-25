@@ -1,7 +1,7 @@
 import { validateClosedSchema } from "./schema.mjs";
 
 export const CATALOG_COMMON_SCHEMA_ID =
-  "https://licoarc.com/spec/schemas/catalog-common.schema.json";
+  "https://cordinary.org/spec/schemas/catalog-common.schema.json";
 
 export class CatalogError extends TypeError {
   constructor(message, details = undefined) {

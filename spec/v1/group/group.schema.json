@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/group/group.schema.json",
-  "title": "Lico Arc Protocol v1 protected Group Collaboration profile",
+  "$id": "https://cordinary.org/spec/v1/group/group.schema.json",
+  "title": "Cordinary Protocol v1 protected Group Collaboration profile",
   "oneOf": [
     {
       "$ref": "#/$defs/groupState"

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/protection/record.schema.json",
+  "$id": "https://cordinary.org/spec/v1/protection/record.schema.json",
   "title": "Decoded Core v1 Double Ratchet protected record",
   "type": "object",
   "additionalProperties": false,

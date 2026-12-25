@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/schemas/foundation-representation.schema.json",
-  "registryVersion": "licoarc.foundation-representation.v1",
+  "$id": "https://cordinary.org/spec/v1/schemas/foundation-representation.schema.json",
+  "registryVersion": "cordinary.foundation-representation.v1",
   "lifecycle": "Candidate",
   "scope": "source-representation-boundary",
   "governance": {

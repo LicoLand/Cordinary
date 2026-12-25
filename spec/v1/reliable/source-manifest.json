@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/reliable/source-manifest.json",
-  "manifestVersion": "licoarc.reliable-source-manifest.v1",
-  "contractVersion": "licoarc.reliable-exchange.v1",
+  "$id": "https://cordinary.org/spec/v1/reliable/source-manifest.json",
+  "manifestVersion": "cordinary.reliable-source-manifest.v1",
+  "contractVersion": "cordinary.reliable-exchange.v1",
   "lifecycle": "Candidate",
   "sourceRoots": [
     "conformance/v1/reliable",

@@ -6,7 +6,7 @@ permanent or exclusive architecture for future large groups. The
 normative source closure is [`spec/v1/group/`](../../spec/v1/group/) and its
 positive and negative corpus is [`conformance/v1/group/`](../../conformance/v1/group/).
 The profile is a complete Candidate definition closed by the tracked normative sources
-and definition-level corpus named above. `licoarc.group-collaboration.v1` is
+and definition-level corpus named above. `cordinary.group-collaboration.v1` is
 the stable capability and wire locator; the enclosing Protocol Line is bound
 by a `DIGEST256` content identity selected outside this profile. This is the
 complete mandatory Group capability in the Candidate line composition. The
@@ -43,7 +43,7 @@ maximum aggregate. The payload itself remains bounded by
 The Group state digest is:
 
 ```
-SHA-256("LICOARC-GROUP-STATE\\0" || canonical Group Membership State)
+SHA-256("CORDINARY-GROUP-STATE\\0" || canonical Group Membership State)
 ```
 
 The state tuple is `(groupId, groupEpoch, previousGroupStateDigest,
@@ -98,7 +98,7 @@ are bounded by `MAX_GROUP_PROJECTIONS` (64). Each projection has a stable
 `projectionId`:
 
 ```
-first16(SHA-256("LICOARC-GROUP-PROJECTION\\0" || groupStateDigest ||
+first16(SHA-256("CORDINARY-GROUP-PROJECTION\\0" || groupStateDigest ||
                 messageId || recipientEndpointRef))
 ```
 

@@ -1,7 +1,7 @@
 {
-  "$schema": "https://licoarc.com/spec/schemas/security-adversary-model.schema.json",
-  "$id": "https://licoarc.com/spec/v1/security/adversary-model.json",
-  "registryVersion": "licoarc.adversary-model.v1",
+  "$schema": "https://cordinary.org/spec/schemas/security-adversary-model.schema.json",
+  "$id": "https://cordinary.org/spec/v1/security/adversary-model.json",
+  "registryVersion": "cordinary.adversary-model.v1",
   "lifecycle": "Candidate",
   "models": [
     {

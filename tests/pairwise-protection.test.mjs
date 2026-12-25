@@ -75,7 +75,7 @@ test("final-standard primitive and wire shapes agree exactly across algorithms, 
   assert.equal(bounds.primitiveBytes.ML_DSA_65_SIGNATURE, 3309);
   assert.equal(bounds.primitiveBytes.CHACHA20_POLY1305_TAG, 16);
   assert.equal(bounds.bounds.MAX_PLAINTEXT_BYTES + 64, bounds.bounds.MAX_PROTECTED_PACKET_BYTES);
-  assert.equal(22 + bounds.primitiveBytes.DIGEST256 + bounds.bounds.MAX_RATCHET_HEADER_BYTES,
+  assert.equal(24 + bounds.primitiveBytes.DIGEST256 + bounds.bounds.MAX_RATCHET_HEADER_BYTES,
     bounds.bounds.MAX_RECORD_AAD_BYTES);
   const maximumSessionAccept = encodeDeterministicCbor(new Map([
     [0, new Uint8Array(32)],
@@ -95,6 +95,7 @@ test("final-standard primitive and wire shapes agree exactly across algorithms, 
   assert.equal(prekeySchema.$defs.mlDsa65Signature.pattern, "^[0-9a-f]{6618}$");
   assert.equal(prekeySchema.$defs.mlKem768Ek.pattern, "^[0-9a-f]{2368}$");
   assert.equal(handshakeSchema.$defs.mlKem768Ciphertext.pattern, "^[0-9a-f]{2176}$");
+  assert.equal(handshakeSchema.$defs.clientConfirmCiphertext.pattern, "^[0-9a-f]{76}$");
   assert.equal(acceptSchema.properties.mac.pattern, "^[0-9a-f]{64}$");
   assert.ok(handshakeSchema.required.includes("initiatorUserAuthorityStateDigest"));
   assert.ok(handshakeSchema.required.includes("responderUserAuthorityStateDigest"));
@@ -121,7 +122,7 @@ test("domain separators are fixed distinct ASCII byte strings with one terminal 
 
 test("authority session binding vectors require sibling endpoint and protected authority digests", () => {
   const matching = vectors.cases.filter(({ target }) =>
-    target.operationId === "licoarc.protection.validate-authority-session-binding.v1");
+    target.operationId === "cordinary.protection.validate-authority-session-binding.v1");
   assert.equal(matching.length, 3);
   assert.equal(matching.some(({ id }) => id.endsWith("accept.sibling-endpoint-authority-digests")), true);
   assert.equal(matching.some(({ expected }) =>
@@ -241,7 +242,7 @@ test("ratchet receive publishes state and plaintext only after authentication", 
 
 function oneVector(operation) {
   const matching = vectors.cases.filter(({ target }) =>
-    target.operationId === `licoarc.protection.${operation}.v1`);
+    target.operationId === `cordinary.protection.${operation}.v1`);
   assert.equal(matching.length, 1, `one authority vector for ${operation}`);
   return { ...matching[0], expected: matching[0].expected.result };
 }

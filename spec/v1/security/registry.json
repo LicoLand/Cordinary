@@ -1,14 +1,14 @@
 {
-  "$schema": "https://licoarc.com/spec/schemas/security-registry.schema.json",
-  "$id": "https://licoarc.com/spec/v1/security/registry.json",
-  "registryVersion": "licoarc.security-accounting.v1",
+  "$schema": "https://cordinary.org/spec/schemas/security-registry.schema.json",
+  "$id": "https://cordinary.org/spec/v1/security/registry.json",
+  "registryVersion": "cordinary.security-accounting.v1",
   "lifecycle": "Candidate",
   "definitionStatus": "COMPLETE",
   "claimsPath": "spec/v1/security/claims.json",
   "adversaryModelPath": "spec/v1/security/adversary-model.json",
   "formalBindingsPath": "spec/v1/security/formal-bindings.json",
   "proofEvidencePath": "formal/evidence.json",
-  "proofEvidenceDigest": "64589a9ed234d1327f5d019cf042a3c947497cfc1bd54e51fe5a15ebf383aa41",
+  "proofEvidenceDigest": "e24c00f039fa1a922d171361c28f8f02b9d9a6cf98071566793b60d3e15a06a1",
   "proofDoesNotDefineProtocol": true,
   "downstreamEvidenceDoesNotAdvanceDefinition": true,
   "missingMandatoryBindingPolicy": "line-ineligible"

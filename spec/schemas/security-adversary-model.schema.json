@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/schemas/security-adversary-model.schema.json",
-  "title": "LicoArc security adversary model registry",
+  "$id": "https://cordinary.org/spec/schemas/security-adversary-model.schema.json",
+  "title": "Cordinary security adversary model registry",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -13,13 +13,13 @@
   ],
   "properties": {
     "$schema": {
-      "const": "https://licoarc.com/spec/schemas/security-adversary-model.schema.json"
+      "const": "https://cordinary.org/spec/schemas/security-adversary-model.schema.json"
     },
     "$id": {
-      "const": "https://licoarc.com/spec/v1/security/adversary-model.json"
+      "const": "https://cordinary.org/spec/v1/security/adversary-model.json"
     },
     "registryVersion": {
-      "const": "licoarc.adversary-model.v1"
+      "const": "cordinary.adversary-model.v1"
     },
     "lifecycle": {
       "const": "Candidate"

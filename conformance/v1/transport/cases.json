@@ -1,20 +1,20 @@
 {
-  "$schema": "https://licoarc.com/spec/schemas/conformance-envelope.schema.json",
-  "envelopeVersion": "licoarc.conformance-envelope.v1",
-  "corpusId": "licoarc.transport.conformance.v1",
+  "$schema": "https://cordinary.org/spec/schemas/conformance-envelope.schema.json",
+  "envelopeVersion": "cordinary.conformance-envelope.v1",
+  "corpusId": "cordinary.transport.conformance.v1",
   "cases": [
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "hello-frame",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/transport/registry.json",
-            "sha256": "46073b716600eb47e9a1e1c847ef0c8743c84222b7dcfd836eb10c32239277e6"
+            "sha256": "c97524b49a83e71a26cc925f64e6b9ee1437e1a70c16815015d8ee9668018bb0"
           }
         ],
         "catalogs": [],
@@ -38,17 +38,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "send-frame",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/transport/registry.json",
-            "sha256": "46073b716600eb47e9a1e1c847ef0c8743c84222b7dcfd836eb10c32239277e6"
+            "sha256": "c97524b49a83e71a26cc925f64e6b9ee1437e1a70c16815015d8ee9668018bb0"
           }
         ],
         "catalogs": [],
@@ -73,17 +73,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "ack-frame",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/transport/registry.json",
-            "sha256": "46073b716600eb47e9a1e1c847ef0c8743c84222b7dcfd836eb10c32239277e6"
+            "sha256": "c97524b49a83e71a26cc925f64e6b9ee1437e1a70c16815015d8ee9668018bb0"
           }
         ],
         "catalogs": [],
@@ -106,17 +106,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "challenge-frame",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/transport/registry.json",
-            "sha256": "46073b716600eb47e9a1e1c847ef0c8743c84222b7dcfd836eb10c32239277e6"
+            "sha256": "c97524b49a83e71a26cc925f64e6b9ee1437e1a70c16815015d8ee9668018bb0"
           }
         ],
         "catalogs": [],
@@ -139,17 +139,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "ready-frame",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/transport/registry.json",
-            "sha256": "46073b716600eb47e9a1e1c847ef0c8743c84222b7dcfd836eb10c32239277e6"
+            "sha256": "c97524b49a83e71a26cc925f64e6b9ee1437e1a70c16815015d8ee9668018bb0"
           }
         ],
         "catalogs": [],
@@ -172,17 +172,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "result-frame-accepted",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/transport/registry.json",
-            "sha256": "46073b716600eb47e9a1e1c847ef0c8743c84222b7dcfd836eb10c32239277e6"
+            "sha256": "c97524b49a83e71a26cc925f64e6b9ee1437e1a70c16815015d8ee9668018bb0"
           }
         ],
         "catalogs": [],
@@ -206,17 +206,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "result-frame-transient",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/transport/registry.json",
-            "sha256": "46073b716600eb47e9a1e1c847ef0c8743c84222b7dcfd836eb10c32239277e6"
+            "sha256": "c97524b49a83e71a26cc925f64e6b9ee1437e1a70c16815015d8ee9668018bb0"
           }
         ],
         "catalogs": [],
@@ -242,17 +242,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "deliver-frame",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/transport/registry.json",
-            "sha256": "46073b716600eb47e9a1e1c847ef0c8743c84222b7dcfd836eb10c32239277e6"
+            "sha256": "c97524b49a83e71a26cc925f64e6b9ee1437e1a70c16815015d8ee9668018bb0"
           }
         ],
         "catalogs": [],
@@ -277,17 +277,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "drained-frame",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/transport/registry.json",
-            "sha256": "46073b716600eb47e9a1e1c847ef0c8743c84222b7dcfd836eb10c32239277e6"
+            "sha256": "c97524b49a83e71a26cc925f64e6b9ee1437e1a70c16815015d8ee9668018bb0"
           }
         ],
         "catalogs": [],
@@ -309,17 +309,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "transient-outcome-canonicalization",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/transport/registry.json",
-            "sha256": "46073b716600eb47e9a1e1c847ef0c8743c84222b7dcfd836eb10c32239277e6"
+            "sha256": "c97524b49a83e71a26cc925f64e6b9ee1437e1a70c16815015d8ee9668018bb0"
           }
         ],
         "catalogs": [],

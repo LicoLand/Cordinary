@@ -191,8 +191,8 @@ test("confirmation records are closed, sorted, bounded, and outcome-consistent",
 
 test("new reliable and group conformance operations execute every behavioral case", async () => {
   const corpora = [
-    ["../conformance/v1/reliable/cases.json", "licoarc.reliable.apply-endpoint-confirmation.v1", executeReliableConfirmationCase],
-    ["../conformance/v1/group/cases.json", "licoarc.group.apply-member-confirmation.v1", executeGroupMemberConfirmationCase]
+    ["../conformance/v1/reliable/cases.json", "cordinary.reliable.apply-endpoint-confirmation.v1", executeReliableConfirmationCase],
+    ["../conformance/v1/group/cases.json", "cordinary.group.apply-member-confirmation.v1", executeGroupMemberConfirmationCase]
   ];
   for (const [relativePath, operationId, execute] of corpora) {
     const corpus = JSON.parse(await readFile(new URL(relativePath, import.meta.url)));

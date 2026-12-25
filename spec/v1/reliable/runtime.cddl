@@ -1,4 +1,4 @@
-; Lico Arc Reliable Exchange v1 endpoint-protected runtime grammar.
+; Cordinary Reliable Exchange v1 endpoint-protected runtime grammar.
 ; Every map uses compact unsigned integer labels, deterministic CBOR, shortest
 ; definite lengths, raw byte strings, no tags/floats/indefinite lengths, and
 ; rejects unknown labels and trailing bytes before state transition.

@@ -9,7 +9,7 @@ const readJson = (path) => readFile(resolve(root, path), "utf8").then(JSON.parse
 const [manifest, conformance, artifact, protection] = await Promise.all([
   readJson("spec/v1/manifest.json"),
   readJson("conformance/v1/manifest.json"),
-  readJson("artifacts/v1/licoarc.bundle.json"),
+  readJson("artifacts/v1/cordinary.bundle.json"),
   readJson("spec/v1/protection/registry.json")
 ]);
 
@@ -19,8 +19,8 @@ test("Candidate artifact binds the exact lifecycle-generic definition and source
     "generation", "lifecycle", "publicationEligible", "sessionEligible",
     "sources", "wireId"
   ]);
-  assert.equal(artifact.artifactVersion, "licoarc.bundle.v1");
-  assert.equal(artifact.wireId, "licoarc.protocol-line.v1");
+  assert.equal(artifact.artifactVersion, "cordinary.bundle.v1");
+  assert.equal(artifact.wireId, "cordinary.protocol-line.v1");
   assert.ok(["PARTIAL", "COMPLETE"].includes(artifact.definitionStatus));
   assert.equal(artifact.publicationEligible, false);
   assert.equal(manifest.definitionStatus, artifact.definitionStatus);

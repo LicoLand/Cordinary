@@ -191,7 +191,7 @@ test("Group field inventory is closed and the Candidate Group schema is admitted
   );
   assert.match(status, /The eight capabilities are[\s\S]*Group Collaboration/);
   assert.equal(groupRegistry.lifecycle, "Candidate");
-  assert.equal(groupRegistry.capabilityId, "licoarc.group-collaboration.v1");
+  assert.equal(groupRegistry.capabilityId, "cordinary.group-collaboration.v1");
   assert.equal(groupBounds.bounds.MAX_GROUP_EPOCH, Number.MAX_SAFE_INTEGER);
   assert.equal(groupRegistry.stateIdentity.genesisEpoch, 0);
   assert.equal(groupRegistry.stateIdentity.successorRule,

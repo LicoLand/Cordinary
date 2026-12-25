@@ -183,7 +183,7 @@ test("formal binding validation remains source-authoritative and lifecycle-gener
 });
 
 test("generic conformance execution ignores reporting IDs and expected values until comparison", async () => {
-  assert.ok(CONFORMANCE_OPERATION_IDS.includes("licoarc.foundation.encode-deterministic-cbor.v1"));
+  assert.ok(CONFORMANCE_OPERATION_IDS.includes("cordinary.foundation.encode-deterministic-cbor.v1"));
   const cases = [
     publicCase({ id: "generic.case-a", value: [1, 2], expectedHex: "820102" }),
     publicCase({ id: "generic.case-b", value: [3], expectedHex: "8103" })
@@ -233,7 +233,7 @@ function completeAdmissionFixture() {
     stableNonClaimIds: ["NONCLAIM-A"]
   };
   const profileId = computeProtectionProfileId(profileIdentityInput);
-  const mandatoryCapabilities = ["capability.alpha", "licoarc.pairwise-protection.v1"];
+  const mandatoryCapabilities = ["capability.alpha", "cordinary.pairwise-protection.v1"];
   const capabilityIdentities = ["1".repeat(64), "2".repeat(64)];
   const lineIdentityInput = {
     sessionRules: {
@@ -272,7 +272,7 @@ function completeAdmissionFixture() {
     definitionStatus: "COMPLETE",
     complete: true,
     sourceDigest: String(index + 5).repeat(64),
-    protectionProfileIds: capabilityId === "licoarc.pairwise-protection.v1" ? [profileId] : []
+    protectionProfileIds: capabilityId === "cordinary.pairwise-protection.v1" ? [profileId] : []
   }));
   return {
     line,
@@ -322,10 +322,10 @@ function completeAdmissionFixture() {
 
 function publicCase({ id, value, expectedHex }) {
   return {
-    $schema: "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-    caseVersion: "licoarc.conformance-case.v1",
+    $schema: "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+    caseVersion: "cordinary.conformance-case.v1",
     id,
-    target: { operationId: "licoarc.foundation.encode-deterministic-cbor.v1" },
+    target: { operationId: "cordinary.foundation.encode-deterministic-cbor.v1" },
     context: {
       sourceBindings: [{
         sourcePath: "spec/v1/foundation/bounds.json",

@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-  "title": "LicoArc authority-owned conformance case",
+  "$id": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+  "title": "Cordinary authority-owned conformance case",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -15,10 +15,10 @@
   ],
   "properties": {
     "$schema": {
-      "const": "https://licoarc.com/spec/schemas/conformance-case.schema.json"
+      "const": "https://cordinary.org/spec/schemas/conformance-case.schema.json"
     },
     "caseVersion": {
-      "const": "licoarc.conformance-case.v1"
+      "const": "cordinary.conformance-case.v1"
     },
     "id": {
       "type": "string",
@@ -34,7 +34,7 @@
       "properties": {
         "operationId": {
           "type": "string",
-          "pattern": "^licoarc[.][a-z0-9-]+(?:[.][a-z0-9-]+)*[.]v[1-9][0-9]*$",
+          "pattern": "^cordinary[.][a-z0-9-]+(?:[.][a-z0-9-]+)*[.]v[1-9][0-9]*$",
           "maxLength": 192
         }
       }

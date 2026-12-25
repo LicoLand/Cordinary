@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/identity/labels.json",
-  "registryVersion": "licoarc.identity-labels.v1",
+  "$id": "https://cordinary.org/spec/v1/identity/labels.json",
+  "registryVersion": "cordinary.identity-labels.v1",
   "lifecycle": "Candidate",
   "keyEncoding": "compact-unsigned-integer",
   "unknownLabelPolicy": "reject-record",

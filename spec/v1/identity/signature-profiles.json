@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/identity/signature-profiles.json",
-  "registryVersion": "licoarc.identity-signature-profiles.v1",
+  "$id": "https://cordinary.org/spec/v1/identity/signature-profiles.json",
+  "registryVersion": "cordinary.identity-signature-profiles.v1",
   "lifecycle": "Candidate",
   "profileIdConstruction": {
     "digest": "SHA-256",

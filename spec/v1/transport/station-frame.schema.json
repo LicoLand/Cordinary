@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/transport/station-frame.schema.json",
+  "$id": "https://cordinary.org/spec/v1/transport/station-frame.schema.json",
   "title": "Mailbox Transport Station Frame",
   "description": "Deterministic-CBOR closed maps sent Station-to-client. Label 0 is the frame type. Unknown, duplicate, or unordered labels, wrong sizes, and trailing bytes reject the frame.",
   "oneOf": [
