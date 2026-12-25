@@ -1,10 +1,10 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/group/registry.json",
-  "registryVersion": "licoarc.group-collaboration.v1",
-  "wireId": "licoarc.group-collaboration.v1",
+  "$id": "https://cordinary.org/spec/v1/group/registry.json",
+  "registryVersion": "cordinary.group-collaboration.v1",
+  "wireId": "cordinary.group-collaboration.v1",
   "protocolLineIdType": "DIGEST256-line-content-identity",
-  "capabilityId": "licoarc.group-collaboration.v1",
+  "capabilityId": "cordinary.group-collaboration.v1",
   "lifecycle": "Candidate",
   "normativeLanguage": "en",
   "scope": "protected-bounded-group-state-message-and-per-member-projection",
@@ -48,7 +48,7 @@
     "inheritance": "forbidden"
   },
   "stateIdentity": {
-    "digest": "SHA-256(domain=LICOARC-GROUP-STATE\\0, canonical-state)",
+    "digest": "SHA-256(domain=CORDINARY-GROUP-STATE\\0, canonical-state)",
     "tuple": [
       "groupId",
       "groupEpoch",
@@ -84,7 +84,7 @@
   "projectionPolicy": {
     "recipients": "canonical-sorted-members-excluding-sender",
     "maxRecipients": "MAX_GROUP_PROJECTIONS",
-    "projectionId": "first-16-bytes-SHA-256(domain=LICOARC-GROUP-PROJECTION\\0, stateDigest, messageId, recipient)",
+    "projectionId": "first-16-bytes-SHA-256(domain=CORDINARY-GROUP-PROJECTION\\0, stateDigest, messageId, recipient)",
     "retry": "per-member-at-least-once-with-stable-projection-id",
     "stationReceipt": "never-endpoint-confirmation"
   },

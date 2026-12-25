@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/messaging/labels.json",
-  "registryVersion": "licoarc.messaging-labels.v1",
+  "$id": "https://cordinary.org/spec/v1/messaging/labels.json",
+  "registryVersion": "cordinary.messaging-labels.v1",
   "lifecycle": "Candidate",
   "scope": "generic-message-and-attachment-runtime-labels",
   "wireEncoding": "deterministic-cbor-unsigned-integer-labels",

@@ -1,4 +1,4 @@
-; Lico Arc Protocol Identity v1 deterministic-CBOR runtime grammar.
+; Cordinary Protocol Identity v1 deterministic-CBOR runtime grammar.
 ; Every map key and enum is the exact unsigned value in labels.json. Textual
 ; governance names are not wire values. Definite lengths and canonical CBOR
 ; ordering are mandatory; unknown or duplicate labels fail closed.

@@ -26,7 +26,7 @@ not definition inputs.
 
 ## Composition
 
-`licoarc.protocol-line.v1` is a `Candidate`/`COMPLETE` composition with
+`cordinary.protocol-line.v1` is a `Candidate`/`COMPLETE` composition with
 `sessionEligible: true` and `publicationEligible: false`. V1 / Generation 1 has a
 fixed content identity and contains exactly eight mandatory capabilities:
 

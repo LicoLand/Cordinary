@@ -19,7 +19,7 @@ placement, visibility, and trust boundary apply?
 
 ## Role in communication
 
-Ed25519 signature over "licoarc-mailbox-hello-v1" ‖ nonce; the first valid HELLO binds the device key, later HELLOs must match.
+Ed25519 signature over "cordinary-mailbox-hello-v1" ‖ nonce; the first valid HELLO binds the device key, later HELLOs must match.
 
 ## Contribution to the Protocol Line goal
 

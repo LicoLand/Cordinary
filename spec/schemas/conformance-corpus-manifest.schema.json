@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/schemas/conformance-corpus-manifest.schema.json",
-  "title": "LicoArc closed conformance corpus manifest",
+  "$id": "https://cordinary.org/spec/schemas/conformance-corpus-manifest.schema.json",
+  "title": "Cordinary closed conformance corpus manifest",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -14,14 +14,14 @@
   ],
   "properties": {
     "$schema": {
-      "const": "https://licoarc.com/spec/schemas/conformance-corpus-manifest.schema.json"
+      "const": "https://cordinary.org/spec/schemas/conformance-corpus-manifest.schema.json"
     },
     "manifestVersion": {
-      "const": "licoarc.conformance-corpus-manifest.v1"
+      "const": "cordinary.conformance-corpus-manifest.v1"
     },
     "corpusId": {
       "type": "string",
-      "pattern": "^licoarc[.][a-z0-9-]+(?:[.][a-z0-9-]+)*[.]v[1-9][0-9]*$",
+      "pattern": "^cordinary[.][a-z0-9-]+(?:[.][a-z0-9-]+)*[.]v[1-9][0-9]*$",
       "maxLength": 192
     },
     "caseCount": {
@@ -36,7 +36,7 @@
       "uniqueItems": true,
       "items": {
         "type": "string",
-        "pattern": "^licoarc[.][a-z0-9-]+(?:[.][a-z0-9-]+)*[.]v[1-9][0-9]*$",
+        "pattern": "^cordinary[.][a-z0-9-]+(?:[.][a-z0-9-]+)*[.]v[1-9][0-9]*$",
         "maxLength": 192
       }
     },

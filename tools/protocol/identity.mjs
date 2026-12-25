@@ -2,8 +2,8 @@ import { createHash } from "node:crypto";
 import { canonicalizeRestrictedJsonBytes } from "./canonical-json.mjs";
 import { encodeDeterministicCbor } from "./deterministic-cbor.mjs";
 
-export const PROFILE_IDENTITY_DOMAIN = "LICOARC/PROFILE-CONTENT-IDENTITY/V1\0";
-export const PROTOCOL_LINE_IDENTITY_DOMAIN = "LICOARC/PROTOCOL-LINE-CONTENT-IDENTITY/V1\0";
+export const PROFILE_IDENTITY_DOMAIN = "CORDINARY/PROFILE-CONTENT-IDENTITY/V1\0";
+export const PROTOCOL_LINE_IDENTITY_DOMAIN = "CORDINARY/PROTOCOL-LINE-CONTENT-IDENTITY/V1\0";
 
 export class SemanticIdentityError extends TypeError {
   constructor(code, message = code) {

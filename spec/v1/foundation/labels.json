@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/schemas/foundation-labels.schema.json",
-  "registryVersion": "licoarc.foundation-labels.v1",
+  "$id": "https://cordinary.org/spec/v1/schemas/foundation-labels.schema.json",
+  "registryVersion": "cordinary.foundation-labels.v1",
   "lifecycle": "Candidate",
   "scope": "foundation-runtime-record-only",
   "keyEncoding": "compact-unsigned-integer",

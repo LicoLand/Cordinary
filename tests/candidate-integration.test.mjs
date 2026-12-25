@@ -14,9 +14,9 @@ test("artifact generation is byte-identical across independent runs and check mo
   const fixture = await createFixture();
   try {
     await runGenerator(fixture);
-    const first = await readFile(path.join(fixture, "artifacts/v1/licoarc.bundle.json"));
+    const first = await readFile(path.join(fixture, "artifacts/v1/cordinary.bundle.json"));
     await runGenerator(fixture);
-    assert.deepEqual(await readFile(path.join(fixture, "artifacts/v1/licoarc.bundle.json")), first);
+    assert.deepEqual(await readFile(path.join(fixture, "artifacts/v1/cordinary.bundle.json")), first);
     await runGenerator(fixture, ["--check"]);
   } finally { await rm(fixture, { recursive: true, force: true }); }
 });
@@ -29,7 +29,7 @@ test("generator rejects cross-authority admission mismatches, fallback, and sour
     async (fixture) => mutateJson(fixture, "spec/v1/manifest.json", (value) => {
       value.sessionEligible = !value.sessionEligible;
     }),
-    async (fixture) => mutateJson(fixture, "spec/v1/manifest.json", (value) => { value.wireId = "licoarc.mixed-line.v1"; }),
+    async (fixture) => mutateJson(fixture, "spec/v1/manifest.json", (value) => { value.wireId = "cordinary.mixed-line.v1"; }),
     async (fixture) => mutateJson(fixture, "spec/v1/manifest.json", (value) => { value.translationPolicy = "fallback"; }),
     async (fixture) => mutateJson(fixture, "spec/v1/manifest.json", (value) => {
       value.missingMandatoryCapabilities = value.missingMandatoryCapabilities.length === 0
@@ -83,7 +83,7 @@ test("generator rejects ambiguous JSON and non-canonical CDDL source bytes", asy
 });
 
 async function createFixture() {
-  const fixture = await mkdtemp(path.join(tmpdir(), "licoarc-candidate-"));
+  const fixture = await mkdtemp(path.join(tmpdir(), "cordinary-candidate-"));
   for (const directory of ["spec", "conformance", "artifacts", "tools", "formal"]) {
     await cp(path.join(repositoryRoot, directory), path.join(fixture, directory), { recursive: true });
   }

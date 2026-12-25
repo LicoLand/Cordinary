@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/schemas/source-manifest.schema.json",
-  "manifestVersion": "licoarc.foundation-source-manifest.v1",
-  "artifactVersion": "licoarc.foundation-bundle.v1",
+  "$id": "https://cordinary.org/spec/v1/schemas/source-manifest.schema.json",
+  "manifestVersion": "cordinary.foundation-source-manifest.v1",
+  "artifactVersion": "cordinary.foundation-bundle.v1",
   "lifecycle": "Candidate",
   "representation": "jcs-governance-plus-deterministic-cbor-runtime",
   "digestAlgorithm": "sha256",

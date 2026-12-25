@@ -1,4 +1,4 @@
-theory LicoArc_Core_V1
+theory Cordinary_Core_V1
 begin
 
 builtins: hashing, symmetric-encryption, signing

@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-  "registryVersion": "licoarc.generic-messaging.v1",
-  "capabilityId": "licoarc.generic-messaging.v1",
+  "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+  "registryVersion": "cordinary.generic-messaging.v1",
+  "capabilityId": "cordinary.generic-messaging.v1",
   "lifecycle": "Candidate",
   "normativeLanguage": "en",
   "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -64,7 +64,7 @@
     "semanticMutation": "forbidden",
     "newSemantics": "new-permanent-value",
     "ordinaryAuthority": "application-dispatch-only",
-    "reservedAuthority": "licoarc-control-grammar-only",
+    "reservedAuthority": "cordinary-control-grammar-only",
     "cryptographicNegotiation": "forbidden",
     "applicationCapabilityPlacement": "protected-application-payload"
   },

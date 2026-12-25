@@ -1,20 +1,20 @@
 {
-  "$schema": "https://licoarc.com/spec/schemas/conformance-envelope.schema.json",
-  "envelopeVersion": "licoarc.conformance-envelope.v1",
-  "corpusId": "licoarc.messaging.conformance.v1",
+  "$schema": "https://cordinary.org/spec/schemas/conformance-envelope.schema.json",
+  "envelopeVersion": "cordinary.conformance-envelope.v1",
+  "corpusId": "cordinary.messaging.conformance.v1",
   "cases": [
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "attachment-byte-length-over-bound",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -23,9 +23,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -87,7 +87,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -164,17 +164,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "attachment-chunk-conflict",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -183,9 +183,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -247,7 +247,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -324,17 +324,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "attachment-chunk-index-overflow",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -343,9 +343,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -407,7 +407,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -484,17 +484,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "attachment-chunk-wrong-length",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -503,9 +503,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -567,7 +567,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -644,17 +644,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "message-attachment-chunk",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -663,9 +663,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -727,7 +727,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -812,17 +812,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "message-attachment-descriptor-boundary",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -831,9 +831,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -895,7 +895,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -985,17 +985,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "message-attachment-final-conflict",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -1004,9 +1004,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -1068,7 +1068,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -1145,17 +1145,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "message-cancel-correlated",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -1164,9 +1164,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -1228,7 +1228,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -1311,17 +1311,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "message-error-correlated",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -1330,9 +1330,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -1394,7 +1394,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -1477,17 +1477,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "message-event-empty-payload",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -1496,9 +1496,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -1560,7 +1560,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -1642,17 +1642,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "message-missing-correlation",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -1661,9 +1661,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -1725,7 +1725,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -1802,17 +1802,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "message-payload-over-bound",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -1821,9 +1821,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -1885,7 +1885,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -1962,17 +1962,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "message-request-opaque-binary",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -1981,9 +1981,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -2045,7 +2045,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -2127,17 +2127,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "message-reserved-content-type",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -2146,9 +2146,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -2210,7 +2210,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -2287,17 +2287,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "message-reserved-extension",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -2306,9 +2306,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -2370,7 +2370,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -2447,17 +2447,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "message-response-correlated",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -2466,9 +2466,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -2530,7 +2530,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -2613,17 +2613,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "message-stream-final",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -2632,9 +2632,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -2696,7 +2696,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -2781,17 +2781,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "message-unknown-core-label",
       "target": {
-        "operationId": "licoarc.foundation.decode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.decode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -2800,9 +2800,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -2864,7 +2864,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -2947,17 +2947,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "message-unknown-critical",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -2966,9 +2966,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -3030,7 +3030,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -3107,17 +3107,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "message-unknown-kind",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -3126,9 +3126,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -3190,7 +3190,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -3267,17 +3267,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "receive-state-adjacent-range",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -3286,9 +3286,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -3350,7 +3350,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -3427,17 +3427,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "receive-state-complete",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -3446,9 +3446,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -3510,7 +3510,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -3593,17 +3593,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "receive-state-control-over-budget",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -3612,9 +3612,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -3676,7 +3676,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -3753,17 +3753,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "receive-state-covered-over-bound",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -3772,9 +3772,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -3836,7 +3836,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -3913,17 +3913,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "receive-state-empty-before-complete",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -3932,9 +3932,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -3996,7 +3996,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -4073,17 +4073,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "receive-state-ranges",
       "target": {
-        "operationId": "licoarc.foundation.encode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.encode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -4092,9 +4092,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -4156,7 +4156,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -4248,17 +4248,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "receive-state-reset",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -4267,9 +4267,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -4331,7 +4331,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -4408,17 +4408,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "receive-state-stale",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -4427,9 +4427,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -4491,7 +4491,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -4568,17 +4568,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "receive-state-terminal-reopen",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -4587,9 +4587,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -4651,7 +4651,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -4728,17 +4728,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "receive-state-unsorted-range",
       "target": {
-        "operationId": "licoarc.foundation.canonicalize-governance-json.v1"
+        "operationId": "cordinary.foundation.canonicalize-governance-json.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -4747,9 +4747,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -4811,7 +4811,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -4888,17 +4888,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "messaging.wire-noncanonical-integer",
       "target": {
-        "operationId": "licoarc.foundation.decode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.decode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -4907,9 +4907,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -4971,7 +4971,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },
@@ -5050,17 +5050,17 @@
       }
     },
     {
-      "$schema": "https://licoarc.com/spec/schemas/conformance-case.schema.json",
-      "caseVersion": "licoarc.conformance-case.v1",
+      "$schema": "https://cordinary.org/spec/schemas/conformance-case.schema.json",
+      "caseVersion": "cordinary.conformance-case.v1",
       "id": "messaging.wire-trailing-byte",
       "target": {
-        "operationId": "licoarc.foundation.decode-deterministic-cbor.v1"
+        "operationId": "cordinary.foundation.decode-deterministic-cbor.v1"
       },
       "context": {
         "sourceBindings": [
           {
             "sourcePath": "spec/v1/messaging/registry.json",
-            "sha256": "77fc21133ebf29f97f343abe0dd0e7d4f8235e75e3f03ea66eeee4498bd0c30a"
+            "sha256": "f2f1627793622478da8a95b2482d8ca93dd7f84bb3b4b27c41a3b56c5e6ed30d"
           }
         ],
         "catalogs": [
@@ -5069,9 +5069,9 @@
             "sourcePath": "spec/v1/messaging/registry.json",
             "value": {
               "$schema": "https://json-schema.org/draft/2020-12/schema",
-              "$id": "https://licoarc.com/spec/v1/messaging/registry.json",
-              "registryVersion": "licoarc.generic-messaging.v1",
-              "capabilityId": "licoarc.generic-messaging.v1",
+              "$id": "https://cordinary.org/spec/v1/messaging/registry.json",
+              "registryVersion": "cordinary.generic-messaging.v1",
+              "capabilityId": "cordinary.generic-messaging.v1",
               "lifecycle": "Candidate",
               "normativeLanguage": "en",
               "scope": "endpoint-protected-generic-message-and-resumable-attachment",
@@ -5133,7 +5133,7 @@
                 "semanticMutation": "forbidden",
                 "newSemantics": "new-permanent-value",
                 "ordinaryAuthority": "application-dispatch-only",
-                "reservedAuthority": "licoarc-control-grammar-only",
+                "reservedAuthority": "cordinary-control-grammar-only",
                 "cryptographicNegotiation": "forbidden",
                 "applicationCapabilityPlacement": "protected-application-payload"
               },

@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/reliable/registry.json",
-  "registryVersion": "licoarc.reliable-exchange.v1",
-  "wireId": "licoarc.reliable.v1",
+  "$id": "https://cordinary.org/spec/v1/reliable/registry.json",
+  "registryVersion": "cordinary.reliable-exchange.v1",
+  "wireId": "cordinary.reliable.v1",
   "lifecycle": "Candidate",
   "scope": "endpoint-protected-at-least-once-exchange-v1",
   "sourcePaths": {

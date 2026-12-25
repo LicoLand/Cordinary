@@ -45,7 +45,7 @@ test("Core protection decisions bind the exact semantic construction before fina
   assert.equal(profile.semanticSourceStatus, "COMPLETE");
 
   const activeLine = lineCatalog.lines.find(({ wireId, generation }) =>
-    wireId === "licoarc.protocol-line.v1" && generation === 1);
+    wireId === "cordinary.protocol-line.v1" && generation === 1);
   const expectedDefinition = activeLine.definitionStatus === "COMPLETE" ? "SPECIFIED" : "PARTIAL";
   for (const record of [ake, ratchet]) {
     assert.ok(record.includes(`| Definition status | \`${expectedDefinition}\` |`));

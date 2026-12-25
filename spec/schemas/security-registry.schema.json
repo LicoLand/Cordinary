@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/schemas/security-registry.schema.json",
-  "title": "LicoArc security accounting registry",
+  "$id": "https://cordinary.org/spec/schemas/security-registry.schema.json",
+  "title": "Cordinary security accounting registry",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -21,13 +21,13 @@
   ],
   "properties": {
     "$schema": {
-      "const": "https://licoarc.com/spec/schemas/security-registry.schema.json"
+      "const": "https://cordinary.org/spec/schemas/security-registry.schema.json"
     },
     "$id": {
-      "const": "https://licoarc.com/spec/v1/security/registry.json"
+      "const": "https://cordinary.org/spec/v1/security/registry.json"
     },
     "registryVersion": {
-      "const": "licoarc.security-accounting.v1"
+      "const": "cordinary.security-accounting.v1"
     },
     "lifecycle": {
       "const": "Candidate"

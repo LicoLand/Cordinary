@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/schemas/foundation-registry.schema.json",
-  "title": "LicoArc foundation registry",
+  "$id": "https://cordinary.org/spec/v1/schemas/foundation-registry.schema.json",
+  "title": "Cordinary foundation registry",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -27,11 +27,11 @@
     },
     "$id": {
       "type": "string",
-      "const": "https://licoarc.com/spec/v1/schemas/foundation-registry.schema.json"
+      "const": "https://cordinary.org/spec/v1/schemas/foundation-registry.schema.json"
     },
     "registryVersion": {
       "type": "string",
-      "const": "licoarc.foundation-registry.v1"
+      "const": "cordinary.foundation-registry.v1"
     },
     "lifecycle": {
       "type": "string",

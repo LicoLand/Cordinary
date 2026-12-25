@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/schemas/foundation-labels.schema.json",
-  "title": "LicoArc foundation runtime labels",
+  "$id": "https://cordinary.org/spec/v1/schemas/foundation-labels.schema.json",
+  "title": "Cordinary foundation runtime labels",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -22,11 +22,11 @@
     },
     "$id": {
       "type": "string",
-      "const": "https://licoarc.com/spec/v1/schemas/foundation-labels.schema.json"
+      "const": "https://cordinary.org/spec/v1/schemas/foundation-labels.schema.json"
     },
     "registryVersion": {
       "type": "string",
-      "const": "licoarc.foundation-labels.v1"
+      "const": "cordinary.foundation-labels.v1"
     },
     "lifecycle": {
       "type": "string",

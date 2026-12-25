@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/transport/labels.json",
-  "registryVersion": "licoarc.mailbox-transport-labels.v1",
+  "$id": "https://cordinary.org/spec/v1/transport/labels.json",
+  "registryVersion": "cordinary.mailbox-transport-labels.v1",
   "lifecycle": "Candidate",
   "wireEncoding": "deterministic-cbor-unsigned-integer-labels",
   "unknownLabelPolicy": "reject-frame",

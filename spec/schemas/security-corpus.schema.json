@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/schemas/security-corpus.schema.json",
-  "title": "LicoArc security accounting conformance corpus",
+  "$id": "https://cordinary.org/spec/schemas/security-corpus.schema.json",
+  "title": "Cordinary security accounting conformance corpus",
   "type": "object",
   "additionalProperties": false,
   "required": [
@@ -11,13 +11,13 @@
   ],
   "properties": {
     "$schema": {
-      "const": "https://licoarc.com/spec/schemas/security-corpus.schema.json"
+      "const": "https://cordinary.org/spec/schemas/security-corpus.schema.json"
     },
     "corpusVersion": {
       "type": "string",
       "enum": [
-        "licoarc.security-valid.v1",
-        "licoarc.security-invalid.v1"
+        "cordinary.security-valid.v1",
+        "cordinary.security-invalid.v1"
       ]
     },
     "cases": {

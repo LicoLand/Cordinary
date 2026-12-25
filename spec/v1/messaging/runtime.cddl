@@ -1,4 +1,4 @@
-; Lico Arc Protocol v1 Generic Messaging and resumable attachments.
+; Cordinary Protocol v1 Generic Messaging and resumable attachments.
 ; All maps use unsigned integer labels and deterministic definite-length CBOR.
 ; The comments are normative where CDDL cannot express cross-field arithmetic.
 

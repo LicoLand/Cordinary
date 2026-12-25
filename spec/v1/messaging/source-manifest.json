@@ -1,8 +1,8 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://licoarc.com/spec/v1/messaging/source-manifest.json",
-  "manifestVersion": "licoarc.messaging-source-manifest.v1",
-  "contractVersion": "licoarc.generic-messaging.v1",
+  "$id": "https://cordinary.org/spec/v1/messaging/source-manifest.json",
+  "manifestVersion": "cordinary.messaging-source-manifest.v1",
+  "contractVersion": "cordinary.generic-messaging.v1",
   "lifecycle": "Candidate",
   "sourceRoots": [
     "conformance/v1/messaging",

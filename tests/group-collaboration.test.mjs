@@ -44,9 +44,9 @@ const FAILURE_CODES = new Set([
   "conflict",
   "tombstone-overflow"
 ]);
-const GROUP_DOMAIN = new TextEncoder().encode("LICOARC-GROUP-STATE\0");
-const TRANSITION_DOMAIN = new TextEncoder().encode("LICOARC-GROUP-TRANSITION\0");
-const PROJECTION_DOMAIN = new TextEncoder().encode("LICOARC-GROUP-PROJECTION\0");
+const GROUP_DOMAIN = new TextEncoder().encode("CORDINARY-GROUP-STATE\0");
+const TRANSITION_DOMAIN = new TextEncoder().encode("CORDINARY-GROUP-TRANSITION\0");
+const PROJECTION_DOMAIN = new TextEncoder().encode("CORDINARY-GROUP-PROJECTION\0");
 
 class GroupError extends TypeError {
   constructor(code, message = code) {
@@ -57,7 +57,7 @@ class GroupError extends TypeError {
 }
 
 test("the Group source closure freezes one bounded protected profile", async () => {
-  assert.equal(registry.registryVersion, "licoarc.group-collaboration.v1");
+  assert.equal(registry.registryVersion, "cordinary.group-collaboration.v1");
   assert.equal(registry.lifecycle, "Candidate");
   assert.equal(registry.representation.runtime, "deterministic-cbor");
   assert.deepEqual(sourceManifest.sourceRoots, ["conformance/v1/group", "spec/v1/group"]);

@@ -59,7 +59,7 @@ so a Station-visible carrier choice cannot downgrade protected meaning.
 
 The authenticated Station descriptor's `transportProfileId` selects Mailbox
 Transport v1. That Profile fixes `wss` over TLS 1.3 with the RFC 6455
-Upgrade, the pinned `licoarc.mailbox.v1` subprotocol echoed on `101`, one
+Upgrade, the pinned `cordinary.mailbox.v1` subprotocol echoed on `101`, one
 deterministic-CBOR map per binary frame, and the label-typed closed frame
 grammar. No `contractVersion`, media-type parameter, negotiated selector, or
 fallback is admitted. The authoritative Protocol Line and stable-core
